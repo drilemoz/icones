@@ -1,7 +1,8 @@
-# Uai Glass 1.0.0
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 1, SDK 36, minSdk 23. Primeira rodada: 20 ícones essenciais em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.1
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 2, SDK 36, minSdk 23. Primeira rodada: 20 ícones essenciais em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
+O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
 Envie o conteúdo desta pasta para um repositório GitHub. Em Actions, selecione **Gerar APK**, Run workflow. O artefato `UaiGlass-APK` contém o APK debug instalável. Localmente, com JDK 17, Gradle 8.13 e SDK 36: `gradle :app:assembleDebug`. O projeto não inclui wrapper nem chaves de publicação. Para atualizações distribuídas, use uma chave de assinatura própria persistente; os APKs debug de diferentes runners podem ter assinaturas diferentes.
 
 ## Usar

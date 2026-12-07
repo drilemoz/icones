@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.1 (2)
+- Corrige falha do GitHub Actions ao solicitar o pacote legado `tools` por meio de android-actions/setup-android@v3.
+- Usa o sdkmanager disponível no runner, com verificação de licenças, plataforma 36 e build-tools.
+- Preserva os 20 ícones e 48 associações; expansão adiada para a próxima versão.
+- Compilação e lint ainda dependem de execução real do workflow.
+
 ## 1.0.0 (1)
 - Estrutura inicial Android nativa, sem dependências de execução externas.
 - 20 ícones, pesquisa, prévia e instruções de aplicação.
