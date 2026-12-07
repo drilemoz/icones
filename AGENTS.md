@@ -1,0 +1,2 @@
+# Continuidade
+Leia README, ARCHITECTURE e CHANGELOG. Preserve os recursos existentes, SDK 36, versão incremental e workflow. Nas próximas rodadas, adicione ícones PNG e mantenha catalog.json, appfilter.xml, drawable.xml e icon_pack.xml sincronizados. Não afirme compatibilidade sem teste. Execute scripts/validate.py e build/lint em ambiente com SDK. Priorize arte consistente e associações verificadas.

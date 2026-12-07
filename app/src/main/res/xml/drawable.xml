@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <category title="Essenciais" />
+    <item drawable="glass_phone" />
+    <item drawable="glass_messages" />
+    <item drawable="glass_contacts" />
+    <item drawable="glass_camera" />
+    <item drawable="glass_gallery" />
+    <item drawable="glass_browser" />
+    <item drawable="glass_email" />
+    <item drawable="glass_calendar" />
+    <item drawable="glass_clock" />
+    <item drawable="glass_maps" />
+    <item drawable="glass_weather" />
+    <item drawable="glass_music" />
+    <item drawable="glass_videos" />
+    <item drawable="glass_notes" />
+    <item drawable="glass_calculator" />
+    <item drawable="glass_files" />
+    <item drawable="glass_settings" />
+    <item drawable="glass_store" />
+    <item drawable="glass_security" />
+    <item drawable="glass_tools" />
+</resources>

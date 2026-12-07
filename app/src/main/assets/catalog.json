@@ -1,0 +1,169 @@
+[
+  {
+    "drawable": "glass_phone",
+    "label": "Telefone",
+    "components": [
+      "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity",
+      "com.android.dialer/com.android.dialer.DialtactsActivity",
+      "com.android.contacts/com.android.contacts.activities.DialtactsActivity",
+      "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"
+    ]
+  },
+  {
+    "drawable": "glass_messages",
+    "label": "Mensagens",
+    "components": [
+      "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity",
+      "com.android.mms/com.android.mms.ui.ConversationList",
+      "com.samsung.android.messaging/com.samsung.android.messaging.ui.view.main.WithActivity"
+    ]
+  },
+  {
+    "drawable": "glass_contacts",
+    "label": "Contatos",
+    "components": [
+      "com.google.android.contacts/com.android.contacts.activities.PeopleActivity",
+      "com.android.contacts/com.android.contacts.activities.PeopleActivity",
+      "com.samsung.android.contacts/com.android.contacts.activities.PeopleActivity"
+    ]
+  },
+  {
+    "drawable": "glass_camera",
+    "label": "Câmera",
+    "components": [
+      "com.motorola.camera2/com.motorola.camera.Camera",
+      "com.motorola.camera3/com.motorola.camera.Camera",
+      "com.android.camera2/com.android.camera.CameraLauncher",
+      "com.google.android.GoogleCamera/com.android.camera.CameraLauncher",
+      "com.sec.android.app.camera/com.sec.android.app.camera.Camera"
+    ]
+  },
+  {
+    "drawable": "glass_gallery",
+    "label": "Galeria",
+    "components": [
+      "com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity",
+      "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity",
+      "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity"
+    ]
+  },
+  {
+    "drawable": "glass_browser",
+    "label": "Navegador",
+    "components": [
+      "com.android.chrome/com.google.android.apps.chrome.Main",
+      "com.android.browser/com.android.browser.BrowserActivity",
+      "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_email",
+    "label": "E-mail",
+    "components": [
+      "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail",
+      "com.android.email/com.android.email.activity.Welcome"
+    ]
+  },
+  {
+    "drawable": "glass_calendar",
+    "label": "Calendário",
+    "components": [
+      "com.google.android.calendar/com.android.calendar.AllInOneActivity",
+      "com.android.calendar/com.android.calendar.AllInOneActivity"
+    ]
+  },
+  {
+    "drawable": "glass_clock",
+    "label": "Relógio",
+    "components": [
+      "com.google.android.deskclock/com.android.deskclock.DeskClock",
+      "com.android.deskclock/com.android.deskclock.DeskClock",
+      "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage"
+    ]
+  },
+  {
+    "drawable": "glass_maps",
+    "label": "Mapas",
+    "components": [
+      "com.google.android.apps.maps/com.google.android.maps.MapsActivity"
+    ]
+  },
+  {
+    "drawable": "glass_weather",
+    "label": "Clima",
+    "components": [
+      "com.google.android.apps.weather/com.google.android.apps.weather.ui.WeatherActivity",
+      "com.miui.weather2/com.miui.weather2.ActivityWeatherMain"
+    ]
+  },
+  {
+    "drawable": "glass_music",
+    "label": "Música",
+    "components": [
+      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "com.android.music/com.android.music.MusicBrowserActivity"
+    ]
+  },
+  {
+    "drawable": "glass_videos",
+    "label": "Vídeos",
+    "components": [
+      "org.videolan.vlc/org.videolan.vlc.StartActivity",
+      "com.google.android.videos/com.google.android.youtube.videos.EntryPoint"
+    ]
+  },
+  {
+    "drawable": "glass_notes",
+    "label": "Notas",
+    "components": [
+      "com.google.android.keep/com.google.android.keep.activities.BrowseActivity",
+      "com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity"
+    ]
+  },
+  {
+    "drawable": "glass_calculator",
+    "label": "Calculadora",
+    "components": [
+      "com.google.android.calculator/com.android.calculator2.Calculator",
+      "com.android.calculator2/com.android.calculator2.Calculator",
+      "com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator"
+    ]
+  },
+  {
+    "drawable": "glass_files",
+    "label": "Arquivos",
+    "components": [
+      "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity",
+      "com.android.documentsui/com.android.documentsui.files.FilesActivity",
+      "com.google.android.documentsui/com.android.documentsui.files.FilesActivity",
+      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_settings",
+    "label": "Configurações",
+    "components": [
+      "com.android.settings/com.android.settings.Settings"
+    ]
+  },
+  {
+    "drawable": "glass_store",
+    "label": "Loja de apps",
+    "components": [
+      "com.android.vending/com.android.vending.AssetBrowserActivity",
+      "com.android.vending/com.google.android.finsky.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_security",
+    "label": "Segurança",
+    "components": [
+      "com.miui.securitycenter/com.miui.securitycenter.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_tools",
+    "label": "Ferramentas",
+    "components": []
+  }
+]
