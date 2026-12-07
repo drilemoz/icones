@@ -7,3 +7,6 @@
 - Não utiliza internet, permissões especiais ou telemetria.
 
 - CI: sdkmanager pré-instalado no runner, instalação explícita do SDK 36 e Gradle 8.13.
+
+- Temas: BaseAppTheme em values e sobreposição AppTheme em values-v27; flags de navegação clara protegidas por API.
+- CI: relatório Lint exportado mesmo após falha, para diagnóstico.

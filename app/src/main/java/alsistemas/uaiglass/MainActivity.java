@@ -46,9 +46,11 @@ public class MainActivity extends Activity {
             if(android.os.Build.VERSION.SDK_INT>=30){android.graphics.Insets bars=insets.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout());left=bars.left;top=bars.top;right=bars.right;bottom=bars.bottom;}
             else{left=insets.getSystemWindowInsetLeft();top=insets.getSystemWindowInsetTop();right=insets.getSystemWindowInsetRight();bottom=insets.getSystemWindowInsetBottom();}
             v.setPadding(dp(16)+left,dp(12)+top,dp(16)+right,dp(12)+bottom);return insets;});
-        getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE|View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN|View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION|View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+        int uiFlags=View.SYSTEM_UI_FLAG_LAYOUT_STABLE|View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN|View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION|View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
+        if(android.os.Build.VERSION.SDK_INT>=27) uiFlags|=View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+        getWindow().getDecorView().setSystemUiVisibility(uiFlags);
         TextView title=text(picking?"Escolher ícone":"Uai Glass",30,0xff171a2d);title.setTypeface(null,Typeface.BOLD);root.addView(title);
-        TextView sub=text("AL Sistemas  ·  Essenciais  ·  v1.0.1",13,0xff59627a);root.addView(sub);
+        TextView sub=text("AL Sistemas  ·  Essenciais  ·  v1.0.2",13,0xff59627a);root.addView(sub);
         if(!picking){Button help=new Button(this);help.setAllCaps(false);help.setText("Como aplicar o pacote");help.setOnClickListener(v->new AlertDialog.Builder(this).setTitle("Como aplicar").setMessage("Abra as configurações do seu launcher e procure Aparência, Ícones ou Pacote de ícones. Selecione Uai Glass. Para aplicativos não associados, use a seleção manual do launcher quando disponível. A compatibilidade depende do launcher instalado.").setPositiveButton("OK",null).show());root.addView(help);}
         EditText search=new EditText(this);search.setSingleLine(true);search.setTextSize(15);search.setHint("Pesquisar ícones");search.setContentDescription("Pesquisar ícones");search.setPadding(dp(16),0,dp(16),0);search.setBackground(bg(Color.WHITE,20));LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(-1,dp(52));sp.topMargin=dp(12);root.addView(search,sp);
         count=text("",13,0xff59627a);count.setPadding(0,dp(10),0,dp(8));root.addView(count);

@@ -23,3 +23,11 @@ for f in ('appfilter','drawable'):
         print(f'{len(components)} associações candidatas')
 for f in base.rglob('*.xml'): ET.parse(f)
 print(f'{len(names)} ícones PNG RGBA 512×512; XML e catálogo consistentes.')
+
+# Atributo introduzido na API 27 não pode estar em tema base para minSdk 23.
+base_styles=ET.parse(base/'res/values/styles.xml').getroot()
+modern_styles=ET.parse(base/'res/values-v27/styles.xml').getroot()
+assert not any(i.get('name')=='android:windowLightNavigationBar' for i in base_styles.iter('item'))
+assert any(i.get('name')=='android:windowLightNavigationBar' and i.text=='true' for i in modern_styles.iter('item'))
+assert modern_styles.find('style').get('parent')=='BaseAppTheme'
+print('Temas de navegação separados por API 27; tema base preservado.')
