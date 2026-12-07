@@ -10,3 +10,6 @@
 
 - Temas: BaseAppTheme em values e sobreposição AppTheme em values-v27; flags de navegação clara protegidas por API.
 - CI: relatório Lint exportado mesmo após falha, para diagnóstico.
+
+- Rodada 2: fontes SVG e gerador Python em artwork/round2 e scripts/generate_round2.py; PNGs prontos no APK.
+- Calendário dinâmico: prefixo em catalog.json e appfilter.xml, 31 drawables auxiliares fora do catálogo, fallback estático. A Activity resolve a data local; o launcher controla a atualização da home.

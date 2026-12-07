@@ -1,4 +1,11 @@
 # Changelog
+## 1.0.3 (4)
+- Acrescenta 20 ícones de comunicação e redes sociais (40 no catálogo), criados por código SVG.
+- Calendário com fallback neutro, 31 variantes numeradas e mapeamento dinâmico convencional.
+- Prévia da data local no catálogo; pesquisa por categoria.
+- Gmail com associação própria; mantém demais associações e acrescenta candidatos.
+- Mantém SDK 36, minSdk 23 e workflow. Build e testes reais pendentes.
+
 ## 1.0.2 (3)
 - Corrige erro NewApi de windowLightNavigationBar com tema específico para API 27+.
 - Preserva minSdk 23 e SDK 36; barra escura em APIs antigas.

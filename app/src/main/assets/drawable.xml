@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <category title="Essenciais" />
     <item drawable="glass_phone" />
@@ -21,4 +21,25 @@
     <item drawable="glass_store" />
     <item drawable="glass_security" />
     <item drawable="glass_tools" />
+    <category title="Redes sociais e comunicação" />
+    <item drawable="glass_whatsapp" />
+    <item drawable="glass_whatsapp_business" />
+    <item drawable="glass_telegram" />
+    <item drawable="glass_messenger" />
+    <item drawable="glass_signal" />
+    <item drawable="glass_instagram" />
+    <item drawable="glass_facebook" />
+    <item drawable="glass_facebook_lite" />
+    <item drawable="glass_x" />
+    <item drawable="glass_youtube" />
+    <item drawable="glass_tiktok" />
+    <item drawable="glass_gmail" />
+    <item drawable="glass_discord" />
+    <item drawable="glass_linkedin" />
+    <item drawable="glass_zoom" />
+    <item drawable="glass_meet" />
+    <item drawable="glass_spotify" />
+    <item drawable="glass_kwai" />
+    <item drawable="glass_clapper" />
+    <item drawable="glass_reddit" />
 </resources>

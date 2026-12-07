@@ -31,3 +31,21 @@ assert not any(i.get('name')=='android:windowLightNavigationBar' for i in base_s
 assert any(i.get('name')=='android:windowLightNavigationBar' and i.text=='true' for i in modern_styles.iter('item'))
 assert modern_styles.find('style').get('parent')=='BaseAppTheme'
 print('Temas de navegação separados por API 27; tema base preservado.')
+
+# Dynamic calendars must cover all 31 dates, with a matching static fallback.
+calendar_entries=[e for e in entries if e.get('calendarPrefix')]
+assert calendar_entries
+expected_calendars={("ComponentInfo{"+c+"}",e['calendarPrefix']) for e in calendar_entries for c in e['components']}
+root=ET.parse(base/'assets/appfilter.xml').getroot()
+assert expected_calendars=={(x.get('component'),x.get('prefix')) for x in root.findall('calendar')}
+for e in calendar_entries:
+    variants=[]
+    for day in range(1,32):
+        name=e['calendarPrefix']+str(day)
+        assert name not in names
+        data=(base/'res/drawable-nodpi'/f'{name}.png').read_bytes()
+        assert data[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',data[16:24])==(512,512) and data[25]==6
+        variants.append(data)
+    assert len(set(variants))==31
+assert {x.text for x in ET.parse(base/'res/values/icon_pack.xml').find('string-array')}==names
+print(f'{len(expected_calendars)} associações de calendário dinâmico; 31 variantes únicas por calendário.')

@@ -1,1 +1,45 @@
-<resources><string-array name="icons"><item>glass_phone</item><item>glass_messages</item><item>glass_contacts</item><item>glass_camera</item><item>glass_gallery</item><item>glass_browser</item><item>glass_email</item><item>glass_calendar</item><item>glass_clock</item><item>glass_maps</item><item>glass_weather</item><item>glass_music</item><item>glass_videos</item><item>glass_notes</item><item>glass_calculator</item><item>glass_files</item><item>glass_settings</item><item>glass_store</item><item>glass_security</item><item>glass_tools</item></string-array></resources>
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string-array name="icons">
+    <item>glass_phone</item>
+    <item>glass_messages</item>
+    <item>glass_contacts</item>
+    <item>glass_camera</item>
+    <item>glass_gallery</item>
+    <item>glass_browser</item>
+    <item>glass_email</item>
+    <item>glass_calendar</item>
+    <item>glass_clock</item>
+    <item>glass_maps</item>
+    <item>glass_weather</item>
+    <item>glass_music</item>
+    <item>glass_videos</item>
+    <item>glass_notes</item>
+    <item>glass_calculator</item>
+    <item>glass_files</item>
+    <item>glass_settings</item>
+    <item>glass_store</item>
+    <item>glass_security</item>
+    <item>glass_tools</item>
+    <item>glass_whatsapp</item>
+    <item>glass_whatsapp_business</item>
+    <item>glass_telegram</item>
+    <item>glass_messenger</item>
+    <item>glass_signal</item>
+    <item>glass_instagram</item>
+    <item>glass_facebook</item>
+    <item>glass_facebook_lite</item>
+    <item>glass_x</item>
+    <item>glass_youtube</item>
+    <item>glass_tiktok</item>
+    <item>glass_gmail</item>
+    <item>glass_discord</item>
+    <item>glass_linkedin</item>
+    <item>glass_zoom</item>
+    <item>glass_meet</item>
+    <item>glass_spotify</item>
+    <item>glass_kwai</item>
+    <item>glass_clapper</item>
+    <item>glass_reddit</item>
+  </string-array>
+</resources>
