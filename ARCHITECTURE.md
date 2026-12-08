@@ -26,3 +26,5 @@
 - Rodada 7: fontes SVG em artwork/round7, gerador idempotente e catálogo sincronizado. UpdateCenter preserva DownloadManager e verificação de APK; UI de cartões com ações por estado, diagnóstico local e navegação para página pública de releases. Consulta malsucedida invalida metadados armazenados quando não existe download ativo.
 
 - CI 1.0.9: `scripts/sign-apk.sh` centraliza assinatura, alinhamento, verificação e limpeza do keystore temporário; ambos os workflows exigem os quatro secrets, sem fallback debug. UpdateCenter compara os certificados atuais da instalação e do APK antes de chamar o instalador.
+
+- Rodada 8: SVGs e gerador em `artwork/round8` e `scripts/generate_round8.py`; recursos PNG e catálogo sincronizados. Epic Games sem mapeamento automático; diagnóstico local e seleção manual preservados.

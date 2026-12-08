@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.10 (11)
+- 20 ícones de jogos e plataformas desenhados por código; total de 167 e 240 associações candidatas.
+- Epic Games disponível para seleção manual; demais associações precisam de teste em aparelho.
+- Preserva os 147 ícones anteriores, calendário, atualizador e assinatura unificada.
+- Validação estrutural local; build Android, Lint e teste de atualização pendentes.
+
 ## 1.0.9 (10)
 - Corrige assinatura incompatível entre Gerar APK e Gerar Release: ambos compilam release e assinam via script compartilhado.
 - Diagnóstico de certificado incompatível antes de abrir o instalador.

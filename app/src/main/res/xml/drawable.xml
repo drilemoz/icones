@@ -155,4 +155,25 @@
     <item drawable="glass_booking" />
     <item drawable="glass_airbnb" />
     <item drawable="glass_waze" />
+    <category title="Jogos e plataformas" />
+    <item drawable="glass_steam" />
+    <item drawable="glass_xbox" />
+    <item drawable="glass_playstation" />
+    <item drawable="glass_epic_games" />
+    <item drawable="glass_roblox" />
+    <item drawable="glass_minecraft" />
+    <item drawable="glass_fc_mobile" />
+    <item drawable="glass_efootball" />
+    <item drawable="glass_free_fire" />
+    <item drawable="glass_free_fire_max" />
+    <item drawable="glass_pubg_mobile" />
+    <item drawable="glass_cod_mobile" />
+    <item drawable="glass_clash_royale" />
+    <item drawable="glass_clash_of_clans" />
+    <item drawable="glass_brawl_stars" />
+    <item drawable="glass_subway_surfers" />
+    <item drawable="glass_candy_crush" />
+    <item drawable="glass_asphalt_legends" />
+    <item drawable="glass_ppsspp" />
+    <item drawable="glass_retroarch" />
 </resources>

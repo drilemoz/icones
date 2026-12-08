@@ -1247,5 +1247,163 @@
     "components": [
       "com.waze/com.waze.FreeMapAppActivity"
     ]
+  },
+  {
+    "drawable": "glass_steam",
+    "label": "Steam",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_xbox",
+    "label": "Xbox",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.microsoft.xboxone.smartglass/com.microsoft.xboxone.smartglass.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_playstation",
+    "label": "PlayStation App",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.scee.psxandroid/com.scee.psxandroid.activity.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_epic_games",
+    "label": "Epic Games",
+    "category": "Jogos e plataformas",
+    "components": []
+  },
+  {
+    "drawable": "glass_roblox",
+    "label": "Roblox",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.roblox.client/com.roblox.client.ActivityProtocolLaunch"
+    ]
+  },
+  {
+    "drawable": "glass_minecraft",
+    "label": "Minecraft",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_fc_mobile",
+    "label": "EA SPORTS FC Mobile",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.ea.gp.fifamobile/com.ea.gp.fifamobile.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_efootball",
+    "label": "eFootball",
+    "category": "Jogos e plataformas",
+    "components": [
+      "jp.konami.pesam/jp.konami.pesam.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_free_fire",
+    "label": "Free Fire",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.dts.freefireth/com.dts.freefireth.FFMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_free_fire_max",
+    "label": "Free Fire MAX",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.dts.freefiremax/com.dts.freefiremax.FFMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_pubg_mobile",
+    "label": "PUBG MOBILE",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.tencent.ig/com.epicgames.ue4.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_cod_mobile",
+    "label": "Call of Duty Mobile",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.activision.callofduty.shooter/com.tencent.tmgp.cod.CODMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_clash_royale",
+    "label": "Clash Royale",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.supercell.clashroyale/com.supercell.clashroyale.GameApp"
+    ]
+  },
+  {
+    "drawable": "glass_clash_of_clans",
+    "label": "Clash of Clans",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.supercell.clashofclans/com.supercell.clashofclans.GameApp"
+    ]
+  },
+  {
+    "drawable": "glass_brawl_stars",
+    "label": "Brawl Stars",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.supercell.brawlstars/com.supercell.brawlstars.GameApp"
+    ]
+  },
+  {
+    "drawable": "glass_subway_surfers",
+    "label": "Subway Surfers",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.kiloo.subwaysurf/com.unity3d.player.UnityPlayerActivity"
+    ]
+  },
+  {
+    "drawable": "glass_candy_crush",
+    "label": "Candy Crush Saga",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity"
+    ]
+  },
+  {
+    "drawable": "glass_asphalt_legends",
+    "label": "Asphalt Legends",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.gameloft.android.ANMP.GloftA9HM/com.gameloft.android.ANMP.GloftA9HM.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_ppsspp",
+    "label": "PPSSPP",
+    "category": "Jogos e plataformas",
+    "components": [
+      "org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity"
+    ]
+  },
+  {
+    "drawable": "glass_retroarch",
+    "label": "RetroArch",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.retroarch/com.retroarch.browser.mainmenu.MainMenuActivity"
+    ]
   }
 ]

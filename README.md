@@ -1,5 +1,5 @@
-# Uai Glass 1.0.9
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 10, SDK 36, minSdk 23. 147 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.10
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 11, SDK 36, minSdk 23. 167 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços e 20 de jogos e plataformas) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -42,3 +42,6 @@ Abra **Diagnóstico de ícones** e copie o relatório se alguma associação nã
 
 ## Correção 1.0.9 — assinatura unificada
 Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinatura. O atualizador compara os certificados antes de abrir o instalador. A migração de uma instalação debug antiga para a chave permanente pode exigir uma última desinstalação; não existe migração automática sem a chave anterior. Mantidos os 147 ícones; rodada de jogos adiada para priorizar a correção.
+
+## Rodada 8 — jogos e plataformas
+20 novos ícones programáticos em `artwork/round8`, regeneráveis com `python3 scripts/generate_round8.py`. Total: 167 ícones, 240 associações candidatas. Epic Games tem seleção manual, sem atividade de launcher confirmada; demais componentes são candidatos e devem ser conferidos no diagnóstico. Arte estilizada, não oficial. Ambos os workflows e a assinatura unificada permanecem inalterados.

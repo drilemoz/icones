@@ -148,5 +148,25 @@
     <item>glass_booking</item>
     <item>glass_airbnb</item>
     <item>glass_waze</item>
+    <item>glass_steam</item>
+    <item>glass_xbox</item>
+    <item>glass_playstation</item>
+    <item>glass_epic_games</item>
+    <item>glass_roblox</item>
+    <item>glass_minecraft</item>
+    <item>glass_fc_mobile</item>
+    <item>glass_efootball</item>
+    <item>glass_free_fire</item>
+    <item>glass_free_fire_max</item>
+    <item>glass_pubg_mobile</item>
+    <item>glass_cod_mobile</item>
+    <item>glass_clash_royale</item>
+    <item>glass_clash_of_clans</item>
+    <item>glass_brawl_stars</item>
+    <item>glass_subway_surfers</item>
+    <item>glass_candy_crush</item>
+    <item>glass_asphalt_legends</item>
+    <item>glass_ppsspp</item>
+    <item>glass_retroarch</item>
   </string-array>
 </resources>
