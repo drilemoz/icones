@@ -1,5 +1,5 @@
-# Uai Glass 1.0.7
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 8, SDK 36, minSdk 23. 127 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.8
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 9, SDK 36, minSdk 23. 147 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -36,3 +36,6 @@ Abra **Diagnóstico de ícones** e copie o relatório se alguma associação nã
 
 ## Rodada 6 — ferramentas e produtividade
 20 novos ícones em `artwork/round6`, regeneráveis com `python3 scripts/generate_round6.py`. Total: 127 ícones, 201 associações candidatas. Os componentes são candidatos não verificados em aparelho; consulte o diagnóstico local ou use seleção manual. GitHub e GitHub Manager têm recursos separados.
+
+## Rodada 7 — compras e serviços e atualizador
+20 novos ícones em `artwork/round7`, regeneráveis com `python3 scripts/generate_round7.py`. Total 147 ícones e 221 associações candidatas, não verificadas em aparelho. Atualizador com cartões, preferências agrupadas, engrenagem, ações contextuais, porcentagem destacada, link para releases e cópia local de diagnóstico. HTTP 404 explica a necessidade de release pública com update.json e APK; não contorna ausência de release. Em 07/12/2026, a página pública de releases de drilemoz/icones não apresentava releases. Execute Gerar Release (não Gerar APK).

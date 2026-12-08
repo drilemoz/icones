@@ -1,4 +1,11 @@
 # Changelog
+## 1.0.8 (9)
+- 20 novos ícones de compras e serviços, total de 147; 221 associações candidatas.
+- Central de atualizações reorganizada em cartões, ações contextuais, preferências, porcentagem destacada, link de releases e diagnóstico copiável.
+- Mensagens específicas para HTTP 404/403/429; invalidação de metadados antigos após consulta malsucedida.
+- SDK 36, assinatura, verificação de integridade, download persistente e workflows preservados.
+- Validação estrutural; build, Lint e teste de interface em aparelho pendentes.
+
 ## 1.0.7 (8)
 - 20 novos ícones de ferramentas e produtividade desenhados por código, total de 127; 201 associações candidatas.
 - GitHub separado de GitHub Manager.

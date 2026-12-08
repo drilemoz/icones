@@ -128,5 +128,25 @@
     <item>glass_termux</item>
     <item>glass_github</item>
     <item>glass_microsoft_365</item>
+    <item>glass_shopee</item>
+    <item>glass_amazon_shopping</item>
+    <item>glass_mercado_livre</item>
+    <item>glass_olx</item>
+    <item>glass_ifood</item>
+    <item>glass_rappi</item>
+    <item>glass_uber</item>
+    <item>glass_99</item>
+    <item>glass_indrive</item>
+    <item>glass_shein</item>
+    <item>glass_temu</item>
+    <item>glass_magalu</item>
+    <item>glass_casas_bahia</item>
+    <item>glass_americanas</item>
+    <item>glass_carrefour</item>
+    <item>glass_correios</item>
+    <item>glass_melhor_envio</item>
+    <item>glass_booking</item>
+    <item>glass_airbnb</item>
+    <item>glass_waze</item>
   </string-array>
 </resources>

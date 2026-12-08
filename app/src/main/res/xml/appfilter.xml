@@ -206,4 +206,24 @@
     <item component="ComponentInfo{com.termux/com.termux.app.TermuxActivity}" drawable="glass_termux" />
     <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="glass_github" />
     <item component="ComponentInfo{com.microsoft.office.officehubrow/com.microsoft.office.officehubrow.MainActivity}" drawable="glass_microsoft_365" />
+    <item component="ComponentInfo{com.shopee.br/com.shopee.app.ui.home.HomeActivity}" drawable="glass_shopee" />
+    <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="glass_amazon_shopping" />
+    <item component="ComponentInfo{com.mercadolibre/com.mercadolibre.activities.home.HomeActivity}" drawable="glass_mercado_livre" />
+    <item component="ComponentInfo{com.schibsted.bomnegocio.androidApp/com.schibsted.bomnegocio.androidApp.activities.MainActivity}" drawable="glass_olx" />
+    <item component="ComponentInfo{br.com.brainweb.ifood/br.com.ifood.app.MainActivity}" drawable="glass_ifood" />
+    <item component="ComponentInfo{com.grability.rappi/com.grability.rappi.MainActivity}" drawable="glass_rappi" />
+    <item component="ComponentInfo{com.ubercab/com.ubercab.presidio.app.core.root.RootActivity}" drawable="glass_uber" />
+    <item component="ComponentInfo{com.taxis99/com.taxis99.MainActivity}" drawable="glass_99" />
+    <item component="ComponentInfo{sinet.startup.inDriver/sinet.startup.inDriver.MainActivity}" drawable="glass_indrive" />
+    <item component="ComponentInfo{com.zzkko/com.zzkko.ui.MainActivity}" drawable="glass_shein" />
+    <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.MainActivity}" drawable="glass_temu" />
+    <item component="ComponentInfo{com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity}" drawable="glass_magalu" />
+    <item component="ComponentInfo{br.com.casasbahia/br.com.casasbahia.MainActivity}" drawable="glass_casas_bahia" />
+    <item component="ComponentInfo{com.b2w.americanas/com.b2w.americanas.MainActivity}" drawable="glass_americanas" />
+    <item component="ComponentInfo{br.com.carrefour/br.com.carrefour.MainActivity}" drawable="glass_carrefour" />
+    <item component="ComponentInfo{br.com.correios.preatendimento/br.com.correios.preatendimento.MainActivity}" drawable="glass_correios" />
+    <item component="ComponentInfo{com.melhorenvio.app/com.melhorenvio.app.MainActivity}" drawable="glass_melhor_envio" />
+    <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivity}" drawable="glass_booking" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.HomeActivity}" drawable="glass_airbnb" />
+    <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="glass_waze" />
 </resources>

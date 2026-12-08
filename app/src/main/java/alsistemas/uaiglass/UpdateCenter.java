@@ -17,6 +17,14 @@ import android.os.Looper;
 import android.os.SystemClock;
 import android.provider.Settings;
 import android.widget.*;
+import android.graphics.Color;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
+import android.content.res.ColorStateList;
+import android.content.ClipboardManager;
+import android.content.ClipData;
+import android.view.View;
+import android.view.Gravity;
 import org.json.JSONObject;
 import java.io.*;
 import java.net.URL;
@@ -34,7 +42,9 @@ final class UpdateCenter {
     private final Handler main = new Handler(Looper.getMainLooper());
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private AlertDialog dialog;
-    private TextView status, details;
+    private TextView status, details, available, percent;
+    private LinearLayout progressArea;
+    private Button releasePage;
     private ProgressBar progress;
     private Button check, download, cancel, install;
     private Release release;
@@ -67,24 +77,27 @@ final class UpdateCenter {
     void start(){started=true;main.removeCallbacks(poll);poll.run();if(prefs.getBoolean("auto",false)&&id<0)check(true);}
     void stop(){started=false;main.removeCallbacks(poll);}
     void destroy(){destroyed=true;stop();worker.shutdownNow();if(dialog!=null)dialog.dismiss();}
+    private static final int INK=0xff20283b, MUTED=0xff596579, BLUE=0xff315fc5, SURFACE=0xfff3f6fc;
+    private GradientDrawable surface(int color,int radius){GradientDrawable d=new GradientDrawable();d.setColor(color);d.setCornerRadius(dp(radius));return d;}
+    private TextView label(String value,int size,int color,boolean bold){TextView t=new TextView(a);t.setText(value);t.setTextSize(size);t.setTextColor(color);if(bold)t.setTypeface(Typeface.DEFAULT,Typeface.BOLD);return t;}
+    private LinearLayout card(LinearLayout parent){LinearLayout l=new LinearLayout(a);l.setOrientation(LinearLayout.VERTICAL);l.setBackground(surface(Color.WHITE,18));l.setPadding(dp(14),dp(12),dp(14),dp(12));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2);p.bottomMargin=dp(10);parent.addView(l,p);return l;}
+    private LinearLayout row(LinearLayout parent){LinearLayout l=new LinearLayout(a);l.setOrientation(LinearLayout.HORIZONTAL);l.setGravity(Gravity.CENTER_VERTICAL);parent.addView(l,new LinearLayout.LayoutParams(-1,-2));return l;}
+    private Button action(LinearLayout parent,String title,boolean primary,boolean weighted){Button b=new Button(a);b.setAllCaps(false);b.setText(title);b.setTextSize(13);b.setTextColor(primary?Color.WHITE:BLUE);b.setMinHeight(dp(48));b.setMinimumHeight(dp(48));b.setPadding(dp(10),dp(8),dp(10),dp(8));b.setBackground(surface(primary?BLUE:0xffe9effc,12));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(weighted?0:-1,-2,weighted?1:0);p.setMargins(dp(3),dp(4),dp(3),dp(4));parent.addView(b,p);return b;}
+    private void switchRow(LinearLayout parent,String title,String description,boolean initial,CompoundButton.OnCheckedChangeListener listener){LinearLayout r=row(parent);r.setMinimumHeight(dp(58));LinearLayout texts=new LinearLayout(a);texts.setOrientation(LinearLayout.VERTICAL);texts.addView(label(title,14,INK,true));texts.addView(label(description,12,MUTED,false));r.addView(texts,new LinearLayout.LayoutParams(0,-2,1));Switch sw=new Switch(a);sw.setContentDescription(title);sw.setChecked(initial);r.addView(sw);sw.setOnCheckedChangeListener(listener);texts.setOnClickListener(v->sw.setChecked(!sw.isChecked()));}
     void show(){
         if(dialog!=null&&dialog.isShowing())return;
-        ScrollView scroll=new ScrollView(a); LinearLayout content=new LinearLayout(a);content.setOrientation(LinearLayout.VERTICAL);content.setPadding(dp(20),dp(10),dp(20),dp(12));scroll.addView(content);
-        TextView current=new TextView(a);current.setText("Instalada: "+BuildConfig.VERSION_NAME+" ("+BuildConfig.VERSION_CODE+")\nFonte: "+(repo().isEmpty()?"não configurada":repo()));content.addView(current);
-        Button configure=button(content,"Configurar repositório");configure.setOnClickListener(v->configure());
-        Switch auto=new Switch(a);auto.setText("Baixar automaticamente ao abrir o app");auto.setChecked(prefs.getBoolean("auto",false));content.addView(auto);auto.setOnCheckedChangeListener((b,on)->{prefs.edit().putBoolean("auto",on).apply();if(on&&id<0)check(true);});
-        Switch wifi=new Switch(a);wifi.setText("Somente Wi-Fi para novos downloads");wifi.setChecked(prefs.getBoolean("wifi",true));content.addView(wifi);wifi.setOnCheckedChangeListener((b,on)->prefs.edit().putBoolean("wifi",on).apply());
-        status=new TextView(a);status.setTextSize(16);status.setPadding(0,dp(14),0,dp(8));content.addView(status);
-        progress=new ProgressBar(a,null,android.R.attr.progressBarStyleHorizontal);progress.setMax(100);content.addView(progress,new LinearLayout.LayoutParams(-1,dp(12)));
-        details=new TextView(a);details.setPadding(0,dp(8),0,dp(8));content.addView(details);
-        check=button(content,"Verificar atualização");check.setOnClickListener(v->check(false));
-        download=button(content,"Baixar / tentar novamente");download.setOnClickListener(v->{if(release==null)check(false);else enqueue();});
-        cancel=button(content,"Cancelar download");cancel.setOnClickListener(v->cancel());
-        install=button(content,"Verificar e instalar APK");install.setOnClickListener(v->install());
-        TextView note=new TextView(a);note.setText("O download pode continuar fora desta tela. A instalação exige confirmação do Android. Cancelar impede novo download automático da mesma versão.");content.addView(note);
-        dialog=new AlertDialog.Builder(a).setTitle("Atualizações").setView(scroll).setPositiveButton("Fechar",null).create();dialog.setOnDismissListener(d->{status=null;details=null;progress=null;check=null;download=null;cancel=null;install=null;dialog=null;});dialog.show();refresh();
+        ScrollView scroll=new ScrollView(a);scroll.setFillViewport(true);LinearLayout content=new LinearLayout(a);content.setOrientation(LinearLayout.VERTICAL);content.setBackgroundColor(SURFACE);content.setPadding(dp(12),dp(12),dp(12),dp(8));scroll.addView(content);
+        LinearLayout header=card(content);LinearLayout top=row(header);LinearLayout names=new LinearLayout(a);names.setOrientation(LinearLayout.VERTICAL);names.addView(label("Versão instalada",12,MUTED,false));names.addView(label("v"+BuildConfig.VERSION_NAME,25,INK,true));top.addView(names,new LinearLayout.LayoutParams(0,-2,1));Button configure=action(top,"⚙",false,true);configure.setContentDescription("Configurar repositório");configure.setOnClickListener(v->configure());configure.setLayoutParams(new LinearLayout.LayoutParams(dp(48),dp(48)));header.addView(label(repo().isEmpty()?"Fonte não configurada":repo(),12,MUTED,false));
+        LinearLayout stateCard=card(content);available=label("Atualizações",17,INK,true);stateCard.addView(available);status=label(message,14,MUTED,false);status.setPadding(0,dp(8),0,dp(6));stateCard.addView(status);
+        progressArea=new LinearLayout(a);progressArea.setOrientation(LinearLayout.VERTICAL);stateCard.addView(progressArea);percent=label("0%",23,BLUE,true);progressArea.addView(percent);progress=new ProgressBar(a,null,android.R.attr.progressBarStyleHorizontal);progress.setMax(100);progress.setProgressTintList(ColorStateList.valueOf(BLUE));progressArea.addView(progress,new LinearLayout.LayoutParams(-1,dp(12)));details=label("",12,MUTED,false);details.setPadding(0,dp(6),0,dp(6));progressArea.addView(details);
+        LinearLayout actions=row(stateCard);check=action(actions,"Verificar",true,true);check.setOnClickListener(v->check(false));download=action(actions,"Baixar",true,true);download.setOnClickListener(v->{if(release==null)check(false);else enqueue();});cancel=action(actions,"Cancelar",false,true);cancel.setOnClickListener(v->cancel());install=action(actions,"Instalar",true,true);install.setOnClickListener(v->install());
+        LinearLayout help=row(stateCard);releasePage=action(help,"Ver releases",false,true);releasePage.setOnClickListener(v->openReleases());Button copy=action(help,"Copiar diagnóstico",false,true);copy.setOnClickListener(v->copyDiagnostic());
+        LinearLayout settings=card(content);settings.addView(label("Preferências",16,INK,true));switchRow(settings,"Download automático","Ao abrir o aplicativo",prefs.getBoolean("auto",false),(b,on)->{prefs.edit().putBoolean("auto",on).apply();if(on&&id<0)check(true);});switchRow(settings,"Somente Wi-Fi","Para novos downloads",prefs.getBoolean("wifi",true),(b,on)->prefs.edit().putBoolean("wifi",on).apply());
+        TextView note=label("O download pode continuar em segundo plano. A instalação exige confirmação do Android.",12,MUTED,false);note.setPadding(dp(8),0,dp(8),dp(6));content.addView(note);
+        dialog=new AlertDialog.Builder(a).setTitle("Atualizações").setView(scroll).setPositiveButton("Fechar",null).create();dialog.setOnDismissListener(d->{status=null;details=null;available=null;percent=null;progressArea=null;releasePage=null;progress=null;check=null;download=null;cancel=null;install=null;dialog=null;});dialog.show();refresh();
     }
-    private Button button(LinearLayout l,String title){Button b=new Button(a);b.setAllCaps(false);b.setText(title);l.addView(b);return b;}
+    private void openReleases(){if(!validRepo(repo())){configure();return;}try{a.startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://github.com/"+repo()+"/releases")));}catch(Exception e){Toast.makeText(a,"Navegador indisponível",Toast.LENGTH_SHORT).show();}}
+    private void copyDiagnostic(){ClipboardManager clipboard=(ClipboardManager)a.getSystemService(Context.CLIPBOARD_SERVICE);if(clipboard==null)return;clipboard.setPrimaryClip(ClipData.newPlainText("Uai Glass — atualização","Uai Glass "+BuildConfig.VERSION_NAME+" ("+BuildConfig.VERSION_CODE+")\nFonte: "+repo()+"\nEstado: "+(status==null?message:status.getText())+"\n"+(details==null?"":details.getText())));Toast.makeText(a,"Diagnóstico copiado",Toast.LENGTH_SHORT).show();}
     private void configure(){
         EditText edit=new EditText(a);edit.setSingleLine(true);edit.setHint("usuario/repositorio");edit.setText(repo());
         AlertDialog d=new AlertDialog.Builder(a).setTitle("Repositório público do GitHub").setMessage("Use o formato proprietário/repositório, sem URL. Não informe tokens.").setView(edit).setNegativeButton("Cancelar",null).setPositiveButton("Salvar",null).create();
@@ -97,11 +110,11 @@ final class UpdateCenter {
         worker.execute(()->{Release found=null;String error=null;try{
             URL url=new URL("https://github.com/"+r+"/releases/latest/download/update.json");
             HttpURLConnection c=(HttpURLConnection)url.openConnection();c.setConnectTimeout(15000);c.setReadTimeout(15000);c.setRequestProperty("User-Agent","UaiGlass/"+BuildConfig.VERSION_NAME);c.setInstanceFollowRedirects(true);
-            try{int response=c.getResponseCode();if(response!=200)throw new IOException("GitHub HTTP "+response+". Confira se existe release pública com update.json.");if(!"https".equals(c.getURL().getProtocol()))throw new IOException("Conexão não segura.");
+            try{int response=c.getResponseCode();if(response==404)throw new IOException("HTTP 404 — nenhuma atualização acessível. No GitHub, execute Gerar Release e confira se a release pública contém update.json e o APK assinado. Se já publicou, confira o repositório.");if(response==403||response==429)throw new IOException("GitHub HTTP "+response+" — acesso temporariamente limitado ou negado. Tente novamente mais tarde.");if(response!=200)throw new IOException("GitHub HTTP "+response+" — falha ao consultar a release.");if(!"https".equals(c.getURL().getProtocol()))throw new IOException("Conexão não segura.");
                 try(InputStream in=c.getInputStream();ByteArrayOutputStream out=new ByteArrayOutputStream()){byte[] buf=new byte[4096];int n;while((n=in.read(buf))!=-1){if(out.size()+n>65536)throw new IOException("Metadados muito grandes.");out.write(buf,0,n);}JSONObject o=new JSONObject(out.toString("UTF-8"));found=new Release(o,r);}
             }finally{c.disconnect();}
         }catch(Exception e){error=e.getMessage();if(error==null)error="Falha de conexão.";}
-            final Release f=found;final String err=error;main.post(()->{if(destroyed||ticket!=generation)return;checking=false;if(f==null){message="Falha: "+err;refresh();return;}if(f.code<=BuildConfig.VERSION_CODE){release=null;prefs.edit().remove("metadata").remove("metadataRepo").apply();message="Você já possui a versão mais recente.";refresh();return;}release=f;try{JSONObject o=new JSONObject();o.put("packageName",a.getPackageName());o.put("versionCode",f.code);o.put("versionName",f.version);o.put("sha256",f.sha);o.put("size",f.bytes);prefs.edit().putString("metadata",o.toString()).putString("metadataRepo",f.repo).apply();}catch(Exception ignored){}message="Versão "+f.version+" disponível · "+format(f.bytes);refresh();if(automatic&&started&&prefs.getBoolean("auto",false)&&!f.key().equals(prefs.getString("suppressed","")))enqueue();});
+            final Release f=found;final String err=error;main.post(()->{if(destroyed||ticket!=generation)return;checking=false;if(f==null){release=null;prefs.edit().remove("metadata").remove("metadataRepo").apply();message="Falha: "+err;refresh();return;}if(f.code<=BuildConfig.VERSION_CODE){release=null;prefs.edit().remove("metadata").remove("metadataRepo").apply();message="Você já possui a versão mais recente.";refresh();return;}release=f;try{JSONObject o=new JSONObject();o.put("packageName",a.getPackageName());o.put("versionCode",f.code);o.put("versionName",f.version);o.put("sha256",f.sha);o.put("size",f.bytes);prefs.edit().putString("metadata",o.toString()).putString("metadataRepo",f.repo).apply();}catch(Exception ignored){}message="Versão "+f.version+" disponível · "+format(f.bytes);refresh();if(automatic&&started&&prefs.getBoolean("auto",false)&&!f.key().equals(prefs.getString("suppressed","")))enqueue();});
         });
     }
     private void enqueue(){
@@ -121,10 +134,23 @@ final class UpdateCenter {
         if(id>=0){try(Cursor c=dm.query(new DownloadManager.Query().setFilterById(id))){if(c!=null&&c.moveToFirst()){state=c.getInt(c.getColumnIndexOrThrow(DownloadManager.COLUMN_STATUS));reason=c.getInt(c.getColumnIndexOrThrow(DownloadManager.COLUMN_REASON));bytes=c.getLong(c.getColumnIndexOrThrow(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR));long t=c.getLong(c.getColumnIndexOrThrow(DownloadManager.COLUMN_TOTAL_SIZE_BYTES));if(t>0)total=t;}else{state=DownloadManager.STATUS_FAILED;line="Download não encontrado.";}}catch(Exception e){state=DownloadManager.STATUS_FAILED;}
             long now=SystemClock.elapsedRealtime();if(state==DownloadManager.STATUS_RUNNING){if(lastTime>0&&now-lastTime>=500){speed=Math.max(0,(bytes-lastBytes)*1000.0/(now-lastTime));lastTime=now;lastBytes=bytes;}else if(lastTime==0){lastTime=now;lastBytes=bytes;}}else{speed=0;lastTime=0;}
             switch(state){case DownloadManager.STATUS_PENDING:line="Aguardando início…";break;case DownloadManager.STATUS_RUNNING:line="Baixando…";break;case DownloadManager.STATUS_PAUSED:line="Aguardando rede ou nova tentativa do Android ("+reason+")";break;case DownloadManager.STATUS_SUCCESSFUL:line="Download concluído. Pronto para verificar e instalar.";break;case DownloadManager.STATUS_FAILED:line="Download falhou ("+reason+"). Tente novamente.";break;default:break;}
-            info=(total>0?(int)Math.min(100,Math.max(0,100.0*bytes/total))+"%  ·  ":"")+format(Math.max(0,bytes))+" / "+format(total)+"  ·  "+format((long)speed)+"/s";if(speed>0&&total>bytes)info+="  ·  ~"+(long)Math.ceil((total-bytes)/speed)+" s";
+            info=format(Math.max(0,bytes))+" / "+format(total)+"  ·  "+format((long)speed)+"/s";if(speed>0&&total>bytes)info+="  ·  ~"+(long)Math.ceil((total-bytes)/speed)+" s";
         }
-        if(status==null)return;status.setText(verifying?"Verificando integridade do APK…":line);details.setText(info);progress.setProgress(total>0?(int)Math.min(100,Math.max(0,100.0*bytes/total)):0);
-        boolean active=id>=0&&state!=DownloadManager.STATUS_FAILED;check.setEnabled(!checking&&!verifying&&id<0);download.setText((id>=0&&state==DownloadManager.STATUS_FAILED)||(release!=null&&release.key().equals(prefs.getString("suppressed","")))?"Tentar novamente":"Baixar atualização");download.setEnabled(!checking&&!verifying&&release!=null&&!active);cancel.setEnabled(id>=0&&!verifying);install.setEnabled(state==DownloadManager.STATUS_SUCCESSFUL&&!verifying);
+        if(status==null)return;
+        boolean failed=state==DownloadManager.STATUS_FAILED, complete=state==DownloadManager.STATUS_SUCCESSFUL;
+        boolean active=id>=0&&!failed&&!complete;
+        boolean error=failed||line.startsWith("Falha:")||line.startsWith("APK rejeitado:")||line.startsWith("Não foi possível");
+        available.setText(release!=null?"Versão "+release.version+"  •  "+format(release.bytes):checking?"Consultando versões":error?"Não foi possível atualizar":"Atualizações");
+        status.setText(verifying?"Verificando integridade do APK…":line);status.setTextColor(error?0xffa32934:MUTED);
+        int pct=total>0?(int)Math.min(100,Math.max(0,100.0*bytes/total)):0;
+        progressArea.setVisibility(id>=0||verifying?View.VISIBLE:View.GONE);percent.setText(pct+"%");details.setText(info);progress.setIndeterminate(verifying||state==DownloadManager.STATUS_PENDING);if(!progress.isIndeterminate())progress.setProgress(pct);
+        boolean retry=failed||(release!=null&&release.key().equals(prefs.getString("suppressed","")));
+        check.setText(checking?"Verificando…":error&&release==null?"Tentar novamente":"Verificar");check.setVisibility(id<0?View.VISIBLE:View.GONE);check.setEnabled(!checking&&!verifying&&id<0);check.setAlpha(check.isEnabled()?1f:.55f);
+        download.setText(retry?"Tentar novamente":"Baixar");download.setVisibility(release!=null&&!active&&!complete?View.VISIBLE:View.GONE);download.setEnabled(!checking&&!verifying&&release!=null&&!active&&!complete);
+        cancel.setText(complete?"Descartar":"Cancelar");cancel.setVisibility(id>=0&&!verifying?View.VISIBLE:View.GONE);cancel.setEnabled(id>=0&&!verifying);
+        install.setVisibility(complete?View.VISIBLE:View.GONE);install.setEnabled(complete&&!verifying);install.setAlpha(install.isEnabled()?1f:.55f);
+        releasePage.setVisibility(validRepo(repo())?View.VISIBLE:View.GONE);
+
     }
     private void install(){
         if(id<0||release==null||verifying)return;

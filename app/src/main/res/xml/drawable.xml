@@ -134,4 +134,25 @@
     <item drawable="glass_termux" />
     <item drawable="glass_github" />
     <item drawable="glass_microsoft_365" />
+    <category title="Compras e serviços" />
+    <item drawable="glass_shopee" />
+    <item drawable="glass_amazon_shopping" />
+    <item drawable="glass_mercado_livre" />
+    <item drawable="glass_olx" />
+    <item drawable="glass_ifood" />
+    <item drawable="glass_rappi" />
+    <item drawable="glass_uber" />
+    <item drawable="glass_99" />
+    <item drawable="glass_indrive" />
+    <item drawable="glass_shein" />
+    <item drawable="glass_temu" />
+    <item drawable="glass_magalu" />
+    <item drawable="glass_casas_bahia" />
+    <item drawable="glass_americanas" />
+    <item drawable="glass_carrefour" />
+    <item drawable="glass_correios" />
+    <item drawable="glass_melhor_envio" />
+    <item drawable="glass_booking" />
+    <item drawable="glass_airbnb" />
+    <item drawable="glass_waze" />
 </resources>

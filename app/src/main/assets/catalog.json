@@ -1087,5 +1087,165 @@
     "components": [
       "com.microsoft.office.officehubrow/com.microsoft.office.officehubrow.MainActivity"
     ]
+  },
+  {
+    "drawable": "glass_shopee",
+    "label": "Shopee",
+    "category": "Compras e serviços",
+    "components": [
+      "com.shopee.br/com.shopee.app.ui.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_amazon_shopping",
+    "label": "Amazon Shopping",
+    "category": "Compras e serviços",
+    "components": [
+      "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_mercado_livre",
+    "label": "Mercado Livre",
+    "category": "Compras e serviços",
+    "components": [
+      "com.mercadolibre/com.mercadolibre.activities.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_olx",
+    "label": "OLX",
+    "category": "Compras e serviços",
+    "components": [
+      "com.schibsted.bomnegocio.androidApp/com.schibsted.bomnegocio.androidApp.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_ifood",
+    "label": "iFood",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.brainweb.ifood/br.com.ifood.app.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_rappi",
+    "label": "Rappi",
+    "category": "Compras e serviços",
+    "components": [
+      "com.grability.rappi/com.grability.rappi.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uber",
+    "label": "Uber",
+    "category": "Compras e serviços",
+    "components": [
+      "com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"
+    ]
+  },
+  {
+    "drawable": "glass_99",
+    "label": "99",
+    "category": "Compras e serviços",
+    "components": [
+      "com.taxis99/com.taxis99.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_indrive",
+    "label": "inDrive",
+    "category": "Compras e serviços",
+    "components": [
+      "sinet.startup.inDriver/sinet.startup.inDriver.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_shein",
+    "label": "SHEIN",
+    "category": "Compras e serviços",
+    "components": [
+      "com.zzkko/com.zzkko.ui.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_temu",
+    "label": "Temu",
+    "category": "Compras e serviços",
+    "components": [
+      "com.einnovation.temu/com.einnovation.temu.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_magalu",
+    "label": "Magalu",
+    "category": "Compras e serviços",
+    "components": [
+      "com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_casas_bahia",
+    "label": "Casas Bahia",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.casasbahia/br.com.casasbahia.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_americanas",
+    "label": "Americanas",
+    "category": "Compras e serviços",
+    "components": [
+      "com.b2w.americanas/com.b2w.americanas.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_carrefour",
+    "label": "Carrefour",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.carrefour/br.com.carrefour.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_correios",
+    "label": "Correios",
+    "category": "Compras e serviços",
+    "components": [
+      "br.com.correios.preatendimento/br.com.correios.preatendimento.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_melhor_envio",
+    "label": "Melhor Envio",
+    "category": "Compras e serviços",
+    "components": [
+      "com.melhorenvio.app/com.melhorenvio.app.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_booking",
+    "label": "Booking.com",
+    "category": "Compras e serviços",
+    "components": [
+      "com.booking/com.booking.startup.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_airbnb",
+    "label": "Airbnb",
+    "category": "Compras e serviços",
+    "components": [
+      "com.airbnb.android/com.airbnb.android.activities.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_waze",
+    "label": "Waze",
+    "category": "Compras e serviços",
+    "components": [
+      "com.waze/com.waze.FreeMapAppActivity"
+    ]
   }
 ]
