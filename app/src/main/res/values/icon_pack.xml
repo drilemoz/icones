@@ -344,5 +344,35 @@
     <item>glass_ride_with_gps</item>
     <item>glass_trailforks</item>
     <item>glass_peakfinder</item>
+    <item>glass_duolingo</item>
+    <item>glass_babbel</item>
+    <item>glass_busuu</item>
+    <item>glass_memrise</item>
+    <item>glass_khan_academy</item>
+    <item>glass_coursera</item>
+    <item>glass_udemy</item>
+    <item>glass_edx</item>
+    <item>glass_quizlet</item>
+    <item>glass_anki</item>
+    <item>glass_kindle</item>
+    <item>glass_kobo</item>
+    <item>glass_wattpad</item>
+    <item>glass_audible</item>
+    <item>glass_goodreads</item>
+    <item>glass_myfitnesspal</item>
+    <item>glass_yazio</item>
+    <item>glass_fatsecret</item>
+    <item>glass_fitbit</item>
+    <item>glass_garmin_connect</item>
+    <item>glass_zepp</item>
+    <item>glass_headspace</item>
+    <item>glass_calm</item>
+    <item>glass_sleep_cycle</item>
+    <item>glass_obsidian</item>
+    <item>glass_ticktick</item>
+    <item>glass_anydo</item>
+    <item>glass_dropbox</item>
+    <item>glass_mega</item>
+    <item>glass_pcloud</item>
   </string-array>
 </resources>

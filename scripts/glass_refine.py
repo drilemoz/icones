@@ -20,11 +20,16 @@ made=[]
 def tile(key,colors,mark):
     name='glass_'+key
     a,b=colors
-    xml=f'''<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="85%" y2="100%"><stop stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient><radialGradient id="glow" cx="24%" cy="8%" r="85%"><stop stop-color="white" stop-opacity=".25"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><linearGradient id="rim" x2="0%" y2="100%"><stop stop-color="white" stop-opacity=".65"/><stop offset=".52" stop-color="white" stop-opacity=".09"/><stop offset="1" stop-color="#102030" stop-opacity=".16"/></linearGradient><clipPath id="mask"><path d="{SH}"/></clipPath></defs><g clip-path="url(#mask)"><path d="{SH}" fill="url(#bg)"/><rect width="128" height="128" fill="url(#glow)"/><path d="{SH}" fill="none" stroke="url(#rim)" stroke-width="2.6"/>{mark}</g></svg>'''
+    xml=f'''<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="85%" y2="100%"><stop stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient><radialGradient id="glow" cx="24%" cy="8%" r="85%"><stop stop-color="white" stop-opacity=".14"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><clipPath id="mask"><path d="{SH}"/></clipPath></defs><g clip-path="url(#mask)"><path d="{SH}" fill="url(#bg)"/><rect width="128" height="128" fill="url(#glow)"/>{mark}</g></svg>'''
     SVG.mkdir(parents=True,exist_ok=True)
     (SVG/f'{name}.svg').write_text(xml+'\n')
     # Supersample edges for a clean 512 px master.
     import io
     raw=cairosvg.svg2png(bytestring=xml.encode(),output_width=1024,output_height=1024)
-    Image.open(io.BytesIO(raw)).convert('RGBA').resize((512,512),Image.Resampling.LANCZOS).save(OUT/f'{name}.png',optimize=True)
+    master=Image.open(io.BytesIO(raw)).convert('RGBA')
+    image=master.resize((512,512),Image.Resampling.LANCZOS)
+    alpha=master.getchannel('A').resize((512,512),Image.Resampling.BOX)
+    image.putalpha(alpha)
+    clean=Image.new('RGBA',image.size); clean.paste(image,mask=alpha.point(lambda x:255 if x else 0))
+    clean.save(OUT/f'{name}.png')
     made.append(name)

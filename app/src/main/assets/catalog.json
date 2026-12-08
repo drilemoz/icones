@@ -2662,5 +2662,185 @@
     "label": "PeakFinder",
     "category": "Navegação e outdoor",
     "components": []
+  },
+  {
+    "drawable": "glass_duolingo",
+    "label": "Duolingo",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_babbel",
+    "label": "Babbel",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_busuu",
+    "label": "Busuu",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_memrise",
+    "label": "Memrise",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_khan_academy",
+    "label": "Khan Academy",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_coursera",
+    "label": "Coursera",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_udemy",
+    "label": "Udemy",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_edx",
+    "label": "edX",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_quizlet",
+    "label": "Quizlet",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_anki",
+    "label": "AnkiDroid",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_kindle",
+    "label": "Kindle",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_kobo",
+    "label": "Kobo Books",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_wattpad",
+    "label": "Wattpad",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_audible",
+    "label": "Audible",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_goodreads",
+    "label": "Goodreads",
+    "category": "Educação e leitura",
+    "components": []
+  },
+  {
+    "drawable": "glass_myfitnesspal",
+    "label": "MyFitnessPal",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_yazio",
+    "label": "YAZIO",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_fatsecret",
+    "label": "FatSecret",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_fitbit",
+    "label": "Fitbit",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_garmin_connect",
+    "label": "Garmin Connect",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_zepp",
+    "label": "Zepp",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_headspace",
+    "label": "Headspace",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_calm",
+    "label": "Calm",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_sleep_cycle",
+    "label": "Sleep Cycle",
+    "category": "Saúde e bem-estar",
+    "components": []
+  },
+  {
+    "drawable": "glass_obsidian",
+    "label": "Obsidian",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "glass_ticktick",
+    "label": "TickTick",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "glass_anydo",
+    "label": "Any.do",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "glass_dropbox",
+    "label": "Dropbox",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "glass_mega",
+    "label": "MEGA",
+    "category": "Produtividade e arquivos",
+    "components": []
+  },
+  {
+    "drawable": "glass_pcloud",
+    "label": "pCloud",
+    "category": "Produtividade e arquivos",
+    "components": []
   }
 ]

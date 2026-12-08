@@ -49,3 +49,13 @@ for e in calendar_entries:
     assert len(set(variants))==31
 assert {x.text for x in ET.parse(base/'res/values/icon_pack.xml').find('string-array')}==names
 print(f'{len(expected_calendars)} associações de calendário dinâmico; 31 variantes únicas por calendário.')
+
+# The active SVG masters must not reintroduce the external white rim.
+root_dir=base.parents[2]
+folders=[*(f'refined_v{i}' for i in range(1,7)),*(f'round{i}' for i in range(11,16))]
+masters={p.stem:p for folder in folders for p in (root_dir/'artwork'/folder).glob('glass_*.svg')}
+expected=names|{e['calendarPrefix']+str(d) for e in calendar_entries for d in range(1,32)}
+assert set(masters)==expected
+for name,path in masters.items():
+    assert 'stroke="url(#rim)"' not in path.read_text(), name
+print(f'{len(masters)} fontes ativas sem contorno externo.')
