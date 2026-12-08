@@ -186,4 +186,24 @@
     <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity}" drawable="glass_twitch" />
     <item component="ComponentInfo{tv.pluto.android/tv.pluto.android.MainActivity}" drawable="glass_pluto_tv" />
     <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.StartActivity}" drawable="glass_vlc" />
+    <item component="ComponentInfo{com.microsoft.office.word/com.microsoft.office.word.WordActivity}" drawable="glass_word" />
+    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.excel.ExcelActivity}" drawable="glass_excel" />
+    <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PowerPointActivity}" drawable="glass_powerpoint" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="glass_outlook" />
+    <item component="ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.MainActivity}" drawable="glass_onedrive" />
+    <item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity}" drawable="glass_onenote" />
+    <item component="ComponentInfo{notion.id/notion.local.id.MainActivity}" drawable="glass_notion" />
+    <item component="ComponentInfo{com.evernote/com.evernote.ui.HomeActivity}" drawable="glass_evernote" />
+    <item component="ComponentInfo{com.todoist/com.todoist.activity.HomeActivity}" drawable="glass_todoist" />
+    <item component="ComponentInfo{com.trello/com.trello.home.HomeActivity}" drawable="glass_trello" />
+    <item component="ComponentInfo{com.Slack/com.Slack.ui.HomeActivity}" drawable="glass_slack" />
+    <item component="ComponentInfo{com.microsoft.teams/com.microsoft.teams.Launcher}" drawable="glass_teams" />
+    <item component="ComponentInfo{com.adobe.reader/com.adobe.reader.AdobeReader}" drawable="glass_acrobat" />
+    <item component="ComponentInfo{com.canva.editor/com.canva.editor.LauncherActivity}" drawable="glass_canva" />
+    <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.main.MainActivity}" drawable="glass_capcut" />
+    <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="glass_bitwarden" />
+    <item component="ComponentInfo{ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver}" drawable="glass_zarchiver" />
+    <item component="ComponentInfo{com.termux/com.termux.app.TermuxActivity}" drawable="glass_termux" />
+    <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="glass_github" />
+    <item component="ComponentInfo{com.microsoft.office.officehubrow/com.microsoft.office.officehubrow.MainActivity}" drawable="glass_microsoft_365" />
 </resources>

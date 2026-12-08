@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.7 (8)
+- 20 novos ícones de ferramentas e produtividade desenhados por código, total de 127; 201 associações candidatas.
+- GitHub separado de GitHub Manager.
+- Recursos anteriores, SDK 36, assinatura, atualizador e workflows preservados.
+- Validação estrutural local; build, Lint e testes reais pendentes.
+
 ## 1.0.6 (7)
 - 20 novos ícones programáticos de música e entretenimento, total de 107.
 - YouTube Music e VLC passam a ter associação dedicada, sem duplicação de componentes.

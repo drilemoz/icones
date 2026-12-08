@@ -113,4 +113,25 @@
     <item drawable="glass_twitch" />
     <item drawable="glass_pluto_tv" />
     <item drawable="glass_vlc" />
+    <category title="Ferramentas e produtividade" />
+    <item drawable="glass_word" />
+    <item drawable="glass_excel" />
+    <item drawable="glass_powerpoint" />
+    <item drawable="glass_outlook" />
+    <item drawable="glass_onedrive" />
+    <item drawable="glass_onenote" />
+    <item drawable="glass_notion" />
+    <item drawable="glass_evernote" />
+    <item drawable="glass_todoist" />
+    <item drawable="glass_trello" />
+    <item drawable="glass_slack" />
+    <item drawable="glass_teams" />
+    <item drawable="glass_acrobat" />
+    <item drawable="glass_canva" />
+    <item drawable="glass_capcut" />
+    <item drawable="glass_bitwarden" />
+    <item drawable="glass_zarchiver" />
+    <item drawable="glass_termux" />
+    <item drawable="glass_github" />
+    <item drawable="glass_microsoft_365" />
 </resources>

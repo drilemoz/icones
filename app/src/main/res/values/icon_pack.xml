@@ -108,5 +108,25 @@
     <item>glass_twitch</item>
     <item>glass_pluto_tv</item>
     <item>glass_vlc</item>
+    <item>glass_word</item>
+    <item>glass_excel</item>
+    <item>glass_powerpoint</item>
+    <item>glass_outlook</item>
+    <item>glass_onedrive</item>
+    <item>glass_onenote</item>
+    <item>glass_notion</item>
+    <item>glass_evernote</item>
+    <item>glass_todoist</item>
+    <item>glass_trello</item>
+    <item>glass_slack</item>
+    <item>glass_teams</item>
+    <item>glass_acrobat</item>
+    <item>glass_canva</item>
+    <item>glass_capcut</item>
+    <item>glass_bitwarden</item>
+    <item>glass_zarchiver</item>
+    <item>glass_termux</item>
+    <item>glass_github</item>
+    <item>glass_microsoft_365</item>
   </string-array>
 </resources>

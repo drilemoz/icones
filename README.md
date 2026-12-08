@@ -1,5 +1,5 @@
-# Uai Glass 1.0.6
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 7, SDK 36, minSdk 23. 107 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.7
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 8, SDK 36, minSdk 23. 127 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -33,3 +33,6 @@ Abra **Diagnóstico de ícones** e copie o relatório se alguma associação nã
 
 ## Rodada 5 — música e entretenimento
 20 ícones novos em `artwork/round5`, regeneráveis com `python3 scripts/generate_round5.py`. YouTube Music e VLC agora usam ícones dedicados em vez dos genéricos. Os componentes novos são candidatos não confirmados em aparelho, inclusive Uai Music; use o diagnóstico ou seleção manual se necessário.
+
+## Rodada 6 — ferramentas e produtividade
+20 novos ícones em `artwork/round6`, regeneráveis com `python3 scripts/generate_round6.py`. Total: 127 ícones, 201 associações candidatas. Os componentes são candidatos não verificados em aparelho; consulte o diagnóstico local ou use seleção manual. GitHub e GitHub Manager têm recursos separados.

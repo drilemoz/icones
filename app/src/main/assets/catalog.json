@@ -927,5 +927,165 @@
     "components": [
       "org.videolan.vlc/org.videolan.vlc.StartActivity"
     ]
+  },
+  {
+    "drawable": "glass_word",
+    "label": "Microsoft Word",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.word/com.microsoft.office.word.WordActivity"
+    ]
+  },
+  {
+    "drawable": "glass_excel",
+    "label": "Microsoft Excel",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.excel/com.microsoft.office.excel.ExcelActivity"
+    ]
+  },
+  {
+    "drawable": "glass_powerpoint",
+    "label": "Microsoft PowerPoint",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PowerPointActivity"
+    ]
+  },
+  {
+    "drawable": "glass_outlook",
+    "label": "Microsoft Outlook",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_onedrive",
+    "label": "Microsoft OneDrive",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_onenote",
+    "label": "Microsoft OneNote",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_notion",
+    "label": "Notion",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "notion.id/notion.local.id.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_evernote",
+    "label": "Evernote",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.evernote/com.evernote.ui.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_todoist",
+    "label": "Todoist",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.todoist/com.todoist.activity.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_trello",
+    "label": "Trello",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.trello/com.trello.home.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_slack",
+    "label": "Slack",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.Slack/com.Slack.ui.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_teams",
+    "label": "Microsoft Teams",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.teams/com.microsoft.teams.Launcher"
+    ]
+  },
+  {
+    "drawable": "glass_acrobat",
+    "label": "Adobe Acrobat",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.adobe.reader/com.adobe.reader.AdobeReader"
+    ]
+  },
+  {
+    "drawable": "glass_canva",
+    "label": "Canva",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.canva.editor/com.canva.editor.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "glass_capcut",
+    "label": "CapCut",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.lemon.lvoverseas/com.vega.main.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_bitwarden",
+    "label": "Bitwarden",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_zarchiver",
+    "label": "ZArchiver",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver"
+    ]
+  },
+  {
+    "drawable": "glass_termux",
+    "label": "Termux",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.termux/com.termux.app.TermuxActivity"
+    ]
+  },
+  {
+    "drawable": "glass_github",
+    "label": "GitHub",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.github.android/com.github.android.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_microsoft_365",
+    "label": "Microsoft 365 Copilot",
+    "category": "Ferramentas e produtividade",
+    "components": [
+      "com.microsoft.office.officehubrow/com.microsoft.office.officehubrow.MainActivity"
+    ]
   }
 ]

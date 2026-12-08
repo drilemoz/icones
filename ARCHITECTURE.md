@@ -20,3 +20,5 @@
 - Rodada 4: SVGs em artwork/round4; diagnóstico local via ACTION_MAIN/CATEGORY_LAUNCHER, visibilidade limitada a atividades lançáveis; comparação de componentes e pacote, sem transmissão. Miniaturas amostradas via BitmapFactory para reduzir memória.
 
 - Rodada 5: fontes SVG em artwork/round5, gerador idempotente, migração das associações genéricas para os ícones dedicados de YouTube Music e VLC.
+
+- Rodada 6: fontes SVG em artwork/round6 e gerador idempotente scripts/generate_round6.py; associações candidatas sincronizadas nos XMLs e catálogo.
