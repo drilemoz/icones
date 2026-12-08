@@ -36,3 +36,5 @@
 - Refinamento 1.0.13: `artwork/refined_v1` e `scripts/refine_round1.py` sobrescrevem somente os recursos visuais de 32 itens e 31 datas, mantendo os identificadores e os mapeamentos. Arte renderizada em 1024 px e reduzida para 512 px. Executar após geradores históricos.
 
 - Refinamento 1.0.14: `scripts/glass_refine.py` centraliza o renderizador dos dois refinamentos; `scripts/refine_round2.py` e `artwork/refined_v2` redesenham 43 ícones sem mudar catálogo, mapeamentos ou Java.
+
+- Refinamento 1.0.15: `scripts/refine_round3.py` usa `glass_refine.py` e grava 40 SVGs em `artwork/refined_v3` e PNGs correspondentes. Não altera metadados ou associações.

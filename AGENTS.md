@@ -14,3 +14,5 @@ Preserve os componentes confirmados na rodada 10; não substitua atividades dist
 Preserve o refinamento 1.0.13 e aplique `scripts/refine_round1.py` após geradores históricos quando necessário. Não volte a usar recortes raster para os essenciais.
 
 Preserve o refinamento 1.0.14: `scripts/glass_refine.py` é o renderizador comum. Execute os refinamentos 1 e 2, nessa ordem, após geradores históricos. Não alterar identificadores ou associações durante ajustes puramente visuais.
+
+Preserve o refinamento 1.0.15; execute `scripts/refine_round3.py` depois dos refinamentos 1 e 2. São 115 itens distintos refinados até aqui.

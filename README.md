@@ -1,5 +1,5 @@
-# Uai Glass 1.0.14
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 15, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.15
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 16, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -9,7 +9,7 @@ Envie o conteúdo desta pasta para um repositório GitHub. Em Actions, selecione
 Instale o APK. Abra Uai Glass para explorar, pesquisar e visualizar os ícones. No launcher compatível, procure Aparência > Pacote de ícones > Uai Glass. A associação automática usa nomes de componentes candidatos; depende da versão instalada do app e do launcher. O calendário possui 31 variantes dinâmicas e um fallback neutro; o relógio permanece estático. O Uai Sentinela não foi alterado nem testado nesta entrega; deve ler o formato appfilter e oferecer seleção de pacote. O seletor ADW/Nova foi implementado em caráter inicial, mas exige teste real. A aplicação global é responsabilidade do launcher, não deste aplicativo.
 
 ## Arte
-Os 19 essenciais originalmente recortados da grade inicial foram substituídos por desenhos vetoriais na 1.0.13. O calendário, suas 31 datas e 12 apps populares também receberam redesenho. PNGs RGBA 512 × 512 renderizados a 1024 px e reduzidos com Lanczos. Na 1.0.14, mais 43 ícones foram refinados, totalizando 75 de 223 itens do catálogo. Nesta segunda rodada, 180 ícones e todas as 31 datas foram preservados byte a byte.
+Os 19 essenciais originalmente recortados da grade inicial foram substituídos por desenhos vetoriais na 1.0.13. O calendário, suas 31 datas e 12 apps populares também receberam redesenho. PNGs RGBA 512 × 512 renderizados a 1024 px e reduzidos com Lanczos. Na 1.0.14, mais 43 ícones foram refinados, totalizando 75 de 223 itens do catálogo. Nesta segunda rodada, 180 ícones e todas as 31 datas foram preservados byte a byte. Na 1.0.15, mais 40 itens foram refinados, totalizando 115/223.
 
 ## Validação
 `python3 scripts/validate.py` verifica a estrutura e a consistência de PNG, XML e catálogo. A compilação Android e os testes em aparelhos dependem do workflow; não realizados neste ambiente.
@@ -57,3 +57,6 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Refinamento visual 1.0.14
 43 ícones existentes redesenhados: 18 Google, 11 comunicação, 6 tela inicial, 5 AL Sistemas, Uai Music, Gemini e Assistente Google. O renderizador comum `scripts/glass_refine.py` é usado pelos dois refinamentos. Execute `python3 scripts/refine_round1.py` e `python3 scripts/refine_round2.py` após geradores históricos, nessa ordem. Fontes finais em `artwork/refined_v2`. 223 ícones, 321 associações e 31 variantes de data mantidas; 75 itens refinados acumulados. Prévia comparativa em 66 px inspecionada; PNGs decodificados e consistência XML validada. Build, Lint e instalação em dispositivo pendentes.
+
+## Refinamento visual 1.0.15
+40 ícones existentes (20 bancos/pagamentos, Binance e 19 de música/entretenimento). Uai Music já foi refinado na rodada anterior. Fontes finais em `artwork/refined_v3`, regeneração com `python3 scripts/refine_round3.py` após refinamentos 1 e 2. Mantidos 223 itens, 321 associações, 31 datas, Java, workflows e 183 PNGs do catálogo sem alterações. Arte estilizada, não oficial. Build, Lint e testes em dispositivo pendentes.

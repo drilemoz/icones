@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.15 (16)
+- Refinamento de 40 ícones existentes: 21 financeiros e 19 de música/entretenimento; total acumulado 115/223.
+- Renderizador vetorial compartilhado, PNG RGBA 512 px supersampled a 1024 px.
+- 183 outros ícones, calendário, catálogo, 321 associações, Java e workflows preservados.
+- Validação estrutural e comparação visual; build, Lint e teste real pendentes.
+
 ## 1.0.14 (15)
 - Refinamento de 43 ícones existentes, total acumulado de 75/223. Google, comunicação, tela inicial e AL Sistemas.
 - Renderizador vetorial compartilhado, silhueta uniforme e contraste ajustado; 1024 px reduzidos a PNG RGBA 512 px.
