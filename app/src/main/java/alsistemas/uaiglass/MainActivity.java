@@ -103,24 +103,92 @@ public class MainActivity extends Activity {
         Intent intent=new Intent(Intent.ACTION_MAIN);intent.addCategory(Intent.CATEGORY_LAUNCHER);
         android.content.pm.PackageManager pm=getPackageManager();
         List<android.content.pm.ResolveInfo> apps=pm.queryIntentActivities(intent,0);
-        apps=new ArrayList<>(apps);Collections.sort(apps,(a,b)->String.CASE_INSENSITIVE_ORDER.compare(a.loadLabel(pm).toString(),b.loadLabel(pm).toString()));
-        ArrayList<String> rows=new ArrayList<>();Set<String> seen=new HashSet<>();int exact=0,possible=0,missing=0;
+        ArrayList<DiagnosticReport.Row> rows=new ArrayList<>();Set<String> seen=new HashSet<>();
         for(android.content.pm.ResolveInfo app:apps){
             if(app.activityInfo==null)continue;
             android.content.ComponentName cn=new android.content.ComponentName(app.activityInfo.packageName,app.activityInfo.name);
             String full=cn.flattenToString();if(!seen.add(full))continue;
-            String matched=componentIcons.get(full);Set<String> candidates=packageIcons.get(cn.getPackageName());String status;
-            if(matched!=null){exact++;status="Exato: "+matched;}
-            else if(candidates!=null){possible++;status="Pacote conhecido, atividade diferente: "+new TreeSet<>(candidates);}
-            else{missing++;status="Sem associação";}
-            rows.add(app.loadLabel(pm)+" | "+full+" | "+status);
+            rows.add(new DiagnosticReport.Row(app.loadLabel(pm).toString(),full,componentIcons.get(full),packageIcons.get(cn.getPackageName())));
         }
-        String report="Uai Glass "+BuildConfig.VERSION_NAME+" — diagnóstico local\nExatos: "+exact+" | Pacote conhecido: "+possible+" | Sem associação: "+missing+"\n\n"+android.text.TextUtils.join("\n\n",rows);
-        ScrollView scroll=new ScrollView(this);TextView body=text(report,13,0xff25283d);body.setPadding(dp(20),dp(12),dp(20),dp(12));body.setTextIsSelectable(true);scroll.addView(body);
-        new AlertDialog.Builder(this).setTitle("Diagnóstico de ícones").setView(scroll).setNeutralButton("Copiar relatório",(d,w)->{
-            android.content.ClipboardManager clipboard=(android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE);
-            if(clipboard!=null)clipboard.setPrimaryClip(android.content.ClipData.newPlainText("Diagnóstico Uai Glass",report));
-        }).setPositiveButton("Fechar",null).show();
+        new DiagnosticScreen(new DiagnosticReport(rows)).show();
+    }
+    private void copyDiagnostic(String title,String value){
+        android.content.ClipboardManager clipboard=(android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE);
+        if(clipboard!=null){clipboard.setPrimaryClip(android.content.ClipData.newPlainText(title,value));Toast.makeText(this,"Copiado",Toast.LENGTH_SHORT).show();}
+    }
+    private final class DiagnosticScreen {
+        private final DiagnosticReport report;
+        private final android.app.Dialog dialog=new android.app.Dialog(MainActivity.this,android.R.style.Theme_Material_Light_NoActionBar);
+        private final ArrayList<DiagnosticReport.Row> visible=new ArrayList<>();
+        private final DiagnosticReport.Status[] modes={null,DiagnosticReport.Status.MISSING,DiagnosticReport.Status.PARTIAL,DiagnosticReport.Status.EXACT};
+        private int selected;
+        private String searchQuery="";
+        private TextView empty,caption;
+        private ListView list;
+        private BaseAdapter adapter;
+        DiagnosticScreen(DiagnosticReport report){this.report=report;selected=report.pending()>0?0:3;}
+        private Button action(String label,boolean primary){
+            Button b=new Button(MainActivity.this);b.setAllCaps(false);b.setText(label);b.setTextSize(13);
+            b.setMinHeight(dp(48));b.setMinimumHeight(dp(48));b.setPadding(dp(8),dp(4),dp(8),dp(4));
+            b.setTextColor(primary?Color.WHITE:0xff315fc5);b.setBackground(bg(primary?0xff315fc5:0xffe8eefb,12));return b;
+        }
+        private void refresh(){
+            visible.clear();visible.addAll(report.filter(modes[selected],searchQuery));adapter.notifyDataSetChanged();
+            caption.setText(visible.size()+" resultados • toque para ver detalhes");
+            empty.setText(report.rows.isEmpty()?"Nenhum aplicativo lançável encontrado.":!searchQuery.trim().isEmpty()?"Nenhum resultado nesta categoria.":selected==0?"Nenhuma pendência. Todos os componentes encontrados têm associação exata.":"Nenhum aplicativo nesta categoria.");
+            list.setSelection(0);
+        }
+        void show(){
+            LinearLayout root=new LinearLayout(MainActivity.this);root.setOrientation(LinearLayout.VERTICAL);root.setBackgroundColor(0xfff5f6fc);
+            root.setPadding(dp(16),dp(12),dp(16),dp(12));
+            root.setOnApplyWindowInsetsListener((v,insets)->{
+                int l,t,r,b;if(android.os.Build.VERSION.SDK_INT>=30){android.graphics.Insets i=insets.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout()|WindowInsets.Type.ime());l=i.left;t=i.top;r=i.right;b=i.bottom;}
+                else{l=insets.getSystemWindowInsetLeft();t=insets.getSystemWindowInsetTop();r=insets.getSystemWindowInsetRight();b=insets.getSystemWindowInsetBottom();}
+                v.setPadding(dp(16)+l,dp(12)+t,dp(16)+r,dp(12)+b);return insets;
+            });
+            LinearLayout header=new LinearLayout(MainActivity.this);header.setGravity(Gravity.CENTER_VERTICAL);
+            TextView title=text("Diagnóstico de ícones",22,0xff171a2d);title.setTypeface(null,Typeface.BOLD);header.addView(title,new LinearLayout.LayoutParams(0,-2,1));
+            Button close=action("Fechar",false);close.setOnClickListener(v->dialog.dismiss());header.addView(close,new LinearLayout.LayoutParams(-2,dp(48)));root.addView(header);
+            TextView total=text(report.rows.size()+" componentes encontrados",14,0xff59627a);total.setPadding(0,dp(8),0,dp(10));root.addView(total);
+            LinearLayout stats=new LinearLayout(MainActivity.this);stats.setOrientation(LinearLayout.HORIZONTAL);
+            String[] labels={"Com ícone","Revisar","Sem ícone"};int[] values={report.count(DiagnosticReport.Status.EXACT),report.count(DiagnosticReport.Status.PARTIAL),report.count(DiagnosticReport.Status.MISSING)};int[] colors={0xff167445,0xff8a5800,0xffb12635};
+            for(int i=0;i<3;i++){
+                LinearLayout tile=new LinearLayout(MainActivity.this);tile.setOrientation(LinearLayout.VERTICAL);tile.setGravity(Gravity.CENTER);tile.setPadding(dp(4),dp(10),dp(4),dp(10));tile.setBackground(bg(Color.WHITE,14));
+                TextView number=text(String.valueOf(values[i]),24,colors[i]);number.setTypeface(null,Typeface.BOLD);tile.addView(number);
+                TextView label=text(labels[i],12,0xff25283d);label.setGravity(Gravity.CENTER);tile.addView(label);
+                LinearLayout.LayoutParams tileParams=new LinearLayout.LayoutParams(0,-2,1);if(i>0)tileParams.leftMargin=dp(6);stats.addView(tile,tileParams);
+            }
+            root.addView(stats);
+            Spinner filter=new Spinner(MainActivity.this);filter.setContentDescription("Filtrar situação dos ícones");
+            String[] options={"Pendências ("+report.pending()+")","Sem ícone ("+values[2]+")","Revisar associação ("+values[1]+")","Com ícone ("+values[0]+")"};
+            ArrayAdapter<String> choices=new ArrayAdapter<>(MainActivity.this,android.R.layout.simple_spinner_item,options);choices.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);filter.setAdapter(choices);filter.setSelection(selected);
+            LinearLayout.LayoutParams fp=new LinearLayout.LayoutParams(-1,dp(48));fp.topMargin=dp(8);root.addView(filter,fp);
+            EditText search=new EditText(MainActivity.this);search.setSingleLine(true);search.setTextSize(15);search.setHint("Pesquisar aplicativo");search.setContentDescription("Pesquisar aplicativo no diagnóstico");search.setPadding(dp(12),0,dp(12),0);search.setBackground(bg(Color.WHITE,14));root.addView(search,new LinearLayout.LayoutParams(-1,dp(48)));
+            caption=text("",12,0xff59627a);caption.setPadding(0,dp(8),0,dp(6));root.addView(caption);
+            FrameLayout frame=new FrameLayout(MainActivity.this);list=new ListView(MainActivity.this);list.setDivider(new android.graphics.drawable.ColorDrawable(0xffe5e9f1));list.setDividerHeight(dp(1));
+            empty=text("",15,0xff59627a);empty.setGravity(Gravity.CENTER);empty.setPadding(dp(16),dp(12),dp(16),dp(12));frame.addView(list,new FrameLayout.LayoutParams(-1,-1));frame.addView(empty,new FrameLayout.LayoutParams(-1,-1));root.addView(frame,new LinearLayout.LayoutParams(-1,0,1));
+            adapter=new BaseAdapter(){
+                public int getCount(){return visible.size();}public Object getItem(int p){return visible.get(p);}public long getItemId(int p){return p;}
+                public View getView(int p,View old,android.view.ViewGroup parent){
+                    LinearLayout cell;TextView name,state;
+                    if(old==null){cell=new LinearLayout(MainActivity.this);cell.setOrientation(LinearLayout.VERTICAL);cell.setPadding(dp(12),dp(10),dp(12),dp(10));cell.setBackgroundColor(Color.WHITE);name=text("",16,0xff25283d);name.setTypeface(null,Typeface.BOLD);state=text("",12,0xff59627a);cell.addView(name);cell.addView(state);}
+                    else{cell=(LinearLayout)old;name=(TextView)cell.getChildAt(0);state=(TextView)cell.getChildAt(1);}
+                    DiagnosticReport.Row row=visible.get(p);name.setText(row.label);state.setText(row.status==DiagnosticReport.Status.EXACT?"Com ícone":row.status==DiagnosticReport.Status.PARTIAL?"Atividade diferente — revisar":"Sem associação");state.setTextColor(row.status==DiagnosticReport.Status.EXACT?0xff167445:row.status==DiagnosticReport.Status.PARTIAL?0xff8a5800:0xffb12635);return cell;
+                }
+            };
+            list.setAdapter(adapter);list.setEmptyView(empty);
+            list.setOnItemClickListener((parent,view,pos,id)->{
+                DiagnosticReport.Row row=visible.get(pos);TextView detail=text(row.component+"\n\n"+row.detail,14,0xff25283d);detail.setTextIsSelectable(true);detail.setPadding(dp(20),dp(16),dp(20),dp(16));ScrollView detailScroll=new ScrollView(MainActivity.this);detailScroll.addView(detail);
+                new AlertDialog.Builder(MainActivity.this).setTitle(row.label).setView(detailScroll).setNeutralButton("Copiar dados",(d,w)->copyDiagnostic(row.label,row.line())).setPositiveButton("Fechar",null).show();
+            });
+            LinearLayout footer=new LinearLayout(MainActivity.this);footer.setPadding(0,dp(8),0,0);
+            Button pending=action("Copiar pendências",true);pending.setEnabled(report.pending()>0);pending.setAlpha(report.pending()>0?1f:0.5f);pending.setOnClickListener(v->copyDiagnostic("Pendências Uai Glass",report.export(BuildConfig.VERSION_NAME,true)));footer.addView(pending,new LinearLayout.LayoutParams(0,dp(52),1));
+            Button all=action("Copiar tudo",false);all.setOnClickListener(v->copyDiagnostic("Diagnóstico Uai Glass",report.export(BuildConfig.VERSION_NAME,false)));LinearLayout.LayoutParams ap=new LinearLayout.LayoutParams(0,dp(52),1);ap.leftMargin=dp(8);footer.addView(all,ap);root.addView(footer);
+            filter.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener(){public void onItemSelected(AdapterView<?> a,View v,int p,long id){selected=p;refresh();}public void onNothingSelected(AdapterView<?> a){}});
+            search.addTextChangedListener(new TextWatcher(){public void beforeTextChanged(CharSequence s,int st,int c,int a){}public void onTextChanged(CharSequence s,int st,int b,int c){searchQuery=s.toString();refresh();}public void afterTextChanged(Editable e){}});
+            dialog.setContentView(root);root.setFocusableInTouchMode(true);root.requestFocus();refresh();
+            dialog.show();android.view.Window win=dialog.getWindow();if(win!=null){win.setLayout(-1,-1);win.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE|android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_HIDDEN);int flags=View.SYSTEM_UI_FLAG_LAYOUT_STABLE|View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN|View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION|View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;if(android.os.Build.VERSION.SDK_INT>=27)flags|=View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;win.getDecorView().setSystemUiVisibility(flags);root.requestApplyInsets();}
+        }
     }
     private void select(Entry e){
         if(picking){Intent data=new Intent();data.putExtra(Intent.EXTRA_SHORTCUT_ICON_RESOURCE,Intent.ShortcutIconResource.fromContext(this,e.icon));data.putExtra("icon",e.name);setResult(RESULT_OK,data);finish();return;}

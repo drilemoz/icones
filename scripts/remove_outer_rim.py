@@ -7,7 +7,7 @@ import cairosvg
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'app/src/main/res/drawable-nodpi'
-FOLDERS=[*(f'refined_v{i}' for i in range(1,7)),*(f'round{i}' for i in range(11,16))]
+FOLDERS=[*(f'refined_v{i}' for i in range(1,7)),*(f'round{i}' for i in range(11,17))]
 def clean(path):
     xml=path.read_text()
     updated=re.sub(r'<linearGradient id="rim"[^>]*>.*?</linearGradient>', '', xml, flags=re.S)

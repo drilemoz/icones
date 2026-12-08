@@ -22,7 +22,7 @@ O repositório do build no GitHub Actions é incorporado automaticamente (não c
 Testes de download, instalação e publicação real ainda pendentes. Não inclui servidor, token no APK, nem instalação silenciosa.
 
 ## Diagnóstico de HTTP 404
-Abra a página Releases pelo botão da central. Execute Gerar Release com os quatro secrets existentes e confira a presença de `update.json` e `UaiGlass-1.0.23.apk` na release pública mais recente. A partir de 1.0.23, confira a etapa Publicar APK único e conferir atualização pública do workflow Gerar APK na branch padrão. O fluxo manual Gerar Release permanece como alternativa. O botão Copiar diagnóstico inclui versão, fonte e estado, sem credenciais.
+Abra a página Releases pelo botão da central. Execute Gerar Release com os quatro secrets existentes e confira a presença de `update.json` e `UaiGlass-1.0.25.apk` na release pública mais recente. A partir de 1.0.23, confira a etapa Publicar APK único e conferir atualização pública do workflow Gerar APK na branch padrão. O fluxo manual Gerar Release permanece como alternativa. O botão Copiar diagnóstico inclui versão, fonte e estado, sem credenciais.
 
 ## Diagnóstico da assinatura
 Nos logs de ambos os workflows, procure `Signer #1 certificate SHA-256 digest` na etapa Assinar e verificar APK. Os certificados devem coincidir. Não confunda esse digest com o SHA-256 do arquivo APK, que muda a cada versão. Se a instalação anterior era debug (até 1.0.8), pode ser necessário desinstalar uma única vez e instalar a release assinada. Se já era release com a mesma chave e o versionCode é crescente, não desinstale: investigue a mensagem do Android e compare os certificados dos APKs. Não gere outros secrets nem substitua a chave.
@@ -37,3 +37,16 @@ Nos logs de ambos os workflows, procure `Signer #1 certificate SHA-256 digest` n
 - Removido contorno externo branco dos 343 ícones existentes e das 31 variantes de calendário; renderização dos 404 recursos de catálogo/data com alfa por área e RGB transparente limpo. Mantidos os símbolos e a silhueta. Fontes atuais atualizadas; `python3 scripts/generate_round15.py` e `python3 scripts/remove_outer_rim.py` permitem regeneração.
 - Gerar APK publica o único APK assinado na release da branch padrão (com update.json); não envia APK como artifact. Apenas relatório Lint permanece como artifact. Gerar Release reutiliza o mesmo workflow e os mesmos secrets. Fora da branch padrão não distribui APK. Artefatos históricos não são apagados. Não modifica GitHub Manager nem o launcher; caso ainda haja borda, conferir máscara/cache do launcher.
 - Validação estática local concluída; build Android, Lint e publicação real pendentes.
+
+## 1.0.24 (25) — Cobertura do diagnóstico local
+- 11 novos ícones próprios no estilo Glass: bilibili, Business Suite, Dragons, ElevenLabs, FlightAware, Kwai Lite, Meta AI, Nova Launcher, Nova Launcher Prime, Uai Flow e Yoosee. Total: 384 itens e 31 variantes de calendário.
+- Acrescentadas 13 associações exatas fornecidas pelo diagnóstico 1.0.23: 11 novos ícones e dois mapeamentos para Magalu e PicPay. Total: 370 associações. Preservadas as 357 anteriores e os 405 PNGs anteriores (incluindo ícone do aplicativo) byte a byte.
+- Cobertura esperada do relatório: 115/115, considerando as 102 correspondências já relatadas e as 13 corrigidas. Confirmar com novo diagnóstico no aparelho.
+- Fontes em `artwork/round16`; regenerar com `python3 scripts/generate_round16.py`. A validação inclui fixture de regressão dos 13 componentes. SDK 36, pacote, assinatura e workflows inalterados; build/Lint e teste no aparelho pendentes.
+
+## 1.0.25 (26) — Diagnóstico organizado
+- Nova tela de diagnóstico com contadores de componentes exatos, atividades diferentes e sem associação, filtro de situação e pesquisa por nome/pacote.
+- A lista inicia nas pendências quando existem; caso contrário, exibe as correspondências exatas. Exibe apenas nome e situação. Toque no item para detalhes técnicos e cópia individual.
+- Copiar pendências exporta somente componentes ausentes e parciais, independentemente do filtro/busca, com contadores gerais. Copiar tudo exporta o relatório completo agrupado. Dados continuam locais, sem telemetria.
+- `DiagnosticReport` separa classificação, filtros e exportação da UI. `bash scripts/test-diagnostics.sh` testa a lógica com JDK 17 e é executado no CI antes da compilação.
+- Preservados 384 ícones, 370 associações, 31 variantes do calendário, pacote, SDK 36, atualizador e scripts de assinatura/publicação. Testes Android/visual no aparelho pendentes.

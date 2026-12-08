@@ -406,4 +406,25 @@
     <item drawable="glass_dropbox" />
     <item drawable="glass_mega" />
     <item drawable="glass_pcloud" />
+    <category title="Vídeos e mídia" />
+    <item drawable="glass_bilibili" />
+    <category title="Redes sociais e comunicação" />
+    <item drawable="glass_business_suite" />
+    <category title="Jogos e plataformas" />
+    <item drawable="glass_dragons" />
+    <category title="Inteligência artificial" />
+    <item drawable="glass_elevenlabs" />
+    <category title="Transporte e viagens" />
+    <item drawable="glass_flightaware" />
+    <category title="Vídeos e mídia" />
+    <item drawable="glass_kwai_lite" />
+    <category title="Inteligência artificial" />
+    <item drawable="glass_meta_ai" />
+    <category title="Utilitários Android" />
+    <item drawable="glass_nova_launcher" />
+    <item drawable="glass_nova_prime" />
+    <category title="AL Sistemas" />
+    <item drawable="glass_uai_flow" />
+    <category title="Casa inteligente" />
+    <item drawable="glass_yoosee" />
 </resources>

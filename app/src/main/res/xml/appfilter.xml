@@ -160,6 +160,7 @@
     <item component="ComponentInfo{com.santander.app/com.santander.app.SplashActivity}" drawable="glass_santander" />
     <item component="ComponentInfo{com.picpay/com.picpay.MainActivity}" drawable="glass_picpay" />
     <item component="ComponentInfo{com.picpay/com.picpay.splash.SplashActivity}" drawable="glass_picpay" />
+    <item component="ComponentInfo{com.picpay/com.picpay.PicpayIconAlias}" drawable="glass_picpay" />
     <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.MainActivity}" drawable="glass_mercado_pago" />
     <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.SplashActivity}" drawable="glass_mercado_pago" />
     <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.SplashActivityAliasDefault}" drawable="glass_mercado_pago" />
@@ -242,6 +243,7 @@
     <item component="ComponentInfo{com.zzkko/com.zzkko.ui.MainActivity}" drawable="glass_shein" />
     <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.MainActivity}" drawable="glass_temu" />
     <item component="ComponentInfo{com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity}" drawable="glass_magalu" />
+    <item component="ComponentInfo{com.luizalabs.mlapp/com.luizalabs.mlapp.home.ui.MainActivity}" drawable="glass_magalu" />
     <item component="ComponentInfo{br.com.casasbahia/br.com.casasbahia.MainActivity}" drawable="glass_casas_bahia" />
     <item component="ComponentInfo{com.b2w.americanas/com.b2w.americanas.MainActivity}" drawable="glass_americanas" />
     <item component="ComponentInfo{br.com.carrefour/br.com.carrefour.MainActivity}" drawable="glass_carrefour" />
@@ -362,4 +364,15 @@
     <item component="ComponentInfo{io.homeassistant.companion.android/io.homeassistant.companion.android.launch.LaunchActivity}" drawable="glass_home_assistant" />
     <item component="ComponentInfo{io.homeassistant.companion.android.minimal/io.homeassistant.companion.android.launch.LaunchActivity}" drawable="glass_home_assistant" />
     <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivity}" drawable="glass_acode" />
+    <item component="ComponentInfo{com.bilibili.app.in/tv.danmaku.bili.MainActivityV2}" drawable="glass_bilibili" />
+    <item component="ComponentInfo{com.facebook.pages.app/com.facebook.pages.app.auth.PagesManagerLoginActivity}" drawable="glass_business_suite" />
+    <item component="ComponentInfo{com.kabam.doamobile/com.kabam.doamobile.DoamActivity}" drawable="glass_dragons" />
+    <item component="ComponentInfo{io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity}" drawable="glass_elevenlabs" />
+    <item component="ComponentInfo{com.flightaware.android.liveFlightTracker/com.flightaware.android.liveFlightTracker.splash.SplashActivity}" drawable="glass_flightaware" />
+    <item component="ComponentInfo{kwai.lite.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity}" drawable="glass_kwai_lite" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity}" drawable="glass_meta_ai" />
+    <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler}" drawable="glass_nova_launcher" />
+    <item component="ComponentInfo{com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity}" drawable="glass_nova_prime" />
+    <item component="ComponentInfo{alsistemas.uaiflow/alsistemas.uaiflow.MainActivity}" drawable="glass_uai_flow" />
+    <item component="ComponentInfo{com.yoosee/com.jwkj.activity.LogoActivity}" drawable="glass_yoosee" />
 </resources>

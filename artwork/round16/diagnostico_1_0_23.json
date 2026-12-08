@@ -1,0 +1,15 @@
+{
+  "com.bilibili.app.in/tv.danmaku.bili.MainActivityV2": "glass_bilibili",
+  "com.facebook.pages.app/com.facebook.pages.app.auth.PagesManagerLoginActivity": "glass_business_suite",
+  "com.kabam.doamobile/com.kabam.doamobile.DoamActivity": "glass_dragons",
+  "io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity": "glass_elevenlabs",
+  "com.flightaware.android.liveFlightTracker/com.flightaware.android.liveFlightTracker.splash.SplashActivity": "glass_flightaware",
+  "kwai.lite.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity": "glass_kwai_lite",
+  "com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity": "glass_meta_ai",
+  "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler": "glass_nova_launcher",
+  "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity": "glass_nova_prime",
+  "alsistemas.uaiflow/alsistemas.uaiflow.MainActivity": "glass_uai_flow",
+  "com.yoosee/com.jwkj.activity.LogoActivity": "glass_yoosee",
+  "com.luizalabs.mlapp/com.luizalabs.mlapp.home.ui.MainActivity": "glass_magalu",
+  "com.picpay/com.picpay.PicpayIconAlias": "glass_picpay"
+}

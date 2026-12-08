@@ -682,7 +682,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "com.picpay/com.picpay.MainActivity",
-      "com.picpay/com.picpay.splash.SplashActivity"
+      "com.picpay/com.picpay.splash.SplashActivity",
+      "com.picpay/com.picpay.PicpayIconAlias"
     ]
   },
   {
@@ -1205,7 +1206,8 @@
     "label": "Magalu",
     "category": "Compras e serviços",
     "components": [
-      "com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity"
+      "com.luizalabs.mlapp/com.luizalabs.mlapp.activity.MainActivity",
+      "com.luizalabs.mlapp/com.luizalabs.mlapp.home.ui.MainActivity"
     ]
   },
   {
@@ -2842,5 +2844,93 @@
     "label": "pCloud",
     "category": "Produtividade e arquivos",
     "components": []
+  },
+  {
+    "drawable": "glass_bilibili",
+    "label": "bilibili",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.bilibili.app.in/tv.danmaku.bili.MainActivityV2"
+    ]
+  },
+  {
+    "drawable": "glass_business_suite",
+    "label": "Business Suite",
+    "category": "Redes sociais e comunicação",
+    "components": [
+      "com.facebook.pages.app/com.facebook.pages.app.auth.PagesManagerLoginActivity"
+    ]
+  },
+  {
+    "drawable": "glass_dragons",
+    "label": "Dragons",
+    "category": "Jogos e plataformas",
+    "components": [
+      "com.kabam.doamobile/com.kabam.doamobile.DoamActivity"
+    ]
+  },
+  {
+    "drawable": "glass_elevenlabs",
+    "label": "ElevenLabs",
+    "category": "Inteligência artificial",
+    "components": [
+      "io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_flightaware",
+    "label": "FlightAware",
+    "category": "Transporte e viagens",
+    "components": [
+      "com.flightaware.android.liveFlightTracker/com.flightaware.android.liveFlightTracker.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_kwai_lite",
+    "label": "Kwai Lite",
+    "category": "Vídeos e mídia",
+    "components": [
+      "kwai.lite.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity"
+    ]
+  },
+  {
+    "drawable": "glass_meta_ai",
+    "label": "Meta AI",
+    "category": "Inteligência artificial",
+    "components": [
+      "com.facebook.stella/com.facebook.wearable.companion.silverstone.main.view.SilverstoneMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_nova_launcher",
+    "label": "Nova Launcher",
+    "category": "Utilitários Android",
+    "components": [
+      "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler"
+    ]
+  },
+  {
+    "drawable": "glass_nova_prime",
+    "label": "Nova Launcher Prime",
+    "category": "Utilitários Android",
+    "components": [
+      "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uai_flow",
+    "label": "Uai Flow",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaiflow/alsistemas.uaiflow.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_yoosee",
+    "label": "Yoosee",
+    "category": "Casa inteligente",
+    "components": [
+      "com.yoosee/com.jwkj.activity.LogoActivity"
+    ]
   }
 ]

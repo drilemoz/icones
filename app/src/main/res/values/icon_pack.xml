@@ -374,5 +374,16 @@
     <item>glass_dropbox</item>
     <item>glass_mega</item>
     <item>glass_pcloud</item>
+    <item>glass_bilibili</item>
+    <item>glass_business_suite</item>
+    <item>glass_dragons</item>
+    <item>glass_elevenlabs</item>
+    <item>glass_flightaware</item>
+    <item>glass_kwai_lite</item>
+    <item>glass_meta_ai</item>
+    <item>glass_nova_launcher</item>
+    <item>glass_nova_prime</item>
+    <item>glass_uai_flow</item>
+    <item>glass_yoosee</item>
   </string-array>
 </resources>
