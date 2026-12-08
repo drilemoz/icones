@@ -1,5 +1,5 @@
-# Uai Glass 1.0.4
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 5, SDK 36, minSdk 23. 60 ícones (20 essenciais, 20 de comunicação e 20 do Google) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.5
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 6, SDK 36, minSdk 23. 87 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial e 20 financeiros) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -25,3 +25,8 @@ Ler `<calendar component="ComponentInfo{...}" prefix="glass_calendar_day_"/>` em
 
 ## Rodada 3 e atualizações
 20 novos ícones vetoriais em artwork/round3, regeneráveis com scripts/generate_round3.py. 106 associações candidatas. Central Atualizações com download automático opcional, Wi-Fi, progresso, velocidade, cancelamento, nova tentativa e instalação explícita. Consulte RELEASE.md para os quatro secrets e publicação.
+
+## Rodada 4 — tela inicial e bancos
+27 novos ícones desenhados por código (SVG e PNG 512 × 512) em artwork/round4, regeneráveis por scripts/generate_round4.py. Sete da tela inicial (ALStudio, File Manager +, Galeria do Google, ChatGPT, AliExpress, GitHub Manager e Flow) e vinte financeiros. Drive e YouTube Studio já tinham arte e receberam candidatos adicionais de atividade. O componente real de cada app não pode ser confirmado pelo print; ALStudio e GitHub Manager têm candidatos não verificados; Flow pode ser um atalho web ou WebAPK, sem componente fixo conhecido, e tem seleção manual.
+
+Abra **Diagnóstico de ícones** e copie o relatório se alguma associação não funcionar: ele lista atividades de launcher visíveis, distingue correspondência exata, pacote conhecido com atividade diferente e ausência de mapeamento. O relatório é local, não é transmitido automaticamente e revela os nomes dos apps instalados; compartilhe apenas as linhas relevantes. O diagnóstico não garante que o launcher esteja usando o tema, pois o cache e a seleção de ícones são responsabilidade dele. O catálogo usa miniaturas decodificadas em resolução reduzida, sem mudar os PNGs disponibilizados aos launchers.

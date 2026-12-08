@@ -4,3 +4,5 @@ Leia README, ARCHITECTURE e CHANGELOG. Preserve os recursos existentes, SDK 36, 
 Preserve as 31 variantes de calendário, os elementos calendar do appfilter e a associação exclusiva de Gmail. Não conte variantes de data como ícones adicionais do catálogo.
 
 Preserve UpdateCenter, RELEASE.md e metadados update.json; nunca inclua keystore ou secrets reais no código. Mantenha assinatura de release persistente e versionCode crescente.
+
+Preserve o diagnóstico local; não confunda correspondência de pacote com correspondência exata e não invente o componente de atalhos web. Não inclua dados de apps instalados em telemetria.

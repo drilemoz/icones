@@ -90,6 +90,8 @@
     <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline}" drawable="glass_google" />
     <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainActivity}" drawable="glass_drive" />
     <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.DocsActivity}" drawable="glass_drive" />
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.MainActivity}" drawable="glass_drive" />
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.DriveMainActivity}" drawable="glass_drive" />
     <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.homescreen.HomescreenActivity}" drawable="glass_docs" />
     <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.homescreen.HomescreenActivity}" drawable="glass_sheets" />
     <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.editors.homescreen.HomescreenActivity}" drawable="glass_slides" />
@@ -103,6 +105,8 @@
     <item component="ComponentInfo{com.google.earth/com.google.earth.EarthActivity}" drawable="glass_earth" />
     <item component="ComponentInfo{com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity}" drawable="glass_news" />
     <item component="ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.MainActivity}" drawable="glass_youtube_studio" />
+    <item component="ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.MainActivity}" drawable="glass_youtube_studio" />
+    <item component="ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.CreatorActivity}" drawable="glass_youtube_studio" />
     <item component="ComponentInfo{com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.MainActivity}" drawable="glass_one" />
     <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}" drawable="glass_play_games" />
     <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.GamesActivity}" drawable="glass_play_games" />
@@ -111,4 +115,57 @@
     <item component="ComponentInfo{com.google.android.apps.tasks/com.google.android.apps.tasks.ui.TaskListsActivity}" drawable="glass_tasks" />
     <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="glass_find_hub" />
     <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.ui.MainActivity}" drawable="glass_find_hub" />
+    <item component="ComponentInfo{alsistemas.alstudio/alsistemas.alstudio.MainActivity}" drawable="glass_alstudio" />
+    <item component="ComponentInfo{com.alphainventor.filemanager/com.alphainventor.filemanager.activity.MainActivity}" drawable="glass_file_manager_plus" />
+    <item component="ComponentInfo{com.alphainventor.filemanager/com.alphainventor.filemanager.MainActivity}" drawable="glass_file_manager_plus" />
+    <item component="ComponentInfo{com.google.android.apps.photosgo/com.google.android.apps.photosgo.home.HomeActivity}" drawable="glass_gallery_go" />
+    <item component="ComponentInfo{com.google.android.apps.photosgo/com.google.android.apps.photosgo.HomeActivity}" drawable="glass_gallery_go" />
+    <item component="ComponentInfo{com.google.android.apps.photosgo/com.google.android.apps.photosgo.gallery.GalleryActivity}" drawable="glass_gallery_go" />
+    <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="glass_chatgpt" />
+    <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivityAlias}" drawable="glass_chatgpt" />
+    <item component="ComponentInfo{com.alibaba.aliexpresshd/com.aliexpress.module.welcome.SplashActivity}" drawable="glass_aliexpress" />
+    <item component="ComponentInfo{com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity}" drawable="glass_aliexpress" />
+    <item component="ComponentInfo{com.alibaba.aliexpresshd/com.aliexpress.module.home.MainActivity}" drawable="glass_aliexpress" />
+    <item component="ComponentInfo{alsistemas.githubmanager/alsistemas.githubmanager.MainActivity}" drawable="glass_github_manager" />
+    <item component="ComponentInfo{com.nu.production/br.com.nubank.shell.screens.splash.SplashActivity}" drawable="glass_nubank" />
+    <item component="ComponentInfo{com.nu.production/br.com.nubank.app.valhalla.ValhallaBaseSplashActivity}" drawable="glass_nubank" />
+    <item component="ComponentInfo{com.nu.production/br.com.nubank.app.LegacySplashActivity}" drawable="glass_nubank" />
+    <item component="ComponentInfo{br.com.intermedium/br.com.intermedium.MainActivity}" drawable="glass_inter" />
+    <item component="ComponentInfo{br.com.intermedium/br.com.intermedium.ui.splash.SplashActivity}" drawable="glass_inter" />
+    <item component="ComponentInfo{com.itau/com.itau.MainActivity}" drawable="glass_itau" />
+    <item component="ComponentInfo{com.itau/com.itau.ui.splash.SplashActivity}" drawable="glass_itau" />
+    <item component="ComponentInfo{com.bradesco/com.bradesco.MainActivity}" drawable="glass_bradesco" />
+    <item component="ComponentInfo{com.bradesco/com.bradesco.splash.SplashActivity}" drawable="glass_bradesco" />
+    <item component="ComponentInfo{br.com.bb.android/br.com.bb.android.MainActivity}" drawable="glass_bb" />
+    <item component="ComponentInfo{br.com.bb.android/br.com.bb.android.activity.MainActivity}" drawable="glass_bb" />
+    <item component="ComponentInfo{br.com.gabba.Caixa/br.com.gabba.Caixa.MainActivity}" drawable="glass_caixa" />
+    <item component="ComponentInfo{br.com.gabba.Caixa/br.com.gabba.Caixa.SplashActivity}" drawable="glass_caixa" />
+    <item component="ComponentInfo{br.gov.caixa.tem/br.gov.caixa.tem.MainActivity}" drawable="glass_caixa_tem" />
+    <item component="ComponentInfo{br.gov.caixa.tem/br.gov.caixa.tem.activities.MainActivity}" drawable="glass_caixa_tem" />
+    <item component="ComponentInfo{com.santander.app/com.santander.app.MainActivity}" drawable="glass_santander" />
+    <item component="ComponentInfo{com.santander.app/com.santander.app.SplashActivity}" drawable="glass_santander" />
+    <item component="ComponentInfo{com.picpay/com.picpay.MainActivity}" drawable="glass_picpay" />
+    <item component="ComponentInfo{com.picpay/com.picpay.splash.SplashActivity}" drawable="glass_picpay" />
+    <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.MainActivity}" drawable="glass_mercado_pago" />
+    <item component="ComponentInfo{com.mercadopago.wallet/com.mercadopago.wallet.SplashActivity}" drawable="glass_mercado_pago" />
+    <item component="ComponentInfo{br.com.uol.ps.myaccount/br.com.uol.ps.myaccount.MainActivity}" drawable="glass_pagbank" />
+    <item component="ComponentInfo{br.com.uol.ps.myaccount/br.com.uol.ps.myaccount.ui.splash.SplashActivity}" drawable="glass_pagbank" />
+    <item component="ComponentInfo{com.c6bank.app/com.c6bank.app.MainActivity}" drawable="glass_c6" />
+    <item component="ComponentInfo{com.c6bank.app/com.c6bank.app.SplashActivity}" drawable="glass_c6" />
+    <item component="ComponentInfo{br.com.neon/br.com.neon.MainActivity}" drawable="glass_neon" />
+    <item component="ComponentInfo{br.com.neon/br.com.neon.ui.splash.SplashActivity}" drawable="glass_neon" />
+    <item component="ComponentInfo{br.com.bancopan.cartoes/br.com.bancopan.cartoes.MainActivity}" drawable="glass_pan" />
+    <item component="ComponentInfo{br.com.bancopan.cartoes/br.com.bancopan.cartoes.SplashActivity}" drawable="glass_pan" />
+    <item component="ComponentInfo{br.com.bradesco.next/br.com.bradesco.next.MainActivity}" drawable="glass_next" />
+    <item component="ComponentInfo{br.com.bradesco.next/br.com.bradesco.next.SplashActivity}" drawable="glass_next" />
+    <item component="ComponentInfo{br.com.sicredi.app/br.com.sicredi.app.MainActivity}" drawable="glass_sicredi" />
+    <item component="ComponentInfo{br.com.sicredi.app/br.com.sicredi.app.SplashActivity}" drawable="glass_sicredi" />
+    <item component="ComponentInfo{br.com.sicoobnet/br.com.sicoobnet.MainActivity}" drawable="glass_sicoob" />
+    <item component="ComponentInfo{br.com.sicoobnet/br.com.sicoobnet.SplashActivity}" drawable="glass_sicoob" />
+    <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.MainActivity}" drawable="glass_paypal" />
+    <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.SplashActivity}" drawable="glass_paypal" />
+    <item component="ComponentInfo{com.transferwise.android/com.transferwise.android.MainActivity}" drawable="glass_wise" />
+    <item component="ComponentInfo{com.transferwise.android/com.transferwise.android.SplashActivity}" drawable="glass_wise" />
+    <item component="ComponentInfo{com.recarga.recarga/com.recarga.recarga.MainActivity}" drawable="glass_recargapay" />
+    <item component="ComponentInfo{com.recarga.recarga/com.recarga.recarga.SplashActivity}" drawable="glass_recargapay" />
 </resources>

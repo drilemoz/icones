@@ -61,5 +61,32 @@
     <item>glass_arts</item>
     <item>glass_tasks</item>
     <item>glass_find_hub</item>
+    <item>glass_alstudio</item>
+    <item>glass_file_manager_plus</item>
+    <item>glass_gallery_go</item>
+    <item>glass_chatgpt</item>
+    <item>glass_aliexpress</item>
+    <item>glass_github_manager</item>
+    <item>glass_flow</item>
+    <item>glass_nubank</item>
+    <item>glass_inter</item>
+    <item>glass_itau</item>
+    <item>glass_bradesco</item>
+    <item>glass_bb</item>
+    <item>glass_caixa</item>
+    <item>glass_caixa_tem</item>
+    <item>glass_santander</item>
+    <item>glass_picpay</item>
+    <item>glass_mercado_pago</item>
+    <item>glass_pagbank</item>
+    <item>glass_c6</item>
+    <item>glass_neon</item>
+    <item>glass_pan</item>
+    <item>glass_next</item>
+    <item>glass_sicredi</item>
+    <item>glass_sicoob</item>
+    <item>glass_paypal</item>
+    <item>glass_wise</item>
+    <item>glass_recargapay</item>
   </string-array>
 </resources>

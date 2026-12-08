@@ -16,3 +16,5 @@
 
 - UpdateCenter: consulta release pública via HTTPS, DownloadManager persistente, amostragem de velocidade e SHA-256/identidade do pacote antes de abrir o instalador Android. Sem token embutido.
 - CI release manual: assinatura persistente via quatro secrets, metadados e publicação de tag; workflow debug separado.
+
+- Rodada 4: SVGs em artwork/round4; diagnóstico local via ACTION_MAIN/CATEGORY_LAUNCHER, visibilidade limitada a atividades lançáveis; comparação de componentes e pacote, sem transmissão. Miniaturas amostradas via BitmapFactory para reduzir memória.

@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.5 (6)
+- 27 novos ícones programáticos (7 da tela inicial e 20 financeiros), 87 no catálogo, 163 associações candidatas.
+- Drive e YouTube Studio: candidatos adicionais de atividade. Flow disponível manualmente; componentes privados ainda não confirmados.
+- Diagnóstico local com cópia de componentes instalados e correspondência exata ou por pacote; miniaturas reduzidas no catálogo.
+- Calendário dinâmico, atualizador, assinatura persistente e SDK 36 preservados. Build, instalação e mapeamentos reais pendentes.
+
 ## 1.0.4 (5)
 - 20 ícones Google desenhados por código; 60 ícones, 106 associações candidatas e 31 variantes de calendário.
 - Central de atualizações com download opcional automático ao abrir, Wi-Fi, velocidade, progresso, cancelar, repetir e instalar após validação.
