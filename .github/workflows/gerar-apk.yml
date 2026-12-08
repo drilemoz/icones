@@ -39,12 +39,20 @@ jobs:
           gradle-version: '8.13'
       - name: Validar catálogo
         run: python3 scripts/validate.py
-      - name: Compilar APK instalável
-        run: gradle --no-daemon :app:assembleDebug :app:lintDebug
+      - name: Compilar APK release e executar Lint
+        run: gradle --no-daemon :app:assembleRelease :app:lintRelease
+      - name: Assinar e verificar APK
+        shell: bash
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: bash scripts/sign-apk.sh
       - uses: actions/upload-artifact@v4
         with:
           name: UaiGlass-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: dist/UaiGlass-*.apk
           if-no-files-found: error
       - name: Exportar relatório Lint
         if: always()
@@ -52,6 +60,6 @@ jobs:
         with:
           name: UaiGlass-Lint
           path: |
-            app/build/reports/lint-results-debug.*
-            app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
+            app/build/reports/lint-results-release.*
+            app/build/intermediates/lint_intermediate_text_report/release/lintReportRelease/lint-results-release.txt
           if-no-files-found: ignore

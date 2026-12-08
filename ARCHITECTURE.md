@@ -15,7 +15,7 @@
 - Calendário dinâmico: prefixo em catalog.json e appfilter.xml, 31 drawables auxiliares fora do catálogo, fallback estático. A Activity resolve a data local; o launcher controla a atualização da home.
 
 - UpdateCenter: consulta release pública via HTTPS, DownloadManager persistente, amostragem de velocidade e SHA-256/identidade do pacote antes de abrir o instalador Android. Sem token embutido.
-- CI release manual: assinatura persistente via quatro secrets, metadados e publicação de tag; workflow debug separado.
+- CI release manual: assinatura persistente via quatro secrets, metadados e publicação de tag; Gerar APK usa a mesma compilação release e o mesmo script de assinatura; apenas a publicação é exclusiva de Gerar Release.
 
 - Rodada 4: SVGs em artwork/round4; diagnóstico local via ACTION_MAIN/CATEGORY_LAUNCHER, visibilidade limitada a atividades lançáveis; comparação de componentes e pacote, sem transmissão. Miniaturas amostradas via BitmapFactory para reduzir memória.
 
@@ -24,3 +24,5 @@
 - Rodada 6: fontes SVG em artwork/round6 e gerador idempotente scripts/generate_round6.py; associações candidatas sincronizadas nos XMLs e catálogo.
 
 - Rodada 7: fontes SVG em artwork/round7, gerador idempotente e catálogo sincronizado. UpdateCenter preserva DownloadManager e verificação de APK; UI de cartões com ações por estado, diagnóstico local e navegação para página pública de releases. Consulta malsucedida invalida metadados armazenados quando não existe download ativo.
+
+- CI 1.0.9: `scripts/sign-apk.sh` centraliza assinatura, alinhamento, verificação e limpeza do keystore temporário; ambos os workflows exigem os quatro secrets, sem fallback debug. UpdateCenter compara os certificados atuais da instalação e do APK antes de chamar o instalador.

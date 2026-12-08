@@ -8,6 +8,9 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
+import android.content.pm.Signature;
+import java.util.Arrays;
+import java.util.HashSet;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Build;
@@ -152,11 +155,33 @@ final class UpdateCenter {
         releasePage.setVisibility(validRepo(repo())?View.VISIBLE:View.GONE);
 
     }
+    @SuppressWarnings("deprecation")
+    private void verifySigner(File apk) throws Exception {
+        PackageManager pm = a.getPackageManager();
+        int flags = Build.VERSION.SDK_INT >= 28 ? PackageManager.GET_SIGNING_CERTIFICATES : PackageManager.GET_SIGNATURES;
+        PackageInfo installed = pm.getPackageInfo(a.getPackageName(), flags);
+        PackageInfo incoming = pm.getPackageArchiveInfo(apk.getAbsolutePath(), flags);
+        if (incoming == null) throw new IOException("Não foi possível ler a assinatura do APK.");
+        Signature[] oldSigners, newSigners;
+        if (Build.VERSION.SDK_INT >= 28) {
+            if (installed.signingInfo == null || incoming.signingInfo == null)
+                throw new IOException("Certificado de assinatura indisponível.");
+            oldSigners = installed.signingInfo.getApkContentsSigners();
+            newSigners = incoming.signingInfo.getApkContentsSigners();
+        } else {
+            oldSigners = installed.signatures;
+            newSigners = incoming.signatures;
+        }
+        if (oldSigners == null || newSigners == null || oldSigners.length == 0 || newSigners.length == 0)
+            throw new IOException("Certificado de assinatura indisponível.");
+        if (!new HashSet<>(Arrays.asList(oldSigners)).equals(new HashSet<>(Arrays.asList(newSigners))))
+            throw new IOException("Assinatura diferente da versão instalada. Use a mesma chave permanente. Se a versão instalada for debug antiga, a migração para release exige desinstalação única.");
+    }
     private void install(){
         if(id<0||release==null||verifying)return;
         if(Build.VERSION.SDK_INT>=26&&!a.getPackageManager().canRequestPackageInstalls()){try{a.startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,Uri.parse("package:"+a.getPackageName())));Toast.makeText(a,"Autorize a instalação e volte para tocar em instalar.",Toast.LENGTH_LONG).show();}catch(Exception e){Toast.makeText(a,"Não foi possível abrir a permissão.",Toast.LENGTH_LONG).show();}return;}
         final long downloadId=id;final Release target=release;final Uri uri=dm.getUriForDownloadedFile(downloadId);if(uri==null){message="Arquivo indisponível.";refresh();return;}verifying=true;refresh();
-        worker.execute(()->{String error=null;try{MessageDigest sha=MessageDigest.getInstance("SHA-256");long bytes=0;try(InputStream in=a.getContentResolver().openInputStream(uri)){if(in==null)throw new IOException("Arquivo indisponível");byte[] buf=new byte[65536];int n;while((n=in.read(buf))!=-1){bytes+=n;if(bytes>target.bytes)throw new IOException("Tamanho incorreto");sha.update(buf,0,n);}}StringBuilder hex=new StringBuilder();for(byte b:sha.digest())hex.append(String.format(Locale.ROOT,"%02x",b&255));if(bytes!=target.bytes||!hex.toString().equals(target.sha))throw new IOException("SHA-256 ou tamanho não corresponde à release.");File dir=a.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS);if(dir==null)throw new IOException("Armazenamento indisponível");File apk=new File(dir,target.file());PackageInfo pi=a.getPackageManager().getPackageArchiveInfo(apk.getAbsolutePath(),0);if(pi==null||!a.getPackageName().equals(pi.packageName)||(Build.VERSION.SDK_INT>=28?pi.getLongVersionCode():pi.versionCode)!=target.code)throw new IOException("Pacote ou versão incorretos.");}catch(Exception e){error=e.getMessage();if(error==null)error="Falha de integridade.";}
+        worker.execute(()->{String error=null;try{MessageDigest sha=MessageDigest.getInstance("SHA-256");long bytes=0;try(InputStream in=a.getContentResolver().openInputStream(uri)){if(in==null)throw new IOException("Arquivo indisponível");byte[] buf=new byte[65536];int n;while((n=in.read(buf))!=-1){bytes+=n;if(bytes>target.bytes)throw new IOException("Tamanho incorreto");sha.update(buf,0,n);}}StringBuilder hex=new StringBuilder();for(byte b:sha.digest())hex.append(String.format(Locale.ROOT,"%02x",b&255));if(bytes!=target.bytes||!hex.toString().equals(target.sha))throw new IOException("SHA-256 ou tamanho não corresponde à release.");File dir=a.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS);if(dir==null)throw new IOException("Armazenamento indisponível");File apk=new File(dir,target.file());PackageInfo pi=a.getPackageManager().getPackageArchiveInfo(apk.getAbsolutePath(),0);if(pi==null||!a.getPackageName().equals(pi.packageName)||(Build.VERSION.SDK_INT>=28?pi.getLongVersionCode():pi.versionCode)!=target.code)throw new IOException("Pacote ou versão incorretos.");verifySigner(apk);}catch(Exception e){error=e.getMessage();if(error==null)error="Falha de integridade.";}
             final String err=error;main.post(()->{if(destroyed)return;verifying=false;if(err!=null){cancel();message="APK rejeitado: "+err;refresh();return;}refresh();try{Intent i=new Intent(Intent.ACTION_VIEW);i.setDataAndType(uri,MIME);i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);a.startActivity(i);}catch(Exception e){Toast.makeText(a,"Instalador indisponível: "+e.getMessage(),Toast.LENGTH_LONG).show();}});
         });
     }

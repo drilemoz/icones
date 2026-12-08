@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.9 (10)
+- Corrige assinatura incompatível entre Gerar APK e Gerar Release: ambos compilam release e assinam via script compartilhado.
+- Diagnóstico de certificado incompatível antes de abrir o instalador.
+- 147 ícones, 221 associações e calendário preservados; expansão adiada para priorizar a correção.
+- Build Android e teste de atualização em dispositivo pendentes.
+
 ## 1.0.8 (9)
 - 20 novos ícones de compras e serviços, total de 147; 221 associações candidatas.
 - Central de atualizações reorganizada em cartões, ações contextuais, preferências, porcentagem destacada, link de releases e diagnóstico copiável.

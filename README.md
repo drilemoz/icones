@@ -1,9 +1,9 @@
-# Uai Glass 1.0.8
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 9, SDK 36, minSdk 23. 147 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.9
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 10, SDK 36, minSdk 23. 147 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
-Envie o conteúdo desta pasta para um repositório GitHub. Em Actions, selecione **Gerar APK**, Run workflow. O artefato `UaiGlass-APK` contém o APK debug instalável. Localmente, com JDK 17, Gradle 8.13 e SDK 36: `gradle :app:assembleDebug`. O projeto não inclui wrapper nem chaves privadas. Para configurar a release assinada, leia [RELEASE.md](RELEASE.md). Para atualizações distribuídas, use uma chave de assinatura própria persistente; os APKs debug de diferentes runners podem ter assinaturas diferentes.
+Envie o conteúdo desta pasta para um repositório GitHub. Em Actions, selecione **Gerar APK**, Run workflow. O artefato `UaiGlass-APK` contém o APK release assinado com os mesmos quatro secrets de Gerar Release. Sem secrets válidos, o build falha sem distribuir APK debug. Localmente, com JDK 17, Gradle 8.13 e SDK 36, `gradle :app:assembleRelease` gera o APK não assinado; use `bash scripts/sign-apk.sh` com os secrets no ambiente. `assembleDebug` é apenas para desenvolvimento local e não é compatível com a assinatura de distribuição. O projeto não inclui wrapper nem chaves privadas. Consulte [RELEASE.md](RELEASE.md).
 
 ## Usar
 Instale o APK. Abra Uai Glass para explorar, pesquisar e visualizar os ícones. No launcher compatível, procure Aparência > Pacote de ícones > Uai Glass. A associação automática usa nomes de componentes candidatos; depende da versão instalada do app e do launcher. O calendário possui 31 variantes dinâmicas e um fallback neutro; o relógio permanece estático. O Uai Sentinela não foi alterado nem testado nesta entrega; deve ler o formato appfilter e oferecer seleção de pacote. O seletor ADW/Nova foi implementado em caráter inicial, mas exige teste real. A aplicação global é responsabilidade do launcher, não deste aplicativo.
@@ -39,3 +39,6 @@ Abra **Diagnóstico de ícones** e copie o relatório se alguma associação nã
 
 ## Rodada 7 — compras e serviços e atualizador
 20 novos ícones em `artwork/round7`, regeneráveis com `python3 scripts/generate_round7.py`. Total 147 ícones e 221 associações candidatas, não verificadas em aparelho. Atualizador com cartões, preferências agrupadas, engrenagem, ações contextuais, porcentagem destacada, link para releases e cópia local de diagnóstico. HTTP 404 explica a necessidade de release pública com update.json e APK; não contorna ausência de release. Em 07/12/2026, a página pública de releases de drilemoz/icones não apresentava releases. Execute Gerar Release (não Gerar APK).
+
+## Correção 1.0.9 — assinatura unificada
+Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinatura. O atualizador compara os certificados antes de abrir o instalador. A migração de uma instalação debug antiga para a chave permanente pode exigir uma última desinstalação; não existe migração automática sem a chave anterior. Mantidos os 147 ícones; rodada de jogos adiada para priorizar a correção.

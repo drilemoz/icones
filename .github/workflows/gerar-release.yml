@@ -67,21 +67,7 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: |
-          set -euo pipefail
-          umask 077
-          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
-            if [[ -z "${!name}" ]]; then echo "::error::Secret ausente: $name"; exit 1; fi
-          done
-          KEYSTORE="$RUNNER_TEMP/uaiglass-release.p12"
-          trap 'rm -f "$KEYSTORE"' EXIT
-          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
-          TOOLS="$ANDROID_HOME/build-tools/36.0.0"
-          mkdir -p dist
-          "$TOOLS/zipalign" -f -p 4 app/build/outputs/apk/release/app-release-unsigned.apk "$RUNNER_TEMP/aligned.apk"
-          "$TOOLS/apksigner" sign --ks "$KEYSTORE" --ks-key-alias "$ANDROID_KEY_ALIAS" --ks-pass env:ANDROID_KEYSTORE_PASSWORD --key-pass env:ANDROID_KEY_PASSWORD --out "dist/UaiGlass-$VERSION.apk" "$RUNNER_TEMP/aligned.apk"
-          "$TOOLS/apksigner" verify --verbose --print-certs "dist/UaiGlass-$VERSION.apk"
-          "$TOOLS/zipalign" -c -p 4 "dist/UaiGlass-$VERSION.apk"
+        run: bash scripts/sign-apk.sh
       - name: Gerar metadados de atualização
         run: python3 scripts/release_metadata.py "$VERSION" "$VERSION_CODE"
       - uses: actions/upload-artifact@v4
