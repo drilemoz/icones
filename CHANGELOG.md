@@ -1,4 +1,7 @@
 # Changelog
+## 1.0.11 (12)
+- 20 ícones programáticos em `artwork/round9`, regeneráveis com `python3 scripts/generate_round9.py`. Total: 187 ícones e 256 associações candidatas. Componentes de abertura não confirmados em aparelho; Cemig, Copasa, Poupatempo e ENEM disponíveis para seleção manual, sem mapeamento automático nesta rodada. Arte estilizada, não oficial. Mantidos os recursos e associações anteriores, os 31 dias do calendário, o atualizador e a assinatura unificada. Build Android, Lint e instalação pendentes.
+
 ## 1.0.10 (11)
 - 20 ícones de jogos e plataformas desenhados por código; total de 167 e 240 associações candidatas.
 - Epic Games disponível para seleção manual; demais associações precisam de teste em aparelho.

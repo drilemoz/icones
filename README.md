@@ -1,5 +1,5 @@
-# Uai Glass 1.0.10
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 11, SDK 36, minSdk 23. 167 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços e 20 de jogos e plataformas) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.11
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 12, SDK 36, minSdk 23. 187 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços e 20 de jogos e plataformas e 20 de aplicativos brasileiros) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -45,3 +45,6 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Rodada 8 — jogos e plataformas
 20 novos ícones programáticos em `artwork/round8`, regeneráveis com `python3 scripts/generate_round8.py`. Total: 167 ícones, 240 associações candidatas. Epic Games tem seleção manual, sem atividade de launcher confirmada; demais componentes são candidatos e devem ser conferidos no diagnóstico. Arte estilizada, não oficial. Ambos os workflows e a assinatura unificada permanecem inalterados.
+
+## Rodada 9 — aplicativos brasileiros
+20 ícones programáticos em `artwork/round9`, regeneráveis com `python3 scripts/generate_round9.py`. Total: 187 ícones e 256 associações candidatas. Componentes de abertura não confirmados em aparelho; Cemig, Copasa, Poupatempo e ENEM disponíveis para seleção manual, sem mapeamento automático nesta rodada. Arte estilizada, não oficial. Mantidos os recursos e associações anteriores, os 31 dias do calendário, o atualizador e a assinatura unificada. Build Android, Lint e instalação pendentes.

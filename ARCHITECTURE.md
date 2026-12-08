@@ -28,3 +28,5 @@
 - CI 1.0.9: `scripts/sign-apk.sh` centraliza assinatura, alinhamento, verificação e limpeza do keystore temporário; ambos os workflows exigem os quatro secrets, sem fallback debug. UpdateCenter compara os certificados atuais da instalação e do APK antes de chamar o instalador.
 
 - Rodada 8: SVGs e gerador em `artwork/round8` e `scripts/generate_round8.py`; recursos PNG e catálogo sincronizados. Epic Games sem mapeamento automático; diagnóstico local e seleção manual preservados.
+
+- Rodada 9: fontes SVG e gerador `scripts/generate_round9.py`; 20 ícones brasileiros e 16 associações candidatas novas. Sem mudanças em Java ou CI.

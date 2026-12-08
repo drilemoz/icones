@@ -176,4 +176,25 @@
     <item drawable="glass_asphalt_legends" />
     <item drawable="glass_ppsspp" />
     <item drawable="glass_retroarch" />
+    <category title="Aplicativos brasileiros" />
+    <item drawable="glass_govbr" />
+    <item drawable="glass_meu_inss" />
+    <item drawable="glass_ctps_digital" />
+    <item drawable="glass_sus_digital" />
+    <item drawable="glass_receita_federal" />
+    <item drawable="glass_cnh_brasil" />
+    <item drawable="glass_etitulo" />
+    <item drawable="glass_bolsa_familia" />
+    <item drawable="glass_cadunico" />
+    <item drawable="glass_fgts" />
+    <item drawable="glass_beneficios_caixa" />
+    <item drawable="glass_anatel" />
+    <item drawable="glass_consumidor_gov" />
+    <item drawable="glass_sinesp" />
+    <item drawable="glass_mg_app" />
+    <item drawable="glass_serasa" />
+    <item drawable="glass_cemig" />
+    <item drawable="glass_copasa" />
+    <item drawable="glass_poupatempo" />
+    <item drawable="glass_enem" />
 </resources>

@@ -1405,5 +1405,157 @@
     "components": [
       "com.retroarch/com.retroarch.browser.mainmenu.MainMenuActivity"
     ]
+  },
+  {
+    "drawable": "glass_govbr",
+    "label": "gov.br",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.meugovbr/br.gov.meugovbr.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_meu_inss",
+    "label": "Meu INSS",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.dataprev.meuinss/br.gov.dataprev.meuinss.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_ctps_digital",
+    "label": "Carteira de Trabalho Digital",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.dataprev.carteiradigital/br.gov.dataprev.carteiradigital.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_sus_digital",
+    "label": "Meu SUS Digital",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.datasus.cnsdigital/br.gov.datasus.cnsdigital.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_receita_federal",
+    "label": "Receita Federal",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.economia.receita.rfb/br.gov.economia.receita.rfb.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_cnh_brasil",
+    "label": "CNH do Brasil",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.serpro.cnhe/br.gov.serpro.cnhe.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_etitulo",
+    "label": "e-Título",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.jus.tse.eleitoral.etitulo/br.jus.tse.eleitoral.etitulo.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_bolsa_familia",
+    "label": "Bolsa Família",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.caixa.bolsafamilia/br.gov.caixa.bolsafamilia.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_cadunico",
+    "label": "Cadastro Único",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.dataprev.meucadunico/br.gov.dataprev.meucadunico.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_fgts",
+    "label": "FGTS",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.caixa.fgts.trabalhador/br.gov.caixa.fgts.trabalhador.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_beneficios_caixa",
+    "label": "Benefícios Sociais CAIXA",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.caixa.trabalhador/br.gov.caixa.trabalhador.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_anatel",
+    "label": "Anatel Consumidor",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.com.anatel.consumidor/br.com.anatel.consumidor.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_consumidor_gov",
+    "label": "Consumidor.gov.br",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.com.consumidor/br.com.consumidor.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_sinesp",
+    "label": "Sinesp Cidadão",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.sinesp.cidadao.android/br.gov.sinesp.cidadao.android.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_mg_app",
+    "label": "MG App - Cidadão",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.gov.prodemge.projetosocialminas/br.gov.prodemge.projetosocialminas.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_serasa",
+    "label": "Serasa",
+    "category": "Aplicativos brasileiros",
+    "components": [
+      "br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_cemig",
+    "label": "Cemig",
+    "category": "Aplicativos brasileiros",
+    "components": []
+  },
+  {
+    "drawable": "glass_copasa",
+    "label": "Copasa",
+    "category": "Aplicativos brasileiros",
+    "components": []
+  },
+  {
+    "drawable": "glass_poupatempo",
+    "label": "Poupatempo",
+    "category": "Aplicativos brasileiros",
+    "components": []
+  },
+  {
+    "drawable": "glass_enem",
+    "label": "ENEM",
+    "category": "Aplicativos brasileiros",
+    "components": []
   }
 ]

@@ -245,4 +245,20 @@
     <item component="ComponentInfo{com.gameloft.android.ANMP.GloftA9HM/com.gameloft.android.ANMP.GloftA9HM.MainActivity}" drawable="glass_asphalt_legends" />
     <item component="ComponentInfo{org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity}" drawable="glass_ppsspp" />
     <item component="ComponentInfo{com.retroarch/com.retroarch.browser.mainmenu.MainMenuActivity}" drawable="glass_retroarch" />
+    <item component="ComponentInfo{br.gov.meugovbr/br.gov.meugovbr.MainActivity}" drawable="glass_govbr" />
+    <item component="ComponentInfo{br.gov.dataprev.meuinss/br.gov.dataprev.meuinss.MainActivity}" drawable="glass_meu_inss" />
+    <item component="ComponentInfo{br.gov.dataprev.carteiradigital/br.gov.dataprev.carteiradigital.MainActivity}" drawable="glass_ctps_digital" />
+    <item component="ComponentInfo{br.gov.datasus.cnsdigital/br.gov.datasus.cnsdigital.MainActivity}" drawable="glass_sus_digital" />
+    <item component="ComponentInfo{br.gov.economia.receita.rfb/br.gov.economia.receita.rfb.MainActivity}" drawable="glass_receita_federal" />
+    <item component="ComponentInfo{br.gov.serpro.cnhe/br.gov.serpro.cnhe.MainActivity}" drawable="glass_cnh_brasil" />
+    <item component="ComponentInfo{br.jus.tse.eleitoral.etitulo/br.jus.tse.eleitoral.etitulo.MainActivity}" drawable="glass_etitulo" />
+    <item component="ComponentInfo{br.gov.caixa.bolsafamilia/br.gov.caixa.bolsafamilia.MainActivity}" drawable="glass_bolsa_familia" />
+    <item component="ComponentInfo{br.gov.dataprev.meucadunico/br.gov.dataprev.meucadunico.MainActivity}" drawable="glass_cadunico" />
+    <item component="ComponentInfo{br.gov.caixa.fgts.trabalhador/br.gov.caixa.fgts.trabalhador.MainActivity}" drawable="glass_fgts" />
+    <item component="ComponentInfo{br.gov.caixa.trabalhador/br.gov.caixa.trabalhador.MainActivity}" drawable="glass_beneficios_caixa" />
+    <item component="ComponentInfo{br.com.anatel.consumidor/br.com.anatel.consumidor.MainActivity}" drawable="glass_anatel" />
+    <item component="ComponentInfo{br.com.consumidor/br.com.consumidor.MainActivity}" drawable="glass_consumidor_gov" />
+    <item component="ComponentInfo{br.gov.sinesp.cidadao.android/br.gov.sinesp.cidadao.android.MainActivity}" drawable="glass_sinesp" />
+    <item component="ComponentInfo{br.gov.prodemge.projetosocialminas/br.gov.prodemge.projetosocialminas.MainActivity}" drawable="glass_mg_app" />
+    <item component="ComponentInfo{br.com.serasaexperian.consumidor/br.com.serasaexperian.consumidor.MainActivity}" drawable="glass_serasa" />
 </resources>

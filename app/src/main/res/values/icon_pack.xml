@@ -168,5 +168,25 @@
     <item>glass_asphalt_legends</item>
     <item>glass_ppsspp</item>
     <item>glass_retroarch</item>
+    <item>glass_govbr</item>
+    <item>glass_meu_inss</item>
+    <item>glass_ctps_digital</item>
+    <item>glass_sus_digital</item>
+    <item>glass_receita_federal</item>
+    <item>glass_cnh_brasil</item>
+    <item>glass_etitulo</item>
+    <item>glass_bolsa_familia</item>
+    <item>glass_cadunico</item>
+    <item>glass_fgts</item>
+    <item>glass_beneficios_caixa</item>
+    <item>glass_anatel</item>
+    <item>glass_consumidor_gov</item>
+    <item>glass_sinesp</item>
+    <item>glass_mg_app</item>
+    <item>glass_serasa</item>
+    <item>glass_cemig</item>
+    <item>glass_copasa</item>
+    <item>glass_poupatempo</item>
+    <item>glass_enem</item>
   </string-array>
 </resources>
