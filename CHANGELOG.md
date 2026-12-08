@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.12 (13)
+- 36 novos ícones, 223 no catálogo, 321 associações totais.
+- 65 novas associações exatas em relação à 1.0.11; cobertura dos 101 componentes do diagnóstico fornecido.
+- Preservados os recursos anteriores, assinatura, atualizador e SDK 36.
+- Validação estrutural local; build Android, Lint e teste no launcher pendentes.
+
 ## 1.0.11 (12)
 - 20 ícones programáticos em `artwork/round9`, regeneráveis com `python3 scripts/generate_round9.py`. Total: 187 ícones e 256 associações candidatas. Componentes de abertura não confirmados em aparelho; Cemig, Copasa, Poupatempo e ENEM disponíveis para seleção manual, sem mapeamento automático nesta rodada. Arte estilizada, não oficial. Mantidos os recursos e associações anteriores, os 31 dias do calendário, o atualizador e a assinatura unificada. Build Android, Lint e instalação pendentes.
 

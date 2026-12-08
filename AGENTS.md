@@ -8,3 +8,5 @@ Preserve UpdateCenter, RELEASE.md e metadados update.json; nunca inclua keystore
 Preserve o diagnóstico local; não confunda correspondência de pacote com correspondência exata e não invente o componente de atalhos web. Não inclua dados de apps instalados em telemetria.
 
 Não voltar a distribuir assembleDebug em Gerar APK. Ambos os workflows devem chamar scripts/sign-apk.sh com os mesmos secrets. Preservar a verificação de certificados no atualizador.
+
+Preserve os componentes confirmados na rodada 10; não substitua atividades distintas do pacote Motorola por uma associação única de pacote.

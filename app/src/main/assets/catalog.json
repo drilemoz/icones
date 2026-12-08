@@ -106,7 +106,8 @@
     "label": "Clima",
     "components": [
       "com.google.android.apps.weather/com.google.android.apps.weather.ui.WeatherActivity",
-      "com.miui.weather2/com.miui.weather2.ActivityWeatherMain"
+      "com.miui.weather2/com.miui.weather2.ActivityWeatherMain",
+      "com.motorola.timeweatherwidget/com.motorola.commandcenter.MainActivity"
     ],
     "category": "Essenciais"
   },
@@ -114,7 +115,8 @@
     "drawable": "glass_music",
     "label": "Música",
     "components": [
-      "com.android.music/com.android.music.MusicBrowserActivity"
+      "com.android.music/com.android.music.MusicBrowserActivity",
+      "com.miui.player/com.miui.player.ui.MusicBrowserActivity"
     ],
     "category": "Essenciais"
   },
@@ -122,7 +124,8 @@
     "drawable": "glass_videos",
     "label": "Vídeos",
     "components": [
-      "com.google.android.videos/com.google.android.youtube.videos.EntryPoint"
+      "com.google.android.videos/com.google.android.youtube.videos.EntryPoint",
+      "com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint"
     ],
     "category": "Essenciais"
   },
@@ -152,7 +155,8 @@
       "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity",
       "com.android.documentsui/com.android.documentsui.files.FilesActivity",
       "com.google.android.documentsui/com.android.documentsui.files.FilesActivity",
-      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity"
+      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity",
+      "com.mi.android.globalFileexplorer/com.android.fileexplorer.FileExplorerTabActivity"
     ],
     "category": "Essenciais"
   },
@@ -209,7 +213,8 @@
     "category": "Redes sociais e comunicação",
     "components": [
       "org.telegram.messenger/org.telegram.ui.LaunchActivity",
-      "org.telegram.messenger.web/org.telegram.ui.LaunchActivity"
+      "org.telegram.messenger.web/org.telegram.ui.LaunchActivity",
+      "org.telegram.messenger/org.telegram.messenger.DefaultIcon"
     ]
   },
   {
@@ -235,7 +240,8 @@
     "label": "Instagram",
     "category": "Redes sociais e comunicação",
     "components": [
-      "com.instagram.android/com.instagram.mainactivity.MainActivity"
+      "com.instagram.android/com.instagram.mainactivity.MainActivity",
+      "com.instagram.android/com.instagram.android.activity.MainTabActivity"
     ]
   },
   {
@@ -303,7 +309,8 @@
     "label": "LinkedIn",
     "category": "Redes sociais e comunicação",
     "components": [
-      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity"
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity",
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault"
     ]
   },
   {
@@ -337,7 +344,8 @@
     "category": "Redes sociais e comunicação",
     "components": [
       "com.kwai.video/com.yxcorp.gifshow.HomeActivity",
-      "com.kwai.video/com.yxcorp.gifshow.activity.MainActivity"
+      "com.kwai.video/com.yxcorp.gifshow.activity.MainActivity",
+      "com.kwai.video/com.yxcorp.gifshow.tiny.TinyLaunchActivity"
     ]
   },
   {
@@ -346,7 +354,8 @@
     "category": "Redes sociais e comunicação",
     "components": [
       "com.clapper.app/com.clapper.app.MainActivity",
-      "com.clapper.app/com.clapper.app.activity.MainActivity"
+      "com.clapper.app/com.clapper.app.activity.MainActivity",
+      "com.newsclapper.video/com.newsclapper.video.DefaultAlias"
     ]
   },
   {
@@ -375,7 +384,8 @@
       "com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainActivity",
       "com.google.android.apps.docs/com.google.android.apps.docs.app.DocsActivity",
       "com.google.android.apps.docs/com.google.android.apps.docs.app.MainActivity",
-      "com.google.android.apps.docs/com.google.android.apps.docs.app.DriveMainActivity"
+      "com.google.android.apps.docs/com.google.android.apps.docs.app.DriveMainActivity",
+      "com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity"
     ]
   },
   {
@@ -383,7 +393,8 @@
     "label": "Documentos",
     "category": "Aplicativos do Google",
     "components": [
-      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.homescreen.HomescreenActivity"
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.homescreen.HomescreenActivity",
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity"
     ]
   },
   {
@@ -448,7 +459,8 @@
     "label": "Google Fit",
     "category": "Aplicativos do Google",
     "components": [
-      "com.google.android.apps.fitness/com.google.android.apps.fitness.MainActivity"
+      "com.google.android.apps.fitness/com.google.android.apps.fitness.MainActivity",
+      "com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity"
     ]
   },
   {
@@ -474,7 +486,8 @@
     "components": [
       "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.MainActivity",
       "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.MainActivity",
-      "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.CreatorActivity"
+      "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.CreatorActivity",
+      "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.main.MainActivity"
     ]
   },
   {
@@ -482,7 +495,8 @@
     "label": "Google One",
     "category": "Aplicativos do Google",
     "components": [
-      "com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.MainActivity"
+      "com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.MainActivity",
+      "com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity"
     ]
   },
   {
@@ -570,7 +584,8 @@
     "components": [
       "com.alibaba.aliexpresshd/com.aliexpress.module.welcome.SplashActivity",
       "com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity",
-      "com.alibaba.aliexpresshd/com.aliexpress.module.home.MainActivity"
+      "com.alibaba.aliexpresshd/com.aliexpress.module.home.MainActivity",
+      "com.alibaba.aliexpresshd/com.aliexpress.app.FirstActivity"
     ]
   },
   {
@@ -578,14 +593,17 @@
     "label": "GitHub Manager",
     "category": "Tela inicial",
     "components": [
-      "alsistemas.githubmanager/alsistemas.githubmanager.MainActivity"
+      "alsistemas.githubmanager/alsistemas.githubmanager.MainActivity",
+      "br.com.githubmanager.app/br.com.githubmanager.app.MainActivity"
     ]
   },
   {
     "drawable": "glass_flow",
     "label": "Flow",
     "category": "Tela inicial",
-    "components": []
+    "components": [
+      "com.google.android.apps.labs.whisk/com.google.android.apps.labs.whisk.MainActivity"
+    ]
   },
   {
     "drawable": "glass_nubank",
@@ -612,7 +630,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "com.itau/com.itau.MainActivity",
-      "com.itau/com.itau.ui.splash.SplashActivity"
+      "com.itau/com.itau.ui.splash.SplashActivity",
+      "com.itau/br.com.itau.pf.modules.features.appUse.appStart.splash.view.SplashActivity"
     ]
   },
   {
@@ -621,7 +640,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "com.bradesco/com.bradesco.MainActivity",
-      "com.bradesco/com.bradesco.splash.SplashActivity"
+      "com.bradesco/com.bradesco.splash.SplashActivity",
+      "com.bradesco/br.com.bradesco.integrador.splash.SplashIconDefault"
     ]
   },
   {
@@ -639,7 +659,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "br.com.gabba.Caixa/br.com.gabba.Caixa.MainActivity",
-      "br.com.gabba.Caixa/br.com.gabba.Caixa.SplashActivity"
+      "br.com.gabba.Caixa/br.com.gabba.Caixa.SplashActivity",
+      "br.com.gabba.Caixa/br.bixZo4.sANx07.ogvrc7.ui.wShPG1.uIWcC3"
     ]
   },
   {
@@ -648,7 +669,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "br.gov.caixa.tem/br.gov.caixa.tem.MainActivity",
-      "br.gov.caixa.tem/br.gov.caixa.tem.activities.MainActivity"
+      "br.gov.caixa.tem/br.gov.caixa.tem.activities.MainActivity",
+      "br.gov.caixa.tem/br.gov.caixa.tem.ui.activities.SplashScreenAnimation"
     ]
   },
   {
@@ -675,7 +697,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "com.mercadopago.wallet/com.mercadopago.wallet.MainActivity",
-      "com.mercadopago.wallet/com.mercadopago.wallet.SplashActivity"
+      "com.mercadopago.wallet/com.mercadopago.wallet.SplashActivity",
+      "com.mercadopago.wallet/com.mercadopago.wallet.SplashActivityAliasDefault"
     ]
   },
   {
@@ -711,7 +734,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "br.com.bancopan.cartoes/br.com.bancopan.cartoes.MainActivity",
-      "br.com.bancopan.cartoes/br.com.bancopan.cartoes.SplashActivity"
+      "br.com.bancopan.cartoes/br.com.bancopan.cartoes.SplashActivity",
+      "br.com.bancopan.cartoes/com.btg.pactual.banking.SplashScreenActivity"
     ]
   },
   {
@@ -720,7 +744,8 @@
     "category": "Bancos e pagamentos",
     "components": [
       "br.com.bradesco.next/br.com.bradesco.next.MainActivity",
-      "br.com.bradesco.next/br.com.bradesco.next.SplashActivity"
+      "br.com.bradesco.next/br.com.bradesco.next.SplashActivity",
+      "br.com.bradesco.next/br.com.next.ui.activity.SplashActivity_"
     ]
   },
   {
@@ -797,7 +822,8 @@
     "label": "Amazon Music",
     "category": "Música e entretenimento",
     "components": [
-      "com.amazon.mp3/com.amazon.mp3.MainActivity"
+      "com.amazon.mp3/com.amazon.mp3.MainActivity",
+      "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"
     ]
   },
   {
@@ -1093,7 +1119,8 @@
     "label": "Shopee",
     "category": "Compras e serviços",
     "components": [
-      "com.shopee.br/com.shopee.app.ui.home.HomeActivity"
+      "com.shopee.br/com.shopee.app.ui.home.HomeActivity",
+      "com.shopee.br/com.shopee.app.biz.home.ui.home.HomeActivity"
     ]
   },
   {
@@ -1109,7 +1136,8 @@
     "label": "Mercado Livre",
     "category": "Compras e serviços",
     "components": [
-      "com.mercadolibre/com.mercadolibre.activities.home.HomeActivity"
+      "com.mercadolibre/com.mercadolibre.activities.home.HomeActivity",
+      "com.mercadolibre/com.mercadolibre.SplashActivityAliasDefault"
     ]
   },
   {
@@ -1117,7 +1145,8 @@
     "label": "OLX",
     "category": "Compras e serviços",
     "components": [
-      "com.schibsted.bomnegocio.androidApp/com.schibsted.bomnegocio.androidApp.activities.MainActivity"
+      "com.schibsted.bomnegocio.androidApp/com.schibsted.bomnegocio.androidApp.activities.MainActivity",
+      "com.schibsted.bomnegocio.androidApp/com.olxbr.splash.implementation.presentation.SplashActivity"
     ]
   },
   {
@@ -1125,7 +1154,8 @@
     "label": "iFood",
     "category": "Compras e serviços",
     "components": [
-      "br.com.brainweb.ifood/br.com.ifood.app.MainActivity"
+      "br.com.brainweb.ifood/br.com.ifood.app.MainActivity",
+      "br.com.brainweb.ifood/br.com.brainweb.ifood.AppIcon"
     ]
   },
   {
@@ -1557,5 +1587,293 @@
     "label": "ENEM",
     "category": "Aplicativos brasileiros",
     "components": []
+  },
+  {
+    "drawable": "glass_accubattery",
+    "label": "AccuBattery",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.digibites.accubattery/com.digibites.abatterysaver.BatterySaverActivity"
+    ]
+  },
+  {
+    "drawable": "glass_assistant",
+    "label": "Assistente Google",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity"
+    ]
+  },
+  {
+    "drawable": "glass_binance",
+    "label": "Binance",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.binance.dev/com.eaas.launcher.activities.main.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_devcheck",
+    "label": "DevCheck",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "flar2.devcheck/flar2.devcheck.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_dreamina",
+    "label": "Dreamina AI",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.lemon.dreamina/com.bytedance.dreamina.host.launch.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_indeed",
+    "label": "Indeed Empregos",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "glass_gemini",
+    "label": "Gemini",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity"
+    ]
+  },
+  {
+    "drawable": "glass_pixlr",
+    "label": "Pixlr",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.pixlr.express/com.pixlr.express.ui.auth.AuthActivity"
+    ]
+  },
+  {
+    "drawable": "glass_wallpapers",
+    "label": "Planos de fundo",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity"
+    ]
+  },
+  {
+    "drawable": "glass_podcasts",
+    "label": "Podcasts",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.google.android.apps.podcasts/com.google.android.apps.podcasts.PodcastsActivity"
+    ]
+  },
+  {
+    "drawable": "glass_swiftkey",
+    "label": "Microsoft SwiftKey",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.touchtype.swiftkey/com.touchtype.LauncherActivityIcon"
+    ]
+  },
+  {
+    "drawable": "glass_vivo",
+    "label": "Vivo",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "br.com.vivo/br.com.vivo.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_yougov",
+    "label": "YouGov",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "com.yougov.mobile.online/com.yougov.main.presentation.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_zedge",
+    "label": "Zedge",
+    "category": "Ferramentas e serviços",
+    "components": [
+      "net.zedge.android/net.zedge.android.MainDefault"
+    ]
+  },
+  {
+    "drawable": "glass_moto_help",
+    "label": "Ajuda do dispositivo",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.genie/com.motorola.genie.main.start.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "glass_moto_appbox",
+    "label": "App Box",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.brapps/com.motorola.brapps.ui.BrAppsActivityImpl"
+    ]
+  },
+  {
+    "drawable": "glass_dimo",
+    "label": "Dimo",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.engageapp.ui.MotopayActivity"
+    ]
+  },
+  {
+    "drawable": "glass_hello_feed",
+    "label": "Hello Feed",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity"
+    ]
+  },
+  {
+    "drawable": "glass_hello_you",
+    "label": "helloYOU",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.loyaltywebview.LoyaltyActivity"
+    ]
+  },
+  {
+    "drawable": "glass_moto_games",
+    "label": "Jogos Motorola",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity"
+    ]
+  },
+  {
+    "drawable": "glass_moto",
+    "label": "Moto",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.moto/com.motorola.assist.ui.screens.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_moto_store",
+    "label": "Moto Store",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.ccc.notification/com.motorola.engageapp.ui.MarketplaceActivity"
+    ]
+  },
+  {
+    "drawable": "glass_moto_livewallpaper",
+    "label": "Planos de fundo interativos",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity"
+    ]
+  },
+  {
+    "drawable": "glass_fm_radio",
+    "label": "Rádio FM",
+    "category": "Motorola",
+    "components": [
+      "com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_freereels",
+    "label": "FreeReels",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.freereels.app/com.dramawave.app.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_glint_reels",
+    "label": "Glint Reels",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.glintreels.shortdrama/com.glintreels.shortdrama.feature.activity.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "glass_goodshort",
+    "label": "GoodShort",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.newreading.goodreels/com.newreading.goodreels.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_muse",
+    "label": "Muse",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.facebook.aura/com.facebook.aura.main.AuraMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_netshort",
+    "label": "NetShort",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.netshort.abroad/com.netshort.abroad.ui.login.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_plotpop",
+    "label": "PlotPop",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.plotpop.app.minirush/com.plotpop.app.minirush.dobor.bicel.ZEBindTask"
+    ]
+  },
+  {
+    "drawable": "glass_snaptube",
+    "label": "Snaptube",
+    "category": "Vídeos e mídia",
+    "components": [
+      "com.snaptube.premium/com.snaptube.premium.activity.MainExploreAlias"
+    ]
+  },
+  {
+    "drawable": "glass_tatica_manager",
+    "label": "Tática Manager",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.taticamanager/alsistemas.taticamanager.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uai_cicloviagem",
+    "label": "Uai Cicloviagem",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaicicloviagem/alsistemas.uaicicloviagem.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uai_glass",
+    "label": "Uai Glass",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaiglass/alsistemas.uaiglass.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uai_sentinela",
+    "label": "Uai Sentinela",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaisentinela/alsistemas.uaisentinela.launcher.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uai_teclado",
+    "label": "Uai Teclado",
+    "category": "AL Sistemas",
+    "components": [
+      "alsistemas.uaiteclado/alsistemas.uaiteclado.MainActivity"
+    ]
   }
 ]

@@ -1,5 +1,5 @@
-# Uai Glass 1.0.11
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 12, SDK 36, minSdk 23. 187 ícones (20 essenciais, 20 de comunicação, 20 do Google, 7 da tela inicial, 20 financeiros e 20 de música e entretenimento e 20 de ferramentas e produtividade e 20 de compras e serviços e 20 de jogos e plataformas e 20 de aplicativos brasileiros) em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.12
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 13, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -48,3 +48,6 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Rodada 9 — aplicativos brasileiros
 20 ícones programáticos em `artwork/round9`, regeneráveis com `python3 scripts/generate_round9.py`. Total: 187 ícones e 256 associações candidatas. Componentes de abertura não confirmados em aparelho; Cemig, Copasa, Poupatempo e ENEM disponíveis para seleção manual, sem mapeamento automático nesta rodada. Arte estilizada, não oficial. Mantidos os recursos e associações anteriores, os 31 dias do calendário, o atualizador e a assinatura unificada. Build Android, Lint e instalação pendentes.
+
+## Rodada 10 — diagnóstico real e AL Sistemas
+36 novos ícones programáticos (SVG em artwork/round10, PNG 512 × 512), 65 novas associações em relação à 1.0.11, total 321. Todos os 101 componentes do diagnóstico da 1.0.9 foram conferidos no catálogo e possuem correspondência exata na nova versão, inclusive as atividades distintas do pacote Motorola compartilhado. Reaproveitados ícones de clima, arquivos e música onde adequado. A cobertura do catálogo não comprova aplicação pelo launcher; atualize o pacote, reaplique o tema e confira o diagnóstico. Preservados os 187 ícones, calendário, atualizador, assinatura e workflows. Regeneração: `python3 scripts/generate_round10.py`. Build Android e testes de instalação pendentes.

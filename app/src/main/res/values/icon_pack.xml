@@ -188,5 +188,41 @@
     <item>glass_copasa</item>
     <item>glass_poupatempo</item>
     <item>glass_enem</item>
+    <item>glass_accubattery</item>
+    <item>glass_assistant</item>
+    <item>glass_binance</item>
+    <item>glass_devcheck</item>
+    <item>glass_dreamina</item>
+    <item>glass_indeed</item>
+    <item>glass_gemini</item>
+    <item>glass_pixlr</item>
+    <item>glass_wallpapers</item>
+    <item>glass_podcasts</item>
+    <item>glass_swiftkey</item>
+    <item>glass_vivo</item>
+    <item>glass_yougov</item>
+    <item>glass_zedge</item>
+    <item>glass_moto_help</item>
+    <item>glass_moto_appbox</item>
+    <item>glass_dimo</item>
+    <item>glass_hello_feed</item>
+    <item>glass_hello_you</item>
+    <item>glass_moto_games</item>
+    <item>glass_moto</item>
+    <item>glass_moto_store</item>
+    <item>glass_moto_livewallpaper</item>
+    <item>glass_fm_radio</item>
+    <item>glass_freereels</item>
+    <item>glass_glint_reels</item>
+    <item>glass_goodshort</item>
+    <item>glass_muse</item>
+    <item>glass_netshort</item>
+    <item>glass_plotpop</item>
+    <item>glass_snaptube</item>
+    <item>glass_tatica_manager</item>
+    <item>glass_uai_cicloviagem</item>
+    <item>glass_uai_glass</item>
+    <item>glass_uai_sentinela</item>
+    <item>glass_uai_teclado</item>
   </string-array>
 </resources>

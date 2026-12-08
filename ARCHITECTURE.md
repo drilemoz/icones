@@ -30,3 +30,5 @@
 - Rodada 8: SVGs e gerador em `artwork/round8` e `scripts/generate_round8.py`; recursos PNG e catálogo sincronizados. Epic Games sem mapeamento automático; diagnóstico local e seleção manual preservados.
 
 - Rodada 9: fontes SVG e gerador `scripts/generate_round9.py`; 20 ícones brasileiros e 16 associações candidatas novas. Sem mudanças em Java ou CI.
+
+- Rodada 10: `scripts/generate_round10.py` gera 36 SVG/PNG e aplica componentes exatos observados, incluindo atividades múltiplas de um mesmo pacote. Mapeamentos anteriores preservados; 101 componentes conferidos no catálogo.
