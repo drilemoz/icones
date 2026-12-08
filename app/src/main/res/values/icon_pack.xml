@@ -254,5 +254,35 @@
     <item>glass_proton_vpn</item>
     <item>glass_gboard</item>
     <item>glass_aegis</item>
+    <item>glass_samsung_internet</item>
+    <item>glass_samsung_notes</item>
+    <item>glass_samsung_myfiles</item>
+    <item>glass_samsung_gallery</item>
+    <item>glass_galaxy_store</item>
+    <item>glass_samsung_health</item>
+    <item>glass_galaxy_wearable</item>
+    <item>glass_smartthings</item>
+    <item>glass_smart_switch</item>
+    <item>glass_sound_assistant</item>
+    <item>glass_xiaomi_home</item>
+    <item>glass_mi_security</item>
+    <item>glass_mi_scanner</item>
+    <item>glass_getapps</item>
+    <item>glass_mi_themes</item>
+    <item>glass_mi_remote</item>
+    <item>glass_fdroid</item>
+    <item>glass_aurora_store</item>
+    <item>glass_kde_connect</item>
+    <item>glass_localsend</item>
+    <item>glass_cpu_z</item>
+    <item>glass_aida64</item>
+    <item>glass_device_info_hw</item>
+    <item>glass_ampere</item>
+    <item>glass_wifi_analyzer</item>
+    <item>glass_network_analyzer</item>
+    <item>glass_speedtest</item>
+    <item>glass_fing</item>
+    <item>glass_tailscale</item>
+    <item>glass_syncthing</item>
   </string-array>
 </resources>

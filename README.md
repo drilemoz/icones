@@ -1,5 +1,5 @@
-# Uai Glass 1.0.19
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 20, SDK 36, minSdk 23. 253 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.20
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 21, SDK 36, minSdk 23. 283 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -72,3 +72,6 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Expansão 1.0.19
 30 novos ícones, total de 253 de uma meta de 500. 13 novos itens com candidatos de componente (15 associações adicionais líquidas); outros 17 disponíveis para seleção manual quando o launcher suporta. Firefox agora tem desenho dedicado e recebe a associação genérica anterior. Arte estilizada não oficial, SVG em artwork/round11, regeneração com `python3 scripts/generate_round11.py`. Componentes candidatos não foram confirmados em aparelho. Fontes públicas históricas consultadas: https://gist.github.com/pascalwhoop/b4acf2ff9f22187d40990380c3be6308 e https://gist.github.com/TBog/b0cbf78c34d11fd8bab99f1ae230f4de.
+
+## Expansão 1.0.20
+30 ícones novos: 10 Samsung, 6 Xiaomi e 14 utilitários Android. Total 283 ícones e 353 associações candidatas. Quatro mapeamentos anteriores de Notes, Meus Arquivos, Galeria e Segurança Xiaomi migraram para desenhos dedicados; 14 novos itens disponíveis para seleção manual, 16 com candidatos não testados em aparelho. Fontes em `artwork/round12`, regeneração idempotente com `python3 scripts/generate_round12.py` após a rodada 11. Componentes históricos consultados: https://gist.github.com/pascalwhoop/b4acf2ff9f22187d40990380c3be6308. Arte estilizada, não oficial. Todos os PNGs anteriores e calendário preservados. Build/Lint e aplicação real pendentes.

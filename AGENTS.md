@@ -24,3 +24,5 @@ Preserve o refinamento 1.0.17; execute `scripts/refine_round5.py` após os refin
 Preserve o refinamento 1.0.18; execute `scripts/refine_round6.py` após os refinamentos 1–5. Todos os 223 ícones possuem fontes refinadas. Não confundir cobertura visual com compatibilidade real do launcher.
 
 Expansão 1.0.19: preserve os 253 ícones e 336 associações candidatas. Execute generate_round11.py após os geradores e refinamentos históricos. Não invente atividades sem confirmação; seleção manual para itens não mapeados.
+
+Expansão 1.0.20: preserve 283 ícones e 353 associações candidatas. Execute generate_round12.py após generate_round11.py. Preserve a migração dos quatro componentes OEM, mantenha seleção manual sem inventar atividades.

@@ -47,8 +47,7 @@
     "label": "Galeria",
     "components": [
       "com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity",
-      "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity",
-      "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity"
+      "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity"
     ],
     "category": "Essenciais"
   },
@@ -132,8 +131,7 @@
     "drawable": "glass_notes",
     "label": "Notas",
     "components": [
-      "com.google.android.keep/com.google.android.keep.activities.BrowseActivity",
-      "com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity"
+      "com.google.android.keep/com.google.android.keep.activities.BrowseActivity"
     ],
     "category": "Essenciais"
   },
@@ -154,7 +152,6 @@
       "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity",
       "com.android.documentsui/com.android.documentsui.files.FilesActivity",
       "com.google.android.documentsui/com.android.documentsui.files.FilesActivity",
-      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity",
       "com.mi.android.globalFileexplorer/com.android.fileexplorer.FileExplorerTabActivity"
     ],
     "category": "Essenciais"
@@ -179,9 +176,7 @@
   {
     "drawable": "glass_security",
     "label": "Segurança",
-    "components": [
-      "com.miui.securitycenter/com.miui.securitycenter.MainActivity"
-    ],
+    "components": [],
     "category": "Essenciais"
   },
   {
@@ -2083,5 +2078,222 @@
     "components": [
       "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity"
     ]
+  },
+  {
+    "drawable": "glass_samsung_internet",
+    "label": "Samsung Internet",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_samsung_notes",
+    "label": "Samsung Notes",
+    "category": "Samsung",
+    "components": [
+      "com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity"
+    ]
+  },
+  {
+    "drawable": "glass_samsung_myfiles",
+    "label": "Samsung Meus Arquivos",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity",
+      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity",
+      "com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_samsung_gallery",
+    "label": "Samsung Galeria",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity",
+      "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity"
+    ]
+  },
+  {
+    "drawable": "glass_galaxy_store",
+    "label": "Galaxy Store",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_samsung_health",
+    "label": "Samsung Health",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_galaxy_wearable",
+    "label": "Galaxy Wearable",
+    "category": "Samsung",
+    "components": [
+      "com.samsung.android.app.watchmanager/com.samsung.android.app.watchmanager.setupwizard.SetupWizardWelcomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_smartthings",
+    "label": "SmartThings",
+    "category": "Samsung",
+    "components": [
+      "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_smart_switch",
+    "label": "Samsung Smart Switch",
+    "category": "Samsung",
+    "components": [
+      "com.sec.android.easyMover/com.sec.android.easyMover.DistributionActivity"
+    ]
+  },
+  {
+    "drawable": "glass_sound_assistant",
+    "label": "Sound Assistant",
+    "category": "Samsung",
+    "components": [
+      "com.samsung.android.soundassistant/com.sec.android.soundassistant.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_xiaomi_home",
+    "label": "Xiaomi Home",
+    "category": "Xiaomi",
+    "components": [
+      "com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_mi_security",
+    "label": "Xiaomi Segurança",
+    "category": "Xiaomi",
+    "components": [
+      "com.miui.securitycenter/com.miui.securitycenter.MainActivity",
+      "com.miui.securitycenter/com.miui.securityscan.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_mi_scanner",
+    "label": "Xiaomi Scanner",
+    "category": "Xiaomi",
+    "components": [
+      "com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity"
+    ]
+  },
+  {
+    "drawable": "glass_getapps",
+    "label": "Xiaomi GetApps",
+    "category": "Xiaomi",
+    "components": [
+      "com.xiaomi.mipicks/com.xiaomi.market.ui.MarketTabActivity"
+    ]
+  },
+  {
+    "drawable": "glass_mi_themes",
+    "label": "Xiaomi Temas",
+    "category": "Xiaomi",
+    "components": []
+  },
+  {
+    "drawable": "glass_mi_remote",
+    "label": "Mi Remote",
+    "category": "Xiaomi",
+    "components": []
+  },
+  {
+    "drawable": "glass_fdroid",
+    "label": "F-Droid",
+    "category": "Utilitários Android",
+    "components": [
+      "org.fdroid.fdroid/org.fdroid.fdroid.views.main.MainActivity",
+      "org.fdroid.fdroid/org.fdroid.fdroid.FDroid"
+    ]
+  },
+  {
+    "drawable": "glass_aurora_store",
+    "label": "Aurora Store",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_kde_connect",
+    "label": "KDE Connect",
+    "category": "Utilitários Android",
+    "components": [
+      "org.kde.kdeconnect_tp/org.kde.kdeconnect.UserInterface.MaterialActivity"
+    ]
+  },
+  {
+    "drawable": "glass_localsend",
+    "label": "LocalSend",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_cpu_z",
+    "label": "CPU-Z",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_aida64",
+    "label": "AIDA64",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_device_info_hw",
+    "label": "Device Info HW",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_ampere",
+    "label": "Ampere",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_wifi_analyzer",
+    "label": "WiFi Analyzer",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_network_analyzer",
+    "label": "Network Analyzer",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_speedtest",
+    "label": "Speedtest",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_fing",
+    "label": "Fing",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_tailscale",
+    "label": "Tailscale",
+    "category": "Utilitários Android",
+    "components": []
+  },
+  {
+    "drawable": "glass_syncthing",
+    "label": "Syncthing",
+    "category": "Utilitários Android",
+    "components": []
   }
 ]

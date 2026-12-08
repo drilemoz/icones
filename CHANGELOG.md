@@ -1,4 +1,11 @@
 # Changelog
+## 1.0.20 (21)
+- 30 novos ícones vetoriais: Samsung, Xiaomi e utilitários Android; 283 no catálogo.
+- 353 associações candidatas; quatro associações genéricas migradas para desenhos dedicados.
+- 16 novos itens com componentes candidatos, 14 para seleção manual.
+- Preservados 253 PNGs anteriores, 31 variantes de data, Java e assinatura.
+- Validação estrutural local; build/Lint e testes em aparelho pendentes.
+
 ## 1.0.19 (20)
 - 30 novos ícones: navegadores, IA, foto/vídeo, atividades ao ar livre e utilitários; 253 no catálogo.
 - 336 associações candidatas; migração de uma associação Firefox para o ícone dedicado.
