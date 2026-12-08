@@ -1,5 +1,5 @@
-# Uai Glass 1.0.12
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 13, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.14
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 15, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -9,7 +9,7 @@ Envie o conteúdo desta pasta para um repositório GitHub. Em Actions, selecione
 Instale o APK. Abra Uai Glass para explorar, pesquisar e visualizar os ícones. No launcher compatível, procure Aparência > Pacote de ícones > Uai Glass. A associação automática usa nomes de componentes candidatos; depende da versão instalada do app e do launcher. O calendário possui 31 variantes dinâmicas e um fallback neutro; o relógio permanece estático. O Uai Sentinela não foi alterado nem testado nesta entrega; deve ler o formato appfilter e oferecer seleção de pacote. O seletor ADW/Nova foi implementado em caráter inicial, mas exige teste real. A aplicação global é responsabilidade do launcher, não deste aplicativo.
 
 ## Arte
-19 ícones essenciais e a arte original do calendário foram inicialmente recortados da grade gerada nesta conversa, com máscara de cantos e fundo externo transparente, redimensionadas para 512 × 512 (não são originais nativas nessa resolução). A arte deverá ser revisada visualmente em tela real.
+Os 19 essenciais originalmente recortados da grade inicial foram substituídos por desenhos vetoriais na 1.0.13. O calendário, suas 31 datas e 12 apps populares também receberam redesenho. PNGs RGBA 512 × 512 renderizados a 1024 px e reduzidos com Lanczos. Na 1.0.14, mais 43 ícones foram refinados, totalizando 75 de 223 itens do catálogo. Nesta segunda rodada, 180 ícones e todas as 31 datas foram preservados byte a byte.
 
 ## Validação
 `python3 scripts/validate.py` verifica a estrutura e a consistência de PNG, XML e catálogo. A compilação Android e os testes em aparelhos dependem do workflow; não realizados neste ambiente.
@@ -51,3 +51,9 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Rodada 10 — diagnóstico real e AL Sistemas
 36 novos ícones programáticos (SVG em artwork/round10, PNG 512 × 512), 65 novas associações em relação à 1.0.11, total 321. Todos os 101 componentes do diagnóstico da 1.0.9 foram conferidos no catálogo e possuem correspondência exata na nova versão, inclusive as atividades distintas do pacote Motorola compartilhado. Reaproveitados ícones de clima, arquivos e música onde adequado. A cobertura do catálogo não comprova aplicação pelo launcher; atualize o pacote, reaplique o tema e confira o diagnóstico. Preservados os 187 ícones, calendário, atualizador, assinatura e workflows. Regeneração: `python3 scripts/generate_round10.py`. Build Android e testes de instalação pendentes.
+
+## Refinamento visual 1.0.13
+32 ícones do catálogo e 31 variantes de data redesenhados por código, com silhueta contínua, brilho difuso, símbolos maiores e contrastes revistos. Fontes finais em `artwork/refined_v1`, gerador `python3 scripts/refine_round1.py`. Execute o refinamento após os geradores históricos caso precise regenerar os recursos afetados. O catálogo, nomes de drawables, 321 associações e workflows não mudaram. Não é arte oficial das marcas. Prévia local em tamanho de launcher conferida; compilação, Lint e aplicação em dispositivo pendentes.
+
+## Refinamento visual 1.0.14
+43 ícones existentes redesenhados: 18 Google, 11 comunicação, 6 tela inicial, 5 AL Sistemas, Uai Music, Gemini e Assistente Google. O renderizador comum `scripts/glass_refine.py` é usado pelos dois refinamentos. Execute `python3 scripts/refine_round1.py` e `python3 scripts/refine_round2.py` após geradores históricos, nessa ordem. Fontes finais em `artwork/refined_v2`. 223 ícones, 321 associações e 31 variantes de data mantidas; 75 itens refinados acumulados. Prévia comparativa em 66 px inspecionada; PNGs decodificados e consistência XML validada. Build, Lint e instalação em dispositivo pendentes.

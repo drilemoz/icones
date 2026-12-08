@@ -10,3 +10,7 @@ Preserve o diagnóstico local; não confunda correspondência de pacote com corr
 Não voltar a distribuir assembleDebug em Gerar APK. Ambos os workflows devem chamar scripts/sign-apk.sh com os mesmos secrets. Preservar a verificação de certificados no atualizador.
 
 Preserve os componentes confirmados na rodada 10; não substitua atividades distintas do pacote Motorola por uma associação única de pacote.
+
+Preserve o refinamento 1.0.13 e aplique `scripts/refine_round1.py` após geradores históricos quando necessário. Não volte a usar recortes raster para os essenciais.
+
+Preserve o refinamento 1.0.14: `scripts/glass_refine.py` é o renderizador comum. Execute os refinamentos 1 e 2, nessa ordem, após geradores históricos. Não alterar identificadores ou associações durante ajustes puramente visuais.

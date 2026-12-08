@@ -1,4 +1,16 @@
 # Changelog
+## 1.0.14 (15)
+- Refinamento de 43 ícones existentes, total acumulado de 75/223. Google, comunicação, tela inicial e AL Sistemas.
+- Renderizador vetorial compartilhado, silhueta uniforme e contraste ajustado; 1024 px reduzidos a PNG RGBA 512 px.
+- 180 ícones restantes, 31 datas, 321 associações, Java e workflows preservados byte a byte.
+- Comparação visual em 66 px e validação estrutural realizadas; build, Lint e testes reais pendentes.
+
+## 1.0.13 (14)
+- Redesenho vetorial de 32 ícones existentes: 20 essenciais e 12 populares; 31 variantes de calendário igualmente refinadas.
+- Renderização 1024 px com redução Lanczos a 512 px, contorno contínuo, brilho suave e melhor legibilidade.
+- Catálogo de 223 ícones e 321 associações preservados; 191 ícones sem alteração.
+- Validação estrutural e prévia em tamanho reduzido; build Android e testes reais pendentes.
+
 ## 1.0.12 (13)
 - 36 novos ícones, 223 no catálogo, 321 associações totais.
 - 65 novas associações exatas em relação à 1.0.11; cobertura dos 101 componentes do diagnóstico fornecido.

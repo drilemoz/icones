@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Redesenho vetorial dos essenciais e apps populares."""
+from glass_refine import *
+handset=p('M35 30 Q40 26 45 32 L55 46 Q58 50 53 55 L48 60 Q56 73 69 80 L75 74 Q80 69 85 73 L99 83 Q104 87 99 94 L94 101 Q87 107 74 101 Q41 87 27 54 Q22 40 29 34Z')
+bubble=p('M64 28 C87 28 102 42 102 61 C102 81 85 94 64 94 L53 93 L35 102 L39 86 C30 80 26 71 26 61 C26 42 42 28 64 28Z')
+play=p('M53 43 L86 64 L53 85Z')
+tile('phone',LEAF,handset)
+tile('messages',LEAF,bubble)
+tile('contacts',LIGHT,r(25,23,78,82,17,'#b9c9dc')+r(28,23,67,82,14,W)+c(61,51,14,'#6f87a4')+p('M35 88 Q35 68 61 68 Q87 68 87 88Z','#6f87a4')+r(95,36,8,14,3,'#fcaa4f')+r(95,57,8,14,3,'#62c790')+r(95,78,8,14,3,'#61a6ef'))
+tile('camera',LIGHT,r(22,40,84,57,13,'#303b4b')+r(42,31,28,15,5,'#303b4b')+c(64,68,25,'#8996a7')+c(64,68,20,'#1a2536')+c(64,68,14,'#365477')+c(59,62,6,'#9dc7e8')+c(88,49,4,'#e7edf4'))
+# Photos: eight individual translucent petals, no raster artwork.
+import math
+petals=''.join(f'<ellipse cx="64" cy="43" rx="12" ry="22" fill="{col}" opacity=".88" transform="rotate({i*45} 64 64)"/>' for i,col in enumerate(['#f8c735','#ff8a39','#ee4c66','#b366d4','#587ee9','#3ba8e9','#44c49c','#8cce53']))
+tile('gallery',LIGHT,petals+c(64,64,9,W))
+tile('browser',LIGHT,c(64,64,43,'#f2f8fc')+c(64,64,39,'#2583db')+ring(64,64,33,'#b4e1ff',1.5)+''.join(s(f'M64 30 V35','#e8f8ff',1.8).replace('/>',' transform="rotate(%d 64 64)"/>'%(i*30)) for i in range(12))+p('M84 41 L73 72 L44 88 L55 56Z',W)+p('M84 41 L73 72 L55 56Z','#ff4b55'))
+tile('email',SKY,r(24,36,80,58,11)+s('M28 41 L64 69 L100 41','#2580dc',4)+s('M27 90 L49 67 M101 90 L79 67','#80b5ea',3))
+# Calendar: larger number, neutral fallback, all dates share exactly the same silhouette.
+for day in [None,*range(1,32)]:
+    mark=r(23,23,82,83,14,W)+p('M23 38 Q23 23 38 23 H90 Q105 23 105 38 V46 H23Z',RED)+r(39,18,6,16,3,'#e9eef7')+r(83,18,6,16,3,'#e9eef7')
+    mark+=t(str(day),64,88,43,DARK) if day else ''.join(r(x,y,11,10,2,'#a7b6c7') for y in (57,76) for x in (43,59,75))
+    tile('calendar' if day is None else f'calendar_day_{day}',LIGHT,mark)
+clock=c(64,64,43,'#f9fbff')+''.join(s('M64 27 V33',DARK,2).replace('/>',' transform="rotate(%d 64 64)"/>'%(i*30)) for i in range(12))+s('M64 43 V65 L83 74',DARK,5)+s('M64 64 L48 86',RED,2)+c(64,64,4,RED)
+tile('clock',BLACK,clock)
+tile('maps',LIGHT,p('M19 41 L45 31 L78 43 L109 30 V91 L78 102 L45 90 L19 101Z','#a8e2b9')+p('M19 56 L46 45 L78 57 L109 44 V56 L78 69 L45 57 L19 69Z','#f5f8ed')+s('M45 33 L45 88 M78 45 V100',W,2)+p('M64 24 C45 24 38 40 43 53 Q49 66 64 84 Q79 66 85 53 C90 40 83 24 64 24Z','#ed4950')+c(64,45,9,W))
+tile('weather',SKY,c(77,47,21,'#ffd45b')+r(25,63,73,27,13,W)+c(47,63,20,W)+c(71,62,16,W))
+note=p('M54 36 L95 27 V78 C95 91 82 97 72 91 C63 85 71 73 84 73 V45 L65 49 V89 C65 103 47 107 39 99 C30 90 41 78 54 81Z')
+tile('music',PINK,note)
+tile('videos',BLACK,r(24,39,80,51,12,'#f6f8fc')+p('M53 48 L82 64 L53 80Z','#3f4858'))
+tile('notes',LIGHT,r(27,23,74,82,10,W)+p('M27 34 Q27 23 38 23 H90 Q101 23 101 34 V43 H27Z','#f8cb45')+s('M38 54 H90 M38 66 H90 M38 78 H90 M38 90 H73','#9eacbb',2.5))
+tile('calculator',BLACK,r(29,22,70,84,13,'#45505e')+r(37,30,54,20,5,'#d3e2e4')+''.join(c(x,y,7,'#f2a73b' if x==83 else '#e6edf5') for x in (45,64,83) for y in (62,80,97)))
+folder=p('M22 37 Q22 29 30 29 H53 L64 40 H98 Q106 40 106 48 V87 Q106 95 98 95 H30 Q22 95 22 87Z','#9bd8ff')+p('M22 48 H106 V87 Q106 95 98 95 H30 Q22 95 22 87Z','#f7fcff')
+tile('files',SKY,folder)
+gear=''.join(r(58,23,12,16,3,'#68778b').replace('/>',' transform="rotate(%d 64 64)"/>'%(i*45)) for i in range(8))+c(64,64,32,'#68778b')+ring(64,64,20,'#c4d0de',5)+c(64,64,12,'#e4ebf2')
+tile('settings',LIGHT,gear)
+tile('store',LIGHT,p('M34 28 Q30 26 30 33 V95 Q30 102 36 98 L68 64Z','#4285f4')+p('M34 28 L83 55 L68 64Z','#34a853')+p('M83 55 L100 64 L83 73 L68 64Z','#fbbc04')+p('M34 99 L68 64 L83 73Z','#ea4335'))
+tile('security',LEAF,p('M64 24 L99 37 V63 Q99 91 64 105 Q29 91 29 63 V37Z')+s('M47 64 L59 76 L82 50','#11a255',7))
+tile('tools',BLACK,s('M34 93 L78 49 M34 34 L94 94',W,11)+p('M73 28 L67 43 L79 55 L94 49 L102 35 L99 58 L87 70 L70 67 L58 55 L56 41Z')+c(34,93,4,'#34404f')+p('M27 26 L43 31 L49 43 L42 50 L30 44Z','#d9e1eb'))
+# Popular apps: manually cleaned geometry and brand-like color contrast.
+wa=s('M39 89 L43 77 A35 35 0 1 1 56 96Z',W,5.5)+'<g transform="translate(20 18) scale(.69)">'+handset+'</g>'
+tile('whatsapp',LEAF,wa)
+tile('whatsapp_business',('#69dc8a','#087c51'),s('M39 89 L43 77 A35 35 0 1 1 56 96Z',W,5.5)+t('B',65,79,42))
+tile('telegram',SKY,p('M24 59 L101 32 L88 99 L65 80 L53 91 L49 71Z')+p('M49 71 L89 44 L65 80 L53 91Z','#9cdefb'))
+tile('instagram',('#a64ae8','#ff8550'),'<rect x="28" y="28" width="72" height="72" rx="20" fill="none" stroke="white" stroke-width="6.5"/>'+ring(64,64,17,W,6)+c(86,42,5))
+tile('facebook',('#5eb7ff','#1451ce'),p('M73 106 H58 V67 H44 V52 H58 V42 Q58 24 78 24 H89 V39 H81 Q73 39 73 48 V52 H88 L86 67 H73Z'))
+tile('youtube',LIGHT,r(23,37,82,54,15,'#f33342')+p('M56 49 L82 64 L56 79Z'))
+tile('gmail',LIGHT,s('M31 91 V43 L64 68 L97 43 V91','#e94335',10)+s('M31 91 V49','#4285f4',10)+s('M97 91 V49','#34a853',10)+s('M97 43 L83 54','#fbbc04',10))
+tile('drive',LIGHT,p('M53 27 H76 L102 73 H79Z','#fbbc04')+p('M53 27 L27 73 L39 94 L65 49Z','#34a853')+p('M39 94 L51 73 H102 L90 94Z','#4285f4'))
+tile('youtube_studio',LIGHT,p('M64 22 L74 28 L86 27 L91 39 L103 46 L101 59 L107 71 L97 81 L94 94 L80 96 L69 105 L57 99 L43 101 L36 88 L24 81 L26 68 L20 55 L30 45 L33 32 L47 30Z','#ee3c49')+c(64,64,25,W)+p('M57 49 L79 64 L57 79Z','#ed3e4a'))
+tile('chatgpt',('#fafdfc','#dbe8e3'),''.join(s('M64 33 Q83 22 93 40 Q101 55 86 65 L64 78','#263d37',5.5).replace('/>',' transform="rotate(%d 64 64)"/>'%(i*60)) for i in range(6))+p('M64 51 L75 57 V70 L64 77 L53 70 V57Z','#263d37'))
+tile('spotify',BLACK,c(64,64,42,'#37d879')+s('M36 53 Q64 41 92 58','#183b2a',6)+s('M40 67 Q64 57 87 71','#183b2a',5)+s('M45 80 Q64 72 82 82','#183b2a',4))
+tile('tiktok',BLACK,'<g transform="translate(-3 2)">'+p('M65 28 H79 Q81 44 97 48 V63 Q86 62 79 56 V82 A22 22 0 1 1 55 60 V75 A8 8 0 1 0 65 82Z','#ff526b')+'</g><g transform="translate(3 -2)">'+p('M65 28 H79 Q81 44 97 48 V63 Q86 62 79 56 V82 A22 22 0 1 1 55 60 V75 A8 8 0 1 0 65 82Z','#4ee7e2')+'</g>'+p('M65 28 H79 Q81 44 97 48 V63 Q86 62 79 56 V82 A22 22 0 1 1 55 60 V75 A8 8 0 1 0 65 82Z'))
+print(f'{len(made)} recursos refinados, incluindo 31 datas.')
