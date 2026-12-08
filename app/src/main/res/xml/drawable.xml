@@ -42,4 +42,25 @@
     <item drawable="glass_kwai" />
     <item drawable="glass_clapper" />
     <item drawable="glass_reddit" />
+    <category title="Aplicativos do Google" />
+    <item drawable="glass_google" />
+    <item drawable="glass_drive" />
+    <item drawable="glass_docs" />
+    <item drawable="glass_sheets" />
+    <item drawable="glass_slides" />
+    <item drawable="glass_translate" />
+    <item drawable="glass_lens" />
+    <item drawable="glass_authenticator" />
+    <item drawable="glass_wallet" />
+    <item drawable="glass_home" />
+    <item drawable="glass_fit" />
+    <item drawable="glass_earth" />
+    <item drawable="glass_news" />
+    <item drawable="glass_youtube_studio" />
+    <item drawable="glass_one" />
+    <item drawable="glass_play_games" />
+    <item drawable="glass_classroom" />
+    <item drawable="glass_arts" />
+    <item drawable="glass_tasks" />
+    <item drawable="glass_find_hub" />
 </resources>

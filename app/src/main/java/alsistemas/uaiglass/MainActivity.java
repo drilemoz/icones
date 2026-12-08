@@ -22,6 +22,7 @@ public class MainActivity extends Activity {
     private LinearLayout results;
     private TextView count;
     private boolean picking;
+    private UpdateCenter updates;
     private String query = "";
     private int lastDay = -1;
     private final android.os.Handler dayHandler = new android.os.Handler(android.os.Looper.getMainLooper());
@@ -32,8 +33,9 @@ public class MainActivity extends Activity {
             dayHandler.postDelayed(this, 30000);
         }
     };
-    @Override protected void onStart(){super.onStart();dayHandler.removeCallbacks(dayCheck);dayCheck.run();}
-    @Override protected void onStop(){dayHandler.removeCallbacks(dayCheck);super.onStop();}
+    @Override protected void onStart(){super.onStart();dayHandler.removeCallbacks(dayCheck);dayCheck.run();if(updates!=null)updates.start();}
+    @Override protected void onStop(){dayHandler.removeCallbacks(dayCheck);if(updates!=null)updates.stop();super.onStop();}
+    @Override protected void onDestroy(){if(updates!=null)updates.destroy();super.onDestroy();}
     private int previewIcon(Entry e){
         if(e.prefix.isEmpty())return e.icon;
         int id=getResources().getIdentifier(e.prefix+Calendar.getInstance().get(Calendar.DAY_OF_MONTH),"drawable",getPackageName());
@@ -67,8 +69,8 @@ public class MainActivity extends Activity {
         if(android.os.Build.VERSION.SDK_INT>=27) uiFlags|=View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
         getWindow().getDecorView().setSystemUiVisibility(uiFlags);
         TextView title=text(picking?"Escolher ícone":"Uai Glass",30,0xff171a2d);title.setTypeface(null,Typeface.BOLD);root.addView(title);
-        TextView sub=text("AL Sistemas  ·  40 ícones  ·  v1.0.3",13,0xff59627a);root.addView(sub);
-        if(!picking){Button help=new Button(this);help.setAllCaps(false);help.setText("Como aplicar o pacote");help.setOnClickListener(v->new AlertDialog.Builder(this).setTitle("Como aplicar").setMessage("Abra as configurações do seu launcher e procure Aparência, Ícones ou Pacote de ícones. Selecione Uai Glass. Para aplicativos não associados, use a seleção manual do launcher quando disponível. A compatibilidade depende do launcher instalado.").setPositiveButton("OK",null).show());root.addView(help);}
+        TextView sub=text("AL Sistemas  ·  "+entries.size()+" ícones  ·  v"+BuildConfig.VERSION_NAME,13,0xff59627a);root.addView(sub);
+        if(!picking){Button help=new Button(this);help.setAllCaps(false);help.setText("Como aplicar o pacote");help.setOnClickListener(v->new AlertDialog.Builder(this).setTitle("Como aplicar").setMessage("Abra as configurações do seu launcher e procure Aparência, Ícones ou Pacote de ícones. Selecione Uai Glass. Para aplicativos não associados, use a seleção manual do launcher quando disponível. A compatibilidade depende do launcher instalado.").setPositiveButton("OK",null).show());root.addView(help);updates=new UpdateCenter(this);Button update=new Button(this);update.setAllCaps(false);update.setText("Atualizações");update.setOnClickListener(v->updates.show());root.addView(update); }
         EditText search=new EditText(this);search.setSingleLine(true);search.setTextSize(15);search.setHint("Pesquisar ícones");search.setContentDescription("Pesquisar ícones");search.setPadding(dp(16),0,dp(16),0);search.setBackground(bg(Color.WHITE,20));LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(-1,dp(52));sp.topMargin=dp(12);root.addView(search,sp);
         count=text("",13,0xff59627a);count.setPadding(0,dp(10),0,dp(8));root.addView(count);
         ScrollView scroll=new ScrollView(this);scroll.setFillViewport(true);results=new LinearLayout(this);results.setOrientation(LinearLayout.VERTICAL);scroll.addView(results);root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));

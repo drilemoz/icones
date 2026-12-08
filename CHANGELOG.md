@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.4 (5)
+- 20 ícones Google desenhados por código; 60 ícones, 106 associações candidatas e 31 variantes de calendário.
+- Central de atualizações com download opcional automático ao abrir, Wi-Fi, velocidade, progresso, cancelar, repetir e instalar após validação.
+- Workflow manual Gerar Release com assinatura persistente, Lint, SHA-256 e publicação; documentação dos secrets.
+- SDK 36 e minSdk 23 preservados. Compilação e testes em dispositivo pendentes.
+
 ## 1.0.3 (4)
 - Acrescenta 20 ícones de comunicação e redes sociais (40 no catálogo), criados por código SVG.
 - Calendário com fallback neutro, 31 variantes numeradas e mapeamento dinâmico convencional.

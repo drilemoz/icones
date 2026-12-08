@@ -41,5 +41,25 @@
     <item>glass_kwai</item>
     <item>glass_clapper</item>
     <item>glass_reddit</item>
+    <item>glass_google</item>
+    <item>glass_drive</item>
+    <item>glass_docs</item>
+    <item>glass_sheets</item>
+    <item>glass_slides</item>
+    <item>glass_translate</item>
+    <item>glass_lens</item>
+    <item>glass_authenticator</item>
+    <item>glass_wallet</item>
+    <item>glass_home</item>
+    <item>glass_fit</item>
+    <item>glass_earth</item>
+    <item>glass_news</item>
+    <item>glass_youtube_studio</item>
+    <item>glass_one</item>
+    <item>glass_play_games</item>
+    <item>glass_classroom</item>
+    <item>glass_arts</item>
+    <item>glass_tasks</item>
+    <item>glass_find_hub</item>
   </string-array>
 </resources>

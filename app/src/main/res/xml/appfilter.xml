@@ -86,4 +86,29 @@
     <item component="ComponentInfo{com.clapper.app/com.clapper.app.activity.MainActivity}" drawable="glass_clapper" />
     <item component="ComponentInfo{com.reddit.frontpage/com.reddit.frontpage.MainActivity}" drawable="glass_reddit" />
     <item component="ComponentInfo{com.reddit.frontpage/com.reddit.launch.main.MainActivity}" drawable="glass_reddit" />
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}" drawable="glass_google" />
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline}" drawable="glass_google" />
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainActivity}" drawable="glass_drive" />
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.DocsActivity}" drawable="glass_drive" />
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.homescreen.HomescreenActivity}" drawable="glass_docs" />
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.homescreen.HomescreenActivity}" drawable="glass_sheets" />
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.editors.homescreen.HomescreenActivity}" drawable="glass_slides" />
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}" drawable="glass_translate" />
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity}" drawable="glass_translate" />
+    <item component="ComponentInfo{com.google.ar.lens/com.google.vr.apps.ornament.app.lens.LensLauncherActivity}" drawable="glass_lens" />
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="glass_authenticator" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="glass_wallet" />
+    <item component="ComponentInfo{com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity}" drawable="glass_home" />
+    <item component="ComponentInfo{com.google.android.apps.fitness/com.google.android.apps.fitness.MainActivity}" drawable="glass_fit" />
+    <item component="ComponentInfo{com.google.earth/com.google.earth.EarthActivity}" drawable="glass_earth" />
+    <item component="ComponentInfo{com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity}" drawable="glass_news" />
+    <item component="ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.MainActivity}" drawable="glass_youtube_studio" />
+    <item component="ComponentInfo{com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.MainActivity}" drawable="glass_one" />
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}" drawable="glass_play_games" />
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.GamesActivity}" drawable="glass_play_games" />
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.ClassroomActivity}" drawable="glass_classroom" />
+    <item component="ComponentInfo{com.google.android.apps.cultural/com.google.android.apps.cultural.activities.MainActivity}" drawable="glass_arts" />
+    <item component="ComponentInfo{com.google.android.apps.tasks/com.google.android.apps.tasks.ui.TaskListsActivity}" drawable="glass_tasks" />
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="glass_find_hub" />
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.ui.MainActivity}" drawable="glass_find_hub" />
 </resources>

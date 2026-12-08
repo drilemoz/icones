@@ -2,3 +2,5 @@
 Leia README, ARCHITECTURE e CHANGELOG. Preserve os recursos existentes, SDK 36, versão incremental e workflow. Nas próximas rodadas, adicione ícones PNG e mantenha catalog.json, appfilter.xml, drawable.xml e icon_pack.xml sincronizados. Não afirme compatibilidade sem teste. Execute scripts/validate.py e build/lint em ambiente com SDK. Priorize arte consistente e associações verificadas.
 
 Preserve as 31 variantes de calendário, os elementos calendar do appfilter e a associação exclusiva de Gmail. Não conte variantes de data como ícones adicionais do catálogo.
+
+Preserve UpdateCenter, RELEASE.md e metadados update.json; nunca inclua keystore ou secrets reais no código. Mantenha assinatura de release persistente e versionCode crescente.

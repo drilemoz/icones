@@ -1,0 +1,22 @@
+# Publicação e atualizações — Uai Glass
+
+## Chave persistente (uma única vez)
+Se você já tem uma chave de release, reutilize-a. Não gere outra. Se você só usou APKs debug, será necessário desinstalar a versão debug antes de instalar a primeira release assinada com uma nova chave; isso elimina os dados locais do app. Releases posteriores devem usar sempre a mesma chave.
+
+Em Linux, macOS ou Termux com Java/keytool, OpenSSL e Bash, execute `bash scripts/criar-secrets.sh`. O script cria uma chave PKCS12 com alias `uaiglass`, senha aleatória e um arquivo `secrets.txt` na pasta privada `~/.uaiglass-signing`. Faça backup seguro e offline da chave e da senha. Não coloque esses arquivos no repositório ou em chats. Se já possui outra chave de publicação, configure os valores correspondentes em vez de executar o gerador.
+
+No GitHub, em Settings > Secrets and variables > Actions > New repository secret, cadastre:
+- `ANDROID_KEYSTORE_BASE64`: conteúdo Base64 em uma linha do arquivo de chave.
+- `ANDROID_KEYSTORE_PASSWORD`: senha do keystore.
+- `ANDROID_KEY_ALIAS`: alias da chave (`uaiglass` se gerada pelo script).
+- `ANDROID_KEY_PASSWORD`: senha da chave (mesma do keystore para PKCS12 gerado pelo script).
+
+`GITHUB_TOKEN` é fornecido automaticamente pelo GitHub Actions. Não crie PAT para o workflow. A permissão `contents: write` está restrita ao workflow manual de release. Se sua organização bloquear essa permissão, ajuste a política com um administrador.
+
+## Publicar
+Envie o projeto para o repositório correto. Em Actions > Gerar Release > Run workflow, escolha a branch que contém a versão a publicar. Compila release, executa Lint, assina com a chave, verifica assinatura e alinhamento, gera `update.json` com SHA-256, tamanho, versionCode, versionName e packageName, e publica a tag `v1.0.4` (ou a versão atual do Gradle) com APK e metadados. Não sobrescreve tags existentes. `Gerar APK` permanece como workflow debug separado. O repositório deve ser público para que o atualizador sem autenticação consiga ler os assets; não inclua chaves ou tokens no APK.
+
+## Atualizações no app
+O repositório do build no GitHub Actions é incorporado automaticamente (não contém credenciais). Builds locais podem configurar proprietário/repositório em Atualizações. O atualizador lê `releases/latest/download/update.json`, compara versionCode e baixa o APK de release correspondente. Download automático é opt-in e consulta ao abrir/voltar ao app; não há verificação agendada com o app fechado. O Wi-Fi é padrão; a opção pode ser desligada antes de iniciar o download. Android DownloadManager continua downloads enfileirados em segundo plano, sujeito a regras do sistema. A tela exibe bytes, porcentagem, velocidade estimada por amostragem de 1 segundo, ETA, estados e opções de cancelar/repetir. Cancelar suprime o download automático da mesma versão; repetir reinicia manualmente. Ao instalar, verifica tamanho, SHA-256, pacote e versionCode; Android valida assinatura e solicita confirmação. Em Android 8+ pode exigir autorização para instalar apps desta fonte. A assinatura persistente é a garantia de identidade da atualização; SHA-256 verifica integridade, não substitui a assinatura. A troca de repositório é manual e deve apontar para fonte confiável.
+
+Testes de download, instalação e publicação real ainda pendentes. Não inclui servidor, token no APK, nem instalação silenciosa.

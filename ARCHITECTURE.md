@@ -4,7 +4,7 @@
 - `res/drawable-nodpi`: PNGs individuais 512×512.
 - `assets` e `res/xml`: appfilter e drawable compatíveis com o formato convencional de icon packs.
 - `scripts/validate.py`: validação de consistência sem SDK.
-- Não utiliza internet, permissões especiais ou telemetria.
+- Sem telemetria. Internet usada exclusivamente para consultar/baixar atualizações de release quando solicitado ou ativado; permissão de instalação de APK para atualização explícita.
 
 - CI: sdkmanager pré-instalado no runner, instalação explícita do SDK 36 e Gradle 8.13.
 
@@ -13,3 +13,6 @@
 
 - Rodada 2: fontes SVG e gerador Python em artwork/round2 e scripts/generate_round2.py; PNGs prontos no APK.
 - Calendário dinâmico: prefixo em catalog.json e appfilter.xml, 31 drawables auxiliares fora do catálogo, fallback estático. A Activity resolve a data local; o launcher controla a atualização da home.
+
+- UpdateCenter: consulta release pública via HTTPS, DownloadManager persistente, amostragem de velocidade e SHA-256/identidade do pacote antes de abrir o instalador Android. Sem token embutido.
+- CI release manual: assinatura persistente via quatro secrets, metadados e publicação de tag; workflow debug separado.
