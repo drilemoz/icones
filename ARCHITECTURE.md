@@ -42,3 +42,7 @@
 - Refinamento 1.0.16: `scripts/refine_round4.py` usa o renderizador comum `glass_refine.py`; 40 SVGs em `artwork/refined_v4`. Recursos identificados pelos mesmos nomes, sem modificar catálogo ou mapeamentos.
 
 - Refinamento 1.0.17: `scripts/refine_round5.py` reutiliza `glass_refine.py` e fontes históricas das rodadas 8 e 9 sem executar seus geradores de catálogo. 40 fontes em `artwork/refined_v5`; identificadores intactos.
+
+- Refinamento 1.0.18: `scripts/refine_round6.py` calcula a diferença entre o catálogo e fontes refinadas anteriores, usa `glass_refine.py` e preserva os pictogramas históricos de oito itens. 28 novas fontes em `artwork/refined_v6`; 223/223 itens revisados.
+
+- Expansão 1.0.19: scripts/generate_round11.py reutiliza glass_refine.py; 30 SVGs em artwork/round11, sincroniza catálogo e XML. Apenas Firefox migra de mapeamento anterior. Refinamento 6 usa escopo fixo dos 28 ícones originais.

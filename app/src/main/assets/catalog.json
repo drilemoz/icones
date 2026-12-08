@@ -57,8 +57,7 @@
     "label": "Navegador",
     "components": [
       "com.android.chrome/com.google.android.apps.chrome.Main",
-      "com.android.browser/com.android.browser.BrowserActivity",
-      "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"
+      "com.android.browser/com.android.browser.BrowserActivity"
     ],
     "category": "Essenciais"
   },
@@ -1874,6 +1873,215 @@
     "category": "AL Sistemas",
     "components": [
       "alsistemas.uaiteclado/alsistemas.uaiteclado.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_firefox",
+    "label": "Firefox",
+    "category": "Navegadores",
+    "components": [
+      "org.mozilla.firefox/org.mozilla.firefox.App",
+      "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"
+    ]
+  },
+  {
+    "drawable": "glass_brave",
+    "label": "Brave",
+    "category": "Navegadores",
+    "components": [
+      "com.brave.browser/com.google.android.apps.chrome.Main"
+    ]
+  },
+  {
+    "drawable": "glass_edge",
+    "label": "Microsoft Edge",
+    "category": "Navegadores",
+    "components": [
+      "com.microsoft.emmx/com.microsoft.ruby.Main"
+    ]
+  },
+  {
+    "drawable": "glass_opera",
+    "label": "Opera",
+    "category": "Navegadores",
+    "components": [
+      "com.opera.browser/com.opera.Opera"
+    ]
+  },
+  {
+    "drawable": "glass_vivaldi",
+    "label": "Vivaldi",
+    "category": "Navegadores",
+    "components": []
+  },
+  {
+    "drawable": "glass_claude",
+    "label": "Claude",
+    "category": "Inteligência artificial",
+    "components": []
+  },
+  {
+    "drawable": "glass_perplexity",
+    "label": "Perplexity",
+    "category": "Inteligência artificial",
+    "components": []
+  },
+  {
+    "drawable": "glass_copilot",
+    "label": "Microsoft Copilot",
+    "category": "Inteligência artificial",
+    "components": []
+  },
+  {
+    "drawable": "glass_deepseek",
+    "label": "DeepSeek",
+    "category": "Inteligência artificial",
+    "components": []
+  },
+  {
+    "drawable": "glass_grok",
+    "label": "Grok",
+    "category": "Inteligência artificial",
+    "components": []
+  },
+  {
+    "drawable": "glass_poe",
+    "label": "Poe",
+    "category": "Inteligência artificial",
+    "components": []
+  },
+  {
+    "drawable": "glass_lightroom",
+    "label": "Adobe Lightroom",
+    "category": "Foto e vídeo",
+    "components": [
+      "com.adobe.lrmobile/com.adobe.lrmobile.LrMobileActivity"
+    ]
+  },
+  {
+    "drawable": "glass_photoshop_express",
+    "label": "Photoshop Express",
+    "category": "Foto e vídeo",
+    "components": []
+  },
+  {
+    "drawable": "glass_snapseed",
+    "label": "Snapseed",
+    "category": "Foto e vídeo",
+    "components": [
+      "com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity",
+      "com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_inshot",
+    "label": "InShot",
+    "category": "Foto e vídeo",
+    "components": [
+      "com.camerasideas.instashot/com.camerasideas.instashot.DummyActivity"
+    ]
+  },
+  {
+    "drawable": "glass_vn",
+    "label": "VN Editor",
+    "category": "Foto e vídeo",
+    "components": []
+  },
+  {
+    "drawable": "glass_kinemaster",
+    "label": "KineMaster",
+    "category": "Foto e vídeo",
+    "components": [
+      "com.nexstreaming.app.kinemasterfree/com.nextreaming.nexeditorui.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_alight_motion",
+    "label": "Alight Motion",
+    "category": "Foto e vídeo",
+    "components": []
+  },
+  {
+    "drawable": "glass_ibispaint",
+    "label": "ibis Paint X",
+    "category": "Foto e vídeo",
+    "components": []
+  },
+  {
+    "drawable": "glass_strava",
+    "label": "Strava",
+    "category": "Viagem e atividades ao ar livre",
+    "components": [
+      "com.strava/com.strava.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_komoot",
+    "label": "Komoot",
+    "category": "Viagem e atividades ao ar livre",
+    "components": [
+      "de.komoot.android/de.komoot.android.app.InspirationActivity"
+    ]
+  },
+  {
+    "drawable": "glass_wikiloc",
+    "label": "Wikiloc",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "glass_osmand",
+    "label": "OsmAnd",
+    "category": "Viagem e atividades ao ar livre",
+    "components": [
+      "net.osmand/net.osmand.plus.activities.MapActivity",
+      "net.osmand.plus/net.osmand.plus.activities.MapActivity"
+    ]
+  },
+  {
+    "drawable": "glass_organic_maps",
+    "label": "Organic Maps",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "glass_alltrails",
+    "label": "AllTrails",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "glass_windy",
+    "label": "Windy",
+    "category": "Viagem e atividades ao ar livre",
+    "components": []
+  },
+  {
+    "drawable": "glass_proton_mail",
+    "label": "Proton Mail",
+    "category": "Segurança e utilitários",
+    "components": []
+  },
+  {
+    "drawable": "glass_proton_vpn",
+    "label": "Proton VPN",
+    "category": "Segurança e utilitários",
+    "components": []
+  },
+  {
+    "drawable": "glass_gboard",
+    "label": "Gboard",
+    "category": "Segurança e utilitários",
+    "components": [
+      "com.google.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity"
+    ]
+  },
+  {
+    "drawable": "glass_aegis",
+    "label": "Aegis Authenticator",
+    "category": "Segurança e utilitários",
+    "components": [
+      "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity"
     ]
   }
 ]

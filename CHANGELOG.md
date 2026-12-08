@@ -1,4 +1,18 @@
 # Changelog
+## 1.0.19 (20)
+- 30 novos ícones: navegadores, IA, foto/vídeo, atividades ao ar livre e utilitários; 253 no catálogo.
+- 336 associações candidatas; migração de uma associação Firefox para o ícone dedicado.
+- 17 novos itens sem componente confirmado, disponíveis para seleção manual em launcher compatível.
+- Escopo histórico do refinamento 6 fixado para não depender do catálogo expandido.
+- Preservados 223 PNGs anteriores, 31 datas, Java, assinatura e workflows.
+- Build/Lint e testes no aparelho pendentes.
+
+## 1.0.18 (19)
+- Refinamento dos últimos 28 ícones; 223/223 revisados.
+- 20 pictogramas redesenhados e oito com acabamento unificado.
+- Preservados 195 ícones anteriores, 321 associações, 31 datas e workflows.
+- Validação estrutural e visual local; build, Lint e testes no aparelho pendentes.
+
 ## 1.0.17 (18)
 - Refinados 40 ícones de jogos e aplicativos brasileiros; acumulado 195/223.
 - 20 pictogramas redesenhados e 20 com acabamento unificado; SVGs e PNGs de 512 px supersampled.

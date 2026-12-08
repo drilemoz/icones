@@ -1,5 +1,5 @@
-# Uai Glass 1.0.17
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 18, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.19
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 20, SDK 36, minSdk 23. 253 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -66,3 +66,9 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Refinamento visual 1.0.17
 40 recursos de jogos e aplicativos brasileiros refinados com `scripts/refine_round5.py` e fontes `artwork/refined_v5`. Vinte pictogramas redesenhados; os demais mantêm seus desenhos principais com base uniforme, sombra duplicada removida e ajustes de legibilidade. Execute após os refinamentos 1–4. 195 de 223 itens revisados; 28 restantes. Sem mudança de associações, calendário ou assinatura. Build e Lint pendentes.
+
+## Refinamento visual 1.0.18
+Últimos 28 ícones revisados: 20 pictogramas redesenhados, oito preservados com acabamento unificado. `python3 scripts/refine_round6.py` após refinamentos 1–5; fontes `artwork/refined_v6`. Todos os 223 itens do catálogo possuem fontes refinadas. 321 associações, 31 datas e assinatura preservadas. Validação estrutural, decodificação PNG e comparação a 66 px realizadas; build Android, Lint e testes reais pendentes.
+
+## Expansão 1.0.19
+30 novos ícones, total de 253 de uma meta de 500. 13 novos itens com candidatos de componente (15 associações adicionais líquidas); outros 17 disponíveis para seleção manual quando o launcher suporta. Firefox agora tem desenho dedicado e recebe a associação genérica anterior. Arte estilizada não oficial, SVG em artwork/round11, regeneração com `python3 scripts/generate_round11.py`. Componentes candidatos não foram confirmados em aparelho. Fontes públicas históricas consultadas: https://gist.github.com/pascalwhoop/b4acf2ff9f22187d40990380c3be6308 e https://gist.github.com/TBog/b0cbf78c34d11fd8bab99f1ae230f4de.

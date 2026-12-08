@@ -224,5 +224,35 @@
     <item>glass_uai_glass</item>
     <item>glass_uai_sentinela</item>
     <item>glass_uai_teclado</item>
+    <item>glass_firefox</item>
+    <item>glass_brave</item>
+    <item>glass_edge</item>
+    <item>glass_opera</item>
+    <item>glass_vivaldi</item>
+    <item>glass_claude</item>
+    <item>glass_perplexity</item>
+    <item>glass_copilot</item>
+    <item>glass_deepseek</item>
+    <item>glass_grok</item>
+    <item>glass_poe</item>
+    <item>glass_lightroom</item>
+    <item>glass_photoshop_express</item>
+    <item>glass_snapseed</item>
+    <item>glass_inshot</item>
+    <item>glass_vn</item>
+    <item>glass_kinemaster</item>
+    <item>glass_alight_motion</item>
+    <item>glass_ibispaint</item>
+    <item>glass_strava</item>
+    <item>glass_komoot</item>
+    <item>glass_wikiloc</item>
+    <item>glass_osmand</item>
+    <item>glass_organic_maps</item>
+    <item>glass_alltrails</item>
+    <item>glass_windy</item>
+    <item>glass_proton_mail</item>
+    <item>glass_proton_vpn</item>
+    <item>glass_gboard</item>
+    <item>glass_aegis</item>
   </string-array>
 </resources>

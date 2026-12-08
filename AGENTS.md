@@ -20,3 +20,7 @@ Preserve o refinamento 1.0.15; execute `scripts/refine_round3.py` depois dos ref
 Preserve o refinamento 1.0.16; execute `scripts/refine_round4.py` após os refinamentos 1–3. São 155 itens distintos refinados. Próxima rodada: jogos e apps brasileiros.
 
 Preserve o refinamento 1.0.17; execute `scripts/refine_round5.py` após os refinamentos 1–4. São 195 itens distintos revisados. Próxima rodada: 28 restantes, identificados pela diferença entre o catálogo e as fontes refined_v1–v5.
+
+Preserve o refinamento 1.0.18; execute `scripts/refine_round6.py` após os refinamentos 1–5. Todos os 223 ícones possuem fontes refinadas. Não confundir cobertura visual com compatibilidade real do launcher.
+
+Expansão 1.0.19: preserve os 253 ícones e 336 associações candidatas. Execute generate_round11.py após os geradores e refinamentos históricos. Não invente atividades sem confirmação; seleção manual para itens não mapeados.
