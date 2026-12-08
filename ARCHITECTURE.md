@@ -48,3 +48,11 @@
 - Expansão 1.0.19: scripts/generate_round11.py reutiliza glass_refine.py; 30 SVGs em artwork/round11, sincroniza catálogo e XML. Apenas Firefox migra de mapeamento anterior. Refinamento 6 usa escopo fixo dos 28 ícones originais.
 
 - Expansão 1.0.20: `scripts/generate_round12.py`, `artwork/round12`, renderizador glass_refine e atualização sincronizada de catálogo/XML. Quatro componentes OEM migram para novos desenhos dedicados. Sem alterações no atualizador ou assinatura.
+
+- Expansão 1.0.21: 30 novos ícones: energia solar (9), eletrônica e ciência (7), casa inteligente (8), telecomunicações (3) e desenvolvimento (3). Total de 313 ícones e 357 associações candidatas. Home Assistant (duas variantes), phyphox e Acode têm componentes candidatos baseados em fontes públicas; 27 itens inicialmente disponíveis para seleção manual. Arte estilizada não oficial; fontes em artwork/round13 e regeneração com python3 scripts/generate_round13.py após a rodada 12. Todos os PNGs anteriores e as 31 datas preservados. Build/Lint e testes reais pendentes.
+
+## 1.0.22 (23) — publicação automática e rodada 14
+- 30 novos ícones de transporte/viagens (15), meteorologia (7) e navegação/outdoor (8). 343 no catálogo, 357 associações candidatas preservadas. Os novos ficam disponíveis para seleção manual até confirmação dos componentes.
+- Gerar APK mantém build, Lint e assinatura, gera update.json e, na branch padrão, publica a release automaticamente em job separado com contents: write. Gerar Release continua disponível manualmente; ambos usam scripts/publish-release.sh e a mesma chave. Publicação por rascunho, envio dos dois assets, publicação e verificação pública do par SHA-256/tamanho. Não sobrescreve releases publicadas; rascunho do mesmo commit pode ser retomado. Release mais antiga não substitui a mais recente. O endpoint permanece compatível com o app 1.0.19.
+- Fonte padrão local drilemoz/icones; mensagem de 404 atualizada. Sem novas credenciais. SDK 36 e minSdk 23 preservados. Build/Lint/publicação real e aplicação no aparelho pendentes.
+

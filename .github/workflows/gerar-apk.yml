@@ -49,10 +49,18 @@ jobs:
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: bash scripts/sign-apk.sh
+      - name: Gerar metadados de atualização
+        shell: bash
+        run: |
+          VERSION=$(sed -nE "s/.*versionName '([0-9]+\.[0-9]+\.[0-9]+)'.*/\1/p" app/build.gradle)
+          CODE=$(sed -nE 's/.*versionCode ([0-9]+);.*/\1/p' app/build.gradle)
+          python3 scripts/release_metadata.py "$VERSION" "$CODE"
       - uses: actions/upload-artifact@v4
         with:
           name: UaiGlass-APK
-          path: dist/UaiGlass-*.apk
+          path: |
+            dist/UaiGlass-*.apk
+            dist/update.json
           if-no-files-found: error
       - name: Exportar relatório Lint
         if: always()
@@ -63,3 +71,23 @@ jobs:
             app/build/reports/lint-results-release.*
             app/build/intermediates/lint_intermediate_text_report/release/lintReportRelease/lint-results-release.txt
           if-no-files-found: ignore
+  publish:
+    name: Publicar atualização automática
+    needs: build
+    if: github.ref_name == github.event.repository.default_branch && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: uaiglass-release-${{ github.repository }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: UaiGlass-APK
+          path: dist
+      - name: Publicar e conferir atualização pública
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publish-release.sh

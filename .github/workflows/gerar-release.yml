@@ -40,7 +40,7 @@ jobs:
           gradle-version: '8.13'
       - name: Validar catálogo
         run: python3 scripts/validate.py
-      - name: Ler versão e verificar tag
+      - name: Ler versão
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: bash
@@ -48,14 +48,6 @@ jobs:
           VERSION=$(sed -nE "s/.*versionName '([0-9]+\.[0-9]+\.[0-9]+)'.*/\1/p" app/build.gradle)
           CODE=$(sed -nE 's/.*versionCode ([0-9]+);.*/\1/p' app/build.gradle)
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$CODE" =~ ^[0-9]+$ ]]
-          if git ls-remote --exit-code --tags origin "refs/tags/v$VERSION" >/dev/null 2>&1; then
-            echo "::error::Tag v$VERSION já existe; incremente a versão."
-            exit 1
-          fi
-          if gh release view "v$VERSION" >/dev/null 2>&1; then
-            echo "::error::Release v$VERSION já existe."
-            exit 1
-          fi
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           echo "VERSION_CODE=$CODE" >> "$GITHUB_ENV"
       - name: Compilar e executar Lint
@@ -79,7 +71,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "v$VERSION" "dist/UaiGlass-$VERSION.apk" dist/update.json --target "$GITHUB_SHA" --title "Uai Glass $VERSION" --notes-file CHANGELOG.md --latest
+          bash scripts/publish-release.sh
       - name: Exportar relatório Lint
         if: always()
         uses: actions/upload-artifact@v4

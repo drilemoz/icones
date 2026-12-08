@@ -284,5 +284,65 @@
     <item>glass_fing</item>
     <item>glass_tailscale</item>
     <item>glass_syncthing</item>
+    <item>glass_victronconnect</item>
+    <item>glass_victron_vrm</item>
+    <item>glass_fusionsolar</item>
+    <item>glass_solaredge</item>
+    <item>glass_sems_portal</item>
+    <item>glass_shinephone</item>
+    <item>glass_solarman_smart</item>
+    <item>glass_pv_master</item>
+    <item>glass_pvoutput</item>
+    <item>glass_electrodoc</item>
+    <item>glass_everycircuit</item>
+    <item>glass_arduino_iot</item>
+    <item>glass_nrf_connect</item>
+    <item>glass_serial_bluetooth</item>
+    <item>glass_phyphox</item>
+    <item>glass_science_journal</item>
+    <item>glass_tuya_smart</item>
+    <item>glass_smart_life</item>
+    <item>glass_alexa</item>
+    <item>glass_home_assistant</item>
+    <item>glass_ewelink</item>
+    <item>glass_tapo</item>
+    <item>glass_kasa</item>
+    <item>glass_philips_hue</item>
+    <item>glass_meu_tim</item>
+    <item>glass_minha_claro</item>
+    <item>glass_opensignal</item>
+    <item>glass_acode</item>
+    <item>glass_pydroid</item>
+    <item>glass_juicessh</item>
+    <item>glass_moovit</item>
+    <item>glass_citymapper</item>
+    <item>glass_blablacar</item>
+    <item>glass_buser</item>
+    <item>glass_clickbus</item>
+    <item>glass_latam</item>
+    <item>glass_gol</item>
+    <item>glass_azul</item>
+    <item>glass_flightradar24</item>
+    <item>glass_skyscanner</item>
+    <item>glass_kayak</item>
+    <item>glass_tripadvisor</item>
+    <item>glass_rome2rio</item>
+    <item>glass_omio</item>
+    <item>glass_rail_planner</item>
+    <item>glass_weather_channel</item>
+    <item>glass_accuweather</item>
+    <item>glass_weather_underground</item>
+    <item>glass_ventusky</item>
+    <item>glass_windguru</item>
+    <item>glass_meteoblue</item>
+    <item>glass_rainviewer</item>
+    <item>glass_gaia_gps</item>
+    <item>glass_locus_map</item>
+    <item>glass_mapy</item>
+    <item>glass_geocaching</item>
+    <item>glass_relive</item>
+    <item>glass_ride_with_gps</item>
+    <item>glass_trailforks</item>
+    <item>glass_peakfinder</item>
   </string-array>
 </resources>

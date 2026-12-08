@@ -2295,5 +2295,372 @@
     "label": "Syncthing",
     "category": "Utilitários Android",
     "components": []
+  },
+  {
+    "drawable": "glass_victronconnect",
+    "label": "VictronConnect",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_victron_vrm",
+    "label": "Victron VRM",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_fusionsolar",
+    "label": "FusionSolar",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_solaredge",
+    "label": "SolarEdge Monitoring",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_sems_portal",
+    "label": "SEMS Portal",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_shinephone",
+    "label": "ShinePhone",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_solarman_smart",
+    "label": "SOLARMAN Smart",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_pv_master",
+    "label": "PV Master",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_pvoutput",
+    "label": "PVOutput",
+    "category": "Energia solar",
+    "components": []
+  },
+  {
+    "drawable": "glass_electrodoc",
+    "label": "Electrodoc",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "glass_everycircuit",
+    "label": "EveryCircuit",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "glass_arduino_iot",
+    "label": "Arduino IoT Cloud",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "glass_nrf_connect",
+    "label": "nRF Connect",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "glass_serial_bluetooth",
+    "label": "Serial Bluetooth Terminal",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "glass_phyphox",
+    "label": "phyphox",
+    "category": "Eletrônica e ciência",
+    "components": [
+      "de.rwth_aachen.phyphox/de.rwth_aachen.phyphox.ExperimentList.ExperimentListActivity"
+    ]
+  },
+  {
+    "drawable": "glass_science_journal",
+    "label": "Arduino Science Journal",
+    "category": "Eletrônica e ciência",
+    "components": []
+  },
+  {
+    "drawable": "glass_tuya_smart",
+    "label": "Tuya Smart",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_smart_life",
+    "label": "Smart Life",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_alexa",
+    "label": "Amazon Alexa",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_home_assistant",
+    "label": "Home Assistant",
+    "category": "Casa inteligente",
+    "components": [
+      "io.homeassistant.companion.android/io.homeassistant.companion.android.launch.LaunchActivity",
+      "io.homeassistant.companion.android.minimal/io.homeassistant.companion.android.launch.LaunchActivity"
+    ]
+  },
+  {
+    "drawable": "glass_ewelink",
+    "label": "eWeLink",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_tapo",
+    "label": "TP-Link Tapo",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_kasa",
+    "label": "Kasa Smart",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_philips_hue",
+    "label": "Philips Hue",
+    "category": "Casa inteligente",
+    "components": []
+  },
+  {
+    "drawable": "glass_meu_tim",
+    "label": "Meu TIM",
+    "category": "Telecomunicações",
+    "components": []
+  },
+  {
+    "drawable": "glass_minha_claro",
+    "label": "Minha Claro",
+    "category": "Telecomunicações",
+    "components": []
+  },
+  {
+    "drawable": "glass_opensignal",
+    "label": "Opensignal",
+    "category": "Telecomunicações",
+    "components": []
+  },
+  {
+    "drawable": "glass_acode",
+    "label": "Acode",
+    "category": "Desenvolvimento",
+    "components": [
+      "com.foxdebug.acode/com.foxdebug.acode.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_pydroid",
+    "label": "Pydroid 3",
+    "category": "Desenvolvimento",
+    "components": []
+  },
+  {
+    "drawable": "glass_juicessh",
+    "label": "JuiceSSH",
+    "category": "Desenvolvimento",
+    "components": []
+  },
+  {
+    "drawable": "glass_moovit",
+    "label": "Moovit",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_citymapper",
+    "label": "Citymapper",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_blablacar",
+    "label": "BlaBlaCar",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_buser",
+    "label": "Buser",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_clickbus",
+    "label": "ClickBus",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_latam",
+    "label": "LATAM Airlines",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_gol",
+    "label": "GOL",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_azul",
+    "label": "Azul Linhas Aéreas",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_flightradar24",
+    "label": "Flightradar24",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_skyscanner",
+    "label": "Skyscanner",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_kayak",
+    "label": "KAYAK",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_tripadvisor",
+    "label": "Tripadvisor",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_rome2rio",
+    "label": "Rome2Rio",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_omio",
+    "label": "Omio",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_rail_planner",
+    "label": "Rail Planner",
+    "category": "Transporte e viagens",
+    "components": []
+  },
+  {
+    "drawable": "glass_weather_channel",
+    "label": "The Weather Channel",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_accuweather",
+    "label": "AccuWeather",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_weather_underground",
+    "label": "Weather Underground",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_ventusky",
+    "label": "Ventusky",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_windguru",
+    "label": "Windguru",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_meteoblue",
+    "label": "meteoblue",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_rainviewer",
+    "label": "RainViewer",
+    "category": "Meteorologia",
+    "components": []
+  },
+  {
+    "drawable": "glass_gaia_gps",
+    "label": "Gaia GPS",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_locus_map",
+    "label": "Locus Map",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_mapy",
+    "label": "Mapy.com",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_geocaching",
+    "label": "Geocaching",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_relive",
+    "label": "Relive",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_ride_with_gps",
+    "label": "Ride with GPS",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_trailforks",
+    "label": "Trailforks",
+    "category": "Navegação e outdoor",
+    "components": []
+  },
+  {
+    "drawable": "glass_peakfinder",
+    "label": "PeakFinder",
+    "category": "Navegação e outdoor",
+    "components": []
   }
 ]
