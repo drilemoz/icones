@@ -88,5 +88,25 @@
     <item>glass_paypal</item>
     <item>glass_wise</item>
     <item>glass_recargapay</item>
+    <item>glass_youtube_music</item>
+    <item>glass_apple_music</item>
+    <item>glass_deezer</item>
+    <item>glass_amazon_music</item>
+    <item>glass_soundcloud</item>
+    <item>glass_tidal</item>
+    <item>glass_shazam</item>
+    <item>glass_musixmatch</item>
+    <item>glass_poweramp</item>
+    <item>glass_uai_music</item>
+    <item>glass_netflix</item>
+    <item>glass_prime_video</item>
+    <item>glass_disney_plus</item>
+    <item>glass_hbo_max</item>
+    <item>glass_globoplay</item>
+    <item>glass_paramount_plus</item>
+    <item>glass_crunchyroll</item>
+    <item>glass_twitch</item>
+    <item>glass_pluto_tv</item>
+    <item>glass_vlc</item>
   </string-array>
 </resources>

@@ -92,4 +92,25 @@
     <item drawable="glass_paypal" />
     <item drawable="glass_wise" />
     <item drawable="glass_recargapay" />
+    <category title="Música e entretenimento" />
+    <item drawable="glass_youtube_music" />
+    <item drawable="glass_apple_music" />
+    <item drawable="glass_deezer" />
+    <item drawable="glass_amazon_music" />
+    <item drawable="glass_soundcloud" />
+    <item drawable="glass_tidal" />
+    <item drawable="glass_shazam" />
+    <item drawable="glass_musixmatch" />
+    <item drawable="glass_poweramp" />
+    <item drawable="glass_uai_music" />
+    <item drawable="glass_netflix" />
+    <item drawable="glass_prime_video" />
+    <item drawable="glass_disney_plus" />
+    <item drawable="glass_hbo_max" />
+    <item drawable="glass_globoplay" />
+    <item drawable="glass_paramount_plus" />
+    <item drawable="glass_crunchyroll" />
+    <item drawable="glass_twitch" />
+    <item drawable="glass_pluto_tv" />
+    <item drawable="glass_vlc" />
 </resources>

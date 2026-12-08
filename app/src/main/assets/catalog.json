@@ -114,7 +114,6 @@
     "drawable": "glass_music",
     "label": "Música",
     "components": [
-      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
       "com.android.music/com.android.music.MusicBrowserActivity"
     ],
     "category": "Essenciais"
@@ -123,7 +122,6 @@
     "drawable": "glass_videos",
     "label": "Vídeos",
     "components": [
-      "org.videolan.vlc/org.videolan.vlc.StartActivity",
       "com.google.android.videos/com.google.android.youtube.videos.EntryPoint"
     ],
     "category": "Essenciais"
@@ -768,6 +766,166 @@
     "components": [
       "com.recarga.recarga/com.recarga.recarga.MainActivity",
       "com.recarga.recarga/com.recarga.recarga.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_youtube_music",
+    "label": "YouTube Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"
+    ]
+  },
+  {
+    "drawable": "glass_apple_music",
+    "label": "Apple Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.apple.android.music/com.apple.android.music.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_deezer",
+    "label": "Deezer",
+    "category": "Música e entretenimento",
+    "components": [
+      "deezer.android.app/com.deezer.android.ui.activity.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "glass_amazon_music",
+    "label": "Amazon Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.amazon.mp3/com.amazon.mp3.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_soundcloud",
+    "label": "SoundCloud",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "glass_tidal",
+    "label": "TIDAL",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.aspiro.tidal/com.aspiro.tidal.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_shazam",
+    "label": "Shazam",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.shazam.android/com.shazam.android.activities.SplashActivity"
+    ]
+  },
+  {
+    "drawable": "glass_musixmatch",
+    "label": "Musixmatch",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.musixmatch.android.lyrify/com.musixmatch.android.ui.activity.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_poweramp",
+    "label": "Poweramp",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.maxmpz.audioplayer/com.maxmpz.audioplayer.player.PlayerActivity"
+    ]
+  },
+  {
+    "drawable": "glass_uai_music",
+    "label": "Uai Music",
+    "category": "Música e entretenimento",
+    "components": [
+      "alsistemas.uaimusic/alsistemas.uaimusic.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_netflix",
+    "label": "Netflix",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"
+    ]
+  },
+  {
+    "drawable": "glass_prime_video",
+    "label": "Prime Video",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity"
+    ]
+  },
+  {
+    "drawable": "glass_disney_plus",
+    "label": "Disney+",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.disney.disneyplus/com.disney.disneyplus.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_hbo_max",
+    "label": "HBO Max",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.wbd.stream/com.wbd.stream.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_globoplay",
+    "label": "Globoplay",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.globo.globotv/com.globo.globotv.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_paramount_plus",
+    "label": "Paramount+",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.cbs.ca/com.cbs.app.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_crunchyroll",
+    "label": "Crunchyroll",
+    "category": "Música e entretenimento",
+    "components": [
+      "com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activities.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_twitch",
+    "label": "Twitch",
+    "category": "Música e entretenimento",
+    "components": [
+      "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"
+    ]
+  },
+  {
+    "drawable": "glass_pluto_tv",
+    "label": "Pluto TV",
+    "category": "Música e entretenimento",
+    "components": [
+      "tv.pluto.android/tv.pluto.android.MainActivity"
+    ]
+  },
+  {
+    "drawable": "glass_vlc",
+    "label": "VLC",
+    "category": "Música e entretenimento",
+    "components": [
+      "org.videolan.vlc/org.videolan.vlc.StartActivity"
     ]
   }
 ]

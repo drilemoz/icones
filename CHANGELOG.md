@@ -1,4 +1,10 @@
 # Changelog
+## 1.0.6 (7)
+- 20 novos ícones programáticos de música e entretenimento, total de 107.
+- YouTube Music e VLC passam a ter associação dedicada, sem duplicação de componentes.
+- Atualizador, calendário, diagnóstico, SDK 36 e assinatura persistente preservados.
+- Validação estrutural local; build e testes em aparelho pendentes.
+
 ## 1.0.5 (6)
 - 27 novos ícones programáticos (7 da tela inicial e 20 financeiros), 87 no catálogo, 163 associações candidatas.
 - Drive e YouTube Studio: candidatos adicionais de atividade. Flow disponível manualmente; componentes privados ainda não confirmados.

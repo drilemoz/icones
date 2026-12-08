@@ -38,9 +38,7 @@
     <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}" drawable="glass_maps" />
     <item component="ComponentInfo{com.google.android.apps.weather/com.google.android.apps.weather.ui.WeatherActivity}" drawable="glass_weather" />
     <item component="ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}" drawable="glass_weather" />
-    <item component="ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity}" drawable="glass_music" />
     <item component="ComponentInfo{com.android.music/com.android.music.MusicBrowserActivity}" drawable="glass_music" />
-    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.StartActivity}" drawable="glass_videos" />
     <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.EntryPoint}" drawable="glass_videos" />
     <item component="ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}" drawable="glass_notes" />
     <item component="ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity}" drawable="glass_notes" />
@@ -168,4 +166,24 @@
     <item component="ComponentInfo{com.transferwise.android/com.transferwise.android.SplashActivity}" drawable="glass_wise" />
     <item component="ComponentInfo{com.recarga.recarga/com.recarga.recarga.MainActivity}" drawable="glass_recargapay" />
     <item component="ComponentInfo{com.recarga.recarga/com.recarga.recarga.SplashActivity}" drawable="glass_recargapay" />
+    <item component="ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity}" drawable="glass_youtube_music" />
+    <item component="ComponentInfo{com.apple.android.music/com.apple.android.music.MainActivity}" drawable="glass_apple_music" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivity}" drawable="glass_deezer" />
+    <item component="ComponentInfo{com.amazon.mp3/com.amazon.mp3.MainActivity}" drawable="glass_amazon_music" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.LauncherActivity}" drawable="glass_soundcloud" />
+    <item component="ComponentInfo{com.aspiro.tidal/com.aspiro.tidal.MainActivity}" drawable="glass_tidal" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}" drawable="glass_shazam" />
+    <item component="ComponentInfo{com.musixmatch.android.lyrify/com.musixmatch.android.ui.activity.MainActivity}" drawable="glass_musixmatch" />
+    <item component="ComponentInfo{com.maxmpz.audioplayer/com.maxmpz.audioplayer.player.PlayerActivity}" drawable="glass_poweramp" />
+    <item component="ComponentInfo{alsistemas.uaimusic/alsistemas.uaimusic.MainActivity}" drawable="glass_uai_music" />
+    <item component="ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity}" drawable="glass_netflix" />
+    <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}" drawable="glass_prime_video" />
+    <item component="ComponentInfo{com.disney.disneyplus/com.disney.disneyplus.MainActivity}" drawable="glass_disney_plus" />
+    <item component="ComponentInfo{com.wbd.stream/com.wbd.stream.MainActivity}" drawable="glass_hbo_max" />
+    <item component="ComponentInfo{com.globo.globotv/com.globo.globotv.MainActivity}" drawable="glass_globoplay" />
+    <item component="ComponentInfo{com.cbs.ca/com.cbs.app.MainActivity}" drawable="glass_paramount_plus" />
+    <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activities.MainActivity}" drawable="glass_crunchyroll" />
+    <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity}" drawable="glass_twitch" />
+    <item component="ComponentInfo{tv.pluto.android/tv.pluto.android.MainActivity}" drawable="glass_pluto_tv" />
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.StartActivity}" drawable="glass_vlc" />
 </resources>
