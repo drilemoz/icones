@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
     namespace 'alsistemas.uaiglass'
     compileSdk 36
-    defaultConfig { applicationId 'alsistemas.uaiglass'; minSdk 23; targetSdk 36; versionCode 16; versionName '1.0.15'; buildConfigField 'String', 'UPDATE_REPOSITORY', '"' + (System.getenv('GITHUB_REPOSITORY') ?: '') + '"' }
+    defaultConfig { applicationId 'alsistemas.uaiglass'; minSdk 23; targetSdk 36; versionCode 18; versionName '1.0.17'; buildConfigField 'String', 'UPDATE_REPOSITORY', '"' + (System.getenv('GITHUB_REPOSITORY') ?: '') + '"' }
     buildFeatures { buildConfig true }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }

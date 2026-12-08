@@ -1,5 +1,5 @@
-# Uai Glass 1.0.15
-Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 16, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
+# Uai Glass 1.0.17
+Pacote de ícones Android independente, AL Sistemas. Identificador `alsistemas.uaiglass`, versionCode 18, SDK 36, minSdk 23. 223 ícones em estilo vidro inspirado na Apple, sem vínculo com a Apple.
 
 ## Gerar APK
 O workflow usa o sdkmanager pré-instalado no runner Ubuntu, aceita as licenças e instala explicitamente platform-tools, Android 36 e build-tools 36.0.0. Não solicita o pacote legado `tools`.
@@ -9,7 +9,7 @@ Envie o conteúdo desta pasta para um repositório GitHub. Em Actions, selecione
 Instale o APK. Abra Uai Glass para explorar, pesquisar e visualizar os ícones. No launcher compatível, procure Aparência > Pacote de ícones > Uai Glass. A associação automática usa nomes de componentes candidatos; depende da versão instalada do app e do launcher. O calendário possui 31 variantes dinâmicas e um fallback neutro; o relógio permanece estático. O Uai Sentinela não foi alterado nem testado nesta entrega; deve ler o formato appfilter e oferecer seleção de pacote. O seletor ADW/Nova foi implementado em caráter inicial, mas exige teste real. A aplicação global é responsabilidade do launcher, não deste aplicativo.
 
 ## Arte
-Os 19 essenciais originalmente recortados da grade inicial foram substituídos por desenhos vetoriais na 1.0.13. O calendário, suas 31 datas e 12 apps populares também receberam redesenho. PNGs RGBA 512 × 512 renderizados a 1024 px e reduzidos com Lanczos. Na 1.0.14, mais 43 ícones foram refinados, totalizando 75 de 223 itens do catálogo. Nesta segunda rodada, 180 ícones e todas as 31 datas foram preservados byte a byte. Na 1.0.15, mais 40 itens foram refinados, totalizando 115/223.
+Os 19 essenciais originalmente recortados da grade inicial foram substituídos por desenhos vetoriais na 1.0.13. O calendário, suas 31 datas e 12 apps populares também receberam redesenho. PNGs RGBA 512 × 512 renderizados a 1024 px e reduzidos com Lanczos. Na 1.0.14, mais 43 ícones foram refinados, totalizando 75 de 223 itens do catálogo. Nesta segunda rodada, 180 ícones e todas as 31 datas foram preservados byte a byte. Na 1.0.15, mais 40 itens foram refinados, totalizando 115/223. Na 1.0.16, mais 40 itens foram redesenhados, totalizando 155/223.
 
 ## Validação
 `python3 scripts/validate.py` verifica a estrutura e a consistência de PNG, XML e catálogo. A compilação Android e os testes em aparelhos dependem do workflow; não realizados neste ambiente.
@@ -60,3 +60,9 @@ Ambos os workflows usam assembleRelease, lintRelease e o mesmo script de assinat
 
 ## Refinamento visual 1.0.15
 40 ícones existentes (20 bancos/pagamentos, Binance e 19 de música/entretenimento). Uai Music já foi refinado na rodada anterior. Fontes finais em `artwork/refined_v3`, regeneração com `python3 scripts/refine_round3.py` após refinamentos 1 e 2. Mantidos 223 itens, 321 associações, 31 datas, Java, workflows e 183 PNGs do catálogo sem alterações. Arte estilizada, não oficial. Build, Lint e testes em dispositivo pendentes.
+
+## Refinamento visual 1.0.16
+40 ícones de produtividade, ferramentas, compras e serviços redesenhados com `scripts/refine_round4.py` e fontes em `artwork/refined_v4`. Execute após os refinamentos anteriores. PNGs RGBA de 512 px renderizados a 1024 px e reduzidos com Lanczos. 155 itens distintos refinados; 68 aguardam revisão. Os outros 183 ícones, 31 datas, 321 associações, Java e workflows estão idênticos à 1.0.15. Prévia em 66 px inspecionada; validação estrutural e decodificação PNG realizadas. Compilação, Lint e teste no aparelho pendentes. Arte estilizada, não oficial.
+
+## Refinamento visual 1.0.17
+40 recursos de jogos e aplicativos brasileiros refinados com `scripts/refine_round5.py` e fontes `artwork/refined_v5`. Vinte pictogramas redesenhados; os demais mantêm seus desenhos principais com base uniforme, sombra duplicada removida e ajustes de legibilidade. Execute após os refinamentos 1–4. 195 de 223 itens revisados; 28 restantes. Sem mudança de associações, calendário ou assinatura. Build e Lint pendentes.

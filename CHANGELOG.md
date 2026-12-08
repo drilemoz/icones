@@ -1,4 +1,16 @@
 # Changelog
+## 1.0.17 (18)
+- Refinados 40 ícones de jogos e aplicativos brasileiros; acumulado 195/223.
+- 20 pictogramas redesenhados e 20 com acabamento unificado; SVGs e PNGs de 512 px supersampled.
+- Catálogo, associações, calendário, assinatura e workflows preservados.
+- Build, Lint e testes no aparelho pendentes.
+
+## 1.0.16 (17)
+- Refinados 40 ícones de produtividade, ferramentas, compras e serviços; acumulado 155/223.
+- Fontes SVG individuais e renderizador compartilhado; redução de 1024 para 512 px.
+- Preservados os demais 183 ícones, calendário, 321 associações, Java, assinatura e workflows.
+- Validação estrutural, decodificação PNG e prévia em 66 px conferidas; build/Lint e testes reais pendentes.
+
 ## 1.0.15 (16)
 - Refinamento de 40 ícones existentes: 21 financeiros e 19 de música/entretenimento; total acumulado 115/223.
 - Renderizador vetorial compartilhado, PNG RGBA 512 px supersampled a 1024 px.

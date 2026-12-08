@@ -16,3 +16,7 @@ Preserve o refinamento 1.0.13 e aplique `scripts/refine_round1.py` após gerador
 Preserve o refinamento 1.0.14: `scripts/glass_refine.py` é o renderizador comum. Execute os refinamentos 1 e 2, nessa ordem, após geradores históricos. Não alterar identificadores ou associações durante ajustes puramente visuais.
 
 Preserve o refinamento 1.0.15; execute `scripts/refine_round3.py` depois dos refinamentos 1 e 2. São 115 itens distintos refinados até aqui.
+
+Preserve o refinamento 1.0.16; execute `scripts/refine_round4.py` após os refinamentos 1–3. São 155 itens distintos refinados. Próxima rodada: jogos e apps brasileiros.
+
+Preserve o refinamento 1.0.17; execute `scripts/refine_round5.py` após os refinamentos 1–4. São 195 itens distintos revisados. Próxima rodada: 28 restantes, identificados pela diferença entre o catálogo e as fontes refined_v1–v5.

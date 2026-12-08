@@ -38,3 +38,7 @@
 - Refinamento 1.0.14: `scripts/glass_refine.py` centraliza o renderizador dos dois refinamentos; `scripts/refine_round2.py` e `artwork/refined_v2` redesenham 43 ícones sem mudar catálogo, mapeamentos ou Java.
 
 - Refinamento 1.0.15: `scripts/refine_round3.py` usa `glass_refine.py` e grava 40 SVGs em `artwork/refined_v3` e PNGs correspondentes. Não altera metadados ou associações.
+
+- Refinamento 1.0.16: `scripts/refine_round4.py` usa o renderizador comum `glass_refine.py`; 40 SVGs em `artwork/refined_v4`. Recursos identificados pelos mesmos nomes, sem modificar catálogo ou mapeamentos.
+
+- Refinamento 1.0.17: `scripts/refine_round5.py` reutiliza `glass_refine.py` e fontes históricas das rodadas 8 e 9 sem executar seus geradores de catálogo. 40 fontes em `artwork/refined_v5`; identificadores intactos.
